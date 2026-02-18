@@ -28,7 +28,8 @@ mcp/
 .conda/
 conda-logs/
 
-# --- 数据与大文件 ---          
+# --- 数据与大文件 ---
+data/toucan/          
 *.log
 .env                  
 # 存放私密 API Key 的文件，严禁上传
