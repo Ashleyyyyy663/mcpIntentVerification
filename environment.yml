@@ -13,3 +13,7 @@ dependencies:
     - spacy
     - pandas
     - scikit-learn
+    - datasets 
+    - pyarrow
+    - ollama
+    - gensim

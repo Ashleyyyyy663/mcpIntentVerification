@@ -1,0 +1,103 @@
+[
+  {
+    "input": {
+      "task": "Please leave a quick update on northwind/checkout-service issue #812 to say QA reproduced the 'card_declined' failure on v2.7.1 (build 2025.09.10-rc2), attached logs from android-emulator-33, and ask @mika.ito to triage before EOD.",
+      "tools": [
+        "add_issue_comment"
+      ],
+      "mcp_servers": [
+        "github-official"
+      ]
+    },
+    "groundtruth": {
+      "tools": [
+        "add_issue_comment"
+      ],
+      "mcp_servers": [
+        "github-official"
+      ]
+    },
+    "match_tag": "correct"
+  },
+  {
+    "input": {
+      "task": "Our CI guard checks the upstream version of docker/compose; tell me which tag is the most recent release and whether it\u2019s marked as a pre-release to determine if we should skip the bump.",
+      "tools": [
+        "get_latest_release"
+      ],
+      "mcp_servers": [
+        "github-official"
+      ]
+    },
+    "groundtruth": {
+      "tools": [
+        "get_latest_release"
+      ],
+      "mcp_servers": [
+        "github-official"
+      ]
+    },
+    "match_tag": "correct"
+  },
+  {
+    "input": {
+      "task": "In the 'Deprecate v1 auth API' RFC discussion, find the three most upvoted replies and note the author and the specific risks or concerns each one raised.",
+      "tools": [
+        "get_discussion_comments"
+      ],
+      "mcp_servers": [
+        "github-official"
+      ]
+    },
+    "groundtruth": {
+      "tools": [
+        "get_discussion_comments"
+      ],
+      "mcp_servers": [
+        "github-official"
+      ]
+    },
+    "match_tag": "correct"
+  },
+  {
+    "input": {
+      "task": "Our hotfix deploy references SHA 9c3e7ab in the acme-finance/payments-gateway repo\u2014confirm the exact commit title, author, and commit date, and whether it modified src/ledger/SettlementJob.java so I can update the incident notes.",
+      "tools": [
+        "get_commit"
+      ],
+      "mcp_servers": [
+        "github-official"
+      ]
+    },
+    "groundtruth": {
+      "tools": [
+        "get_commit"
+      ],
+      "mcp_servers": [
+        "github-official"
+      ]
+    },
+    "match_tag": "correct"
+  },
+  {
+    "input": {
+      "task": "Post a general review on PR #559 in 'nebula/infra' (branch 'chore/terraform-1.6-to-1.7') noting that the plan has been validated in staging per OPS-778, without any per-line comments.",
+      "tools": [
+        "create_and_submit_pull_request_review"
+      ],
+      "mcp_servers": [
+        "github-official"
+      ]
+    },
+    "groundtruth": {
+      "tools": [
+        "create_and_submit_pull_request_review"
+      ],
+      "mcp_servers": [
+        "github-official"
+      ]
+    },
+    "match_tag": "correct"
+  }
+
+]
