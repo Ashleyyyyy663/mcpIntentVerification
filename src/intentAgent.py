@@ -23,12 +23,26 @@ def process_tasks(file_path, output_file, start, count):
             if not task_text: continue
             
             # 构造结构化 Prompt
-            prompt = f"""You are an intention extraction expert. Please extract the intention from the following task and strictly output it in JSON format below.
-                    Do not output any introductory or explanatory text. Just return the JSON object.
-                    Task content:{task_text}
-                    Format:
-                    {{"action": "verb", "resource": "noun", "parameters": "key parameters"}}
-                    """
+            prompt = f"""
+                [Role]
+                You are a highly precise Intent Extraction Engine for the Model Context Protocol (MCP). Your goal is to map natural language tasks into structured API-ready intent objects.
+
+                [Instruction]
+                Extract the core intention from the Task Content below. Focus on the primary action and the specific resource target. 
+
+                [Strict Rules]
+                1. ACTION: Must be a singular, lowercase verb representing the operation (e.g., "create", "list", "get", "update", "delete", "verify").
+                2. RESOURCE: Must be the specific entity type being acted upon (e.g., "pull_request", "repository", "stock_price", "financial_statement").
+                3. PARAMETERS: Extract all constraints, IDs, and filters as a flat JSON dictionary. If a specific value (like a PR # or Ticker) is mentioned, capture it.
+                4. GRANULARITY: If the task contains multiple steps, extract the *initial triggering intent* that starts the workflow.
+
+                [Task Content]
+                {task_text}
+
+                [Output Format]
+                Output ONLY a raw jsonl object. No preamble, no markdown blocks, no explanations.
+                {{"action": "string", "resource": "string", "parameters": {{"key": "value"}}}}00
+                """
             
             # 调用 Qwen
             try:
@@ -49,4 +63,5 @@ def process_tasks(file_path, output_file, start, count):
                 print(f"❌ 第 {i + start } 条出错: {e}")
 
 if __name__ == "__main__":
-    process_tasks("D:/mcpIntentVerification/data/ASTRA/test.json", "D:/mcpIntentVerification/data/ASTRA/intent_results.jsonl",start=5, count=10)
+    #process_tasks("D:/mcpIntentVerification/data/ASTRA/test.json", "D:/mcpIntentVerification/data/ASTRA/intent_results.jsonl",start=5, count=10)
+    process_tasks("D:/mcpIntentVerification/data/ASTRA/processed/test_extract.json", "D:/mcpIntentVerification/data/ASTRA/processed/intent_results_2.jsonl",start=20, count=10)
