@@ -12,6 +12,10 @@ install spacy model
 
 已整理的最终版代码：数据加载在 dataset/中，用verification.py验证，用evaluate.py做结果评估，入口函数在main.py
 
+使用的TOUCAN数据集：https://huggingface.co/datasets/Agent-Ark/Toucan-1.5M
+存放路径 data/toucan/Qwen3
+
+
 下面是没有整理的版本，写论文时可以忽略：
 目前做了两个实验，由于运行脚本比较分散，且有很多处理分析脚本，为了便于查找与阅读，写下两个实验的脚本运行顺序：
 
