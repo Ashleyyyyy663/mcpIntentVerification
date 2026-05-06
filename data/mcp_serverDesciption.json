@@ -1,0 +1,122 @@
+{
+    "atlassian": {
+        "description": "Atlassian's team collaboration software like Jira, Confluence and Trello help teams organize, discuss, and complete shared work.",
+        "keywords": [
+            "manage team projects",
+            "track issues and tasks",
+            "collaborate on documents",
+            "organize team workflows",
+            "coordinate team work"
+        ]
+    },
+    "azure": {
+        "description": "Invent with purpose, realize cost savings, and make your organization more efficient with Microsoft Azure’s open and flexible cloud computing platform.",
+        "keywords": [
+            "deploy cloud applications",
+            "run backend services",
+            "host web applications",
+            "manage cloud infrastructure",
+            "scale application services"
+        ]
+    },
+    "github_official": {
+        "description": "GitHub is where people build software. More than 150 million people use GitHub to discover, fork, and contribute to over 420 million projects.",
+        "keywords": [
+            "create code repository",
+            "commit and push code",
+            "collaborate on code",
+            "review pull requests",
+            "manage software projects"
+        ]
+    },
+    "grafana": {
+        "description": "Grafana is the open source analytics & monitoring solution for every database.",
+        "keywords": [
+            "monitor system metrics",
+            "visualize data dashboards",
+            "track application performance",
+            "analyze time series data",
+            "create monitoring dashboards"
+        ]
+    },
+    "hummingbot_mcp": {
+        "description": "Hummingbot - the open source framework for crypto market makers - Hummingbot",
+        "keywords": [
+            "automate crypto trading",
+            "create trading bot",
+            "run market making strategy",
+            "connect to crypto exchanges",
+            "provide market liquidity"
+        ]
+    },
+    "mongodb": {
+        "description": "Get your ideas to market faster with a flexible, AI-ready database. MongoDB makes working with data easy.",
+        "keywords": [
+            "store application data",
+            "query database records",
+            "manage user data",
+            "build database backend",
+            "scale data storage"
+        ]
+    },
+    "nasdaq_data_link": {
+        "description": "Transform your data strategy with Nasdaq Data Link's cloud platform featuring 250+ premium datasets. Leverage trusted intelligence used by 800,000+ global professionals for superior market insights.",
+        "keywords": [
+            "get financial market data",
+            "retrieve economic datasets",
+            "analyze market trends",
+            "access historical financial data",
+            "integrate financial data"
+        ]
+    },
+    "notion": {
+        "description": "Build Custom Agents, search across all your apps, and automate busywork. The AI workspace where teams get more done, faster.",
+        "keywords": [
+            "organize notes and documents",
+            "search workspace content",
+            "manage team tasks",
+            "automate workflows",
+            "centralize project information"
+        ]
+    },
+    "paper_search": {
+        "description": "A MCP server for searching and downloading academic papers from multiple sources.",
+        "keywords": [
+            "search for research papers",
+            "download academic articles",
+            "find papers on a topic",
+            "retrieve papers from arxiv",
+            "collect literature from multiple sources"
+        ]
+    },
+    "sonarqube": {
+        "description": "Modernize your workflow with code verification for the AI era. Fight AI slop and improve reliability through automated, explainable, and compliant code reviews.",
+        "keywords": [
+            "analyze code quality",
+            "detect code issues",
+            "review code automatically",
+            "check security vulnerabilities",
+            "improve code reliability"
+        ]
+    },
+    "stripe": {
+        "description": "Capture more revenue with a unified payments solution that eliminates the need for one-off merchant account, payment gateway, and processor integrations.",
+        "keywords": [
+            "process online payments",
+            "handle payment transactions",
+            "integrate payment gateway",
+            "manage customer payments",
+            "handle subscription billing"
+        ]
+    },
+    "wikipedia_mcp": {
+        "description": "A MCP server that retrieves information from Wikipedia to provide factual context to LLMs.",
+        "keywords": [
+            "search wikipedia articles",
+            "retrieve factual information",
+            "look up encyclopedia content",
+            "get general knowledge",
+            "find information on topics"
+        ]
+    }
+}

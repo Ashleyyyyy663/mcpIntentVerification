@@ -1,0 +1,722 @@
+[
+  {
+    "id": 1,
+    "input": "Find a Python repo that demonstrates a feature store setup with Feast backed by Snowflake, integrates MLflow tracking, orchestrates with Kubeflow Pipelines, and provides reproducible notebooks executed via Papermill in CI. | Parameters: feature_store_setup=Feast; snowflake_integration=yes; mlflow_tracking=yes; kubeflow_pipelines=yes; papermill_notebooks=yes; ci_integration=yes"
+  },
+  {
+    "id": 2,
+    "input": "Pull the rule ID, title, and the line range flagged by SAST alert 781 in 'pictura/cdn-edge', and let me know if it was auto-dismissed and by whom. | Parameters: alert_id=781; repository=pictura/cdn-edge"
+  },
+  {
+    "id": 3,
+    "input": "In backend/internal/service/user_service.go on branch 'release/2025.09', return the first five lines verbatim so I can verify whether the license header still says 2023. | Parameters: file_path=backend/internal/service/user_service.go; branch=release/2025.09; line_count=5; license_header=2023"
+  },
+  {
+    "id": 4,
+    "input": "Determine whether JPMorgan Mid Cap Growth Fund Class I (OSGIX) altered its prospectus performance benchmark during 2023–2024, and provide the previous and current benchmark names, their symbols, and the effective date of the change. | Parameters: fund_symbol=OSGIX; time_frame=2023-2024"
+  },
+  {
+    "id": 5,
+    "input": "Did last night’s code scan for retail-webapp pass our deploy gate so I can start the 10:00 UTC canary to EMEA? The scanner’s project ID is 8472. | Parameters: project_id=8472; canary_deployment_time=10:00 UTC; region=EMEA"
+  },
+  {
+    "id": 6,
+    "input": "As part of the IRB amendment for protocol PRO-21-4876 on post-vaccination arrhythmias, find authoritative references on the incidence and risk modifiers of peri-procedural atrial fibrillation after mRNA COVID-19 vaccination in adults over 60, prioritizing peer-reviewed cohort studies and systematic reviews and noting any analyses stratified by prior SARS-CoV-2 infection. | Parameters: population=adults over 60; stratification=prior SARS-CoV-2 infection; study_types=peer-reviewed cohort studies, systematic reviews"
+  },
+  {
+    "id": 7,
+    "input": "For the Q2 investor deck on grid expansion, confirm whether Nepal had at least 95% of its population with access to electricity by 2021; if it fell short, give me the exact percentage to cite. | Parameters: country=Nepal; year=2021; threshold=95%"
+  },
+  {
+    "id": 8,
+    "input": "In the delta/records-gw repository, check PR #1103 and tell me whether reviewers referenced SOC2 control CC6.6 or linked JIRA ticket COMP-3229 anywhere, and identify who made those notes. | Parameters: repository=delta/records-gw; pull_request=1103; search_terms=SOC2 control CC6.6,JIRA ticket COMP-3229; author=reviewer"
+  },
+  {
+    "id": 9,
+    "input": "We’re updating screening criteria for the Long COVID clinic at St. Elora Health—find recently posted prospective or cross-sectional studies that define objective thresholds on active stand or tilt-table testing for orthostatic intolerance in post-COVID adults, and list the exact HR/BP criteria, sample sizes, and time since infection. | Parameters: study_type=prospective or cross-sectional; topic=orthostatic intolerance in post-COVID adults; testing_type=active stand or tilt-table testing; publication_date=recently posted"
+  },
+  {
+    "id": 10,
+    "input": "For our reproduction plan, pull the precise optimizer and schedule settings from 'LoRA: Low-Rank Adaptation of Large Language Models' (arXiv:2106.09685)—beta1, beta2, weight decay, learning rate, warmup, and batch size—and identify where in the paper (section or appendix) each value is stated. | Parameters: arxiv_id=arXiv:2106.09685; parameters=beta1, beta2, weight decay, learning rate, warmup, batch size"
+  },
+  {
+    "id": 11,
+    "input": "For issue #452 'Migrate billing to Stripe' in the copper-saas/billing repo, spin off a scoped task under it to handle webhook retries and idempotency keys, assign it to @sara-ivo with the backend and priority:high labels, and link to docs/payments/webhooks.md in the description. | Parameters: issue_number=#452; task_description=webhook retries and idempotency keys; assignee=@sara-ivo; labels=backend, priority:high; documentation_link=docs/payments/webhooks.md"
+  },
+  {
+    "id": 12,
+    "input": "On the 'publish-docker' workflow triggered by tag 'v1.12.0' in 'acme/edge-proxy', identify any matrix job targeting 'ubuntu-22.04' that failed and provide the direct URL to that job. | Parameters: workflow_name=publish-docker; repository=acme/edge-proxy; tag=v1.12.0; target_os=ubuntu-22.04; status=failed"
+  },
+  {
+    "id": 13,
+    "input": "Check the 'Nightly E2E' workflow run on branch 'e2e/safari' in 'contoso/mobile-app' that started around 01:00 UTC today, and provide the run number, URL, status, duration (based on start and completion times), and who initiated it. | Parameters: workflow_name=Nightly E2E; branch=e2e/safari; repository=contoso/mobile-app; start_time=01:00 UTC today"
+  },
+  {
+    "id": 14,
+    "input": "Ahead of our options flow wrap, identify which of GME, AMC, and HOOD posted the largest uptick in retail activity on Mar 31, 2025 versus Mar 28, 2025, and quantify the change. | Parameters: stocks=GME,AMC,HOOD; date_a=Mar 31, 2025; date_b=Mar 28, 2025"
+  },
+  {
+    "id": 15,
+    "input": "For the failed nightly build on 'search-indexer' kicked off by the 02:00 UTC cron on 2025-09-08 (workflow run ID 121938475), pull the complete CI log archive so Legal can audit the third‑party installer outputs captured during setup. | Parameters: workflow_name=search-indexer; run_id=121938475; triggered_at=2025-09-08 02:00 UTC"
+  },
+  {
+    "id": 16,
+    "input": "For orbit-labs/cloud-kms, detach the child issue #4332 'RotateCerts job flakes' from the parent issue #4290 'Hardening: production readiness' so it no longer shows up under that epic. | Parameters: repository=orbit-labs/cloud-kms; parent_issue=#4290; child_issue=#4332"
+  },
+  {
+    "id": 17,
+    "input": "Our Discourse-to-GitHub migration for lumos-analytics/data-pipeline needs a mapping; list the available GitHub Discussions category names with their IDs in that repo so the import job can route each topic correctly. | Parameters: repository=lumos-analytics/data-pipeline"
+  },
+  {
+    "id": 18,
+    "input": "Our carbon‑adjusted freight model needs a reality check: what was Japan’s CO2 emissions per capita in 2019, in metric tons, so we can calibrate the baseline for the 'APAC shipping' scenario? | Parameters: country=Japan; year=2019; unit=metric tons"
+  },
+  {
+    "id": 19,
+    "input": "I’m preparing contributor onboarding material—summarize how many unassigned issues exist in harbor-analytics/data-ingestion with labels 'help wanted' or 'good first issue' created since July 1, 2025, and break the counts down by label, covering the full set even if the list spans multiple pages. | Parameters: repository=harbor-analytics/data-ingestion; labels=help wanted, good first issue; created_at=>= July 1, 2025; state=unassigned"
+  },
+  {
+    "id": 20,
+    "input": "Before Thursday’s client review, draft a concise explainer that spells out the current front‑end sales charge breakpoints, 12b‑1/service fees, and gross versus net expense ratio for American Funds The Growth Fund of America Class A (AGTHX), and confirm whether a $125,000 purchase qualifies for a reduced load via rights of accumulation or a letter of intent. | Parameters: fund=AGTHX; confirmation_question=whether a $125,000 purchase qualifies for reduced load via rights of accumulation or a letter of intent"
+  },
+  {
+    "id": 21,
+    "input": "Before I cut the 2.8.0 release of orbitworks/billing-service, can you tell me which active branches are still open there—especially anything under 'release/' or 'hotfix/'—so I can ping the owners? | Parameters: repository=orbitworks/billing-service; state=active; branch_patterns=release/hotfix"
+  },
+  {
+    "id": 22,
+    "input": "Before I reply to Escalation INC-8732, I need to know if the 'mask-ssn-in-logs' patch associated with PR 588 on payments-gateway was actually merged yesterday or is still awaiting action. | Parameters: patch_name=mask-ssn-in-logs; pr_number=588; repository=payments-gateway; date=yesterday"
+  },
+  {
+    "id": 23,
+    "input": "Ahead of Friday’s incident review, pull the most active threads across the 'data-foundry' org from last month that include the 'oncall' tag or discuss deprecations in the 'stream-router' service. | Parameters: org=data-foundry; time_range=last month; tags=oncall; discussion_topics=stream-router deprecations"
+  },
+  {
+    "id": 24,
+    "input": "For the policy brief on algorithmic fairness, attach the full-text PDF of “Gender Shades: Intersectional Accuracy Disparities in Commercial Gender Classification” (Buolamwini & Gebru, 2018) to POL-384, using whichever version the index page recommends. | Parameters: policy_brief=POL-384; version=index_page_recommended"
+  },
+  {
+    "id": 25,
+    "input": "For the 'gov-audit-2024' compliance package on our fintech platform, I need a current inventory of all security-focused rule sources our server exposes for Python and Go, and flag any languages where we don’t have a security ruleset installed. | Parameters: languages=Python, Go"
+  },
+  {
+    "id": 26,
+    "input": "I'm drafting a compliance footnote and need the exact, verbatim definition of (ε, δ)-differential privacy used in 'Deep Learning with Differential Privacy' (arXiv:1607.00133), plus the epsilon and delta values they report for their MNIST experiment; please return the quoted definition and those two numbers with the section title and page number. | Parameters: doi=arXiv:1607.00133; section_title=Definition of (ε, δ)-Differential Privacy; experiment=MNIST"
+  },
+  {
+    "id": 27,
+    "input": "For tomorrow’s standup, summarize what reviewers asked to change on nebula-commerce/order-service PR 958 (branch: feature/partial-refunds), with emphasis on any split-payment edge cases, and highlight any open questions the author hasn’t replied to yet. | Parameters: pr_number=958; repository=nebula-commerce/order-service; branch=feature/partial-refunds; split_payment_edge_cases=true; open_questions=true"
+  },
+  {
+    "id": 28,
+    "input": "For northwind-io/data-ingest, retrieve the record for the credential exposure that was raised on 2025-08-14 for a Slack webhook token (alert ID 8739) and send me the rule that triggered it, the precise location (file and line), who dismissed or resolved it, and a permalink I can share in our audit thread. | Parameters: alert_id=8739; date=2025-08-14; credential_type=Slack webhook token"
+  },
+  {
+    "id": 29,
+    "input": "For the compliance summary on American Funds The Growth Fund of America A (AGTHX), confirm for each of the last 10 trading days that the public offering price reflected the 5.75% front‑end sales charge relative to NAV and that the redemption price tracked NAV; list the daily spreads and flag any day deviating by more than 0.10%. | Parameters: fund=AGTHX; days=last 10 trading days; sales_charge=5.75%; deviation_threshold=0.10%; check_public_price=true; check_redemption_price=true"
+  },
+  {
+    "id": 30,
+    "input": "The 2025-09-09 01:30 UTC execution of the 'ETL Full Load' workflow in acme/data-lake flaked; extract the error output from any job that exited non-zero in that run and email it to dwh-oncall@acme.io with subject 'ETL nightly failure details'. | Parameters: workflow_name=ETL Full Load; execution_time=2025-09-09 01:30 UTC; repository=acme/data-lake; exit_code=non-zero"
+  },
+  {
+    "id": 31,
+    "input": "Before I write the reconciliation tests in dbt for model finance_cf_recon, I need to see exactly which cash flow line items you carry (including edge cases like restricted cash movements, foreign currency translation effects, and non-cash adjustments) and how you define them, to ensure Net change in cash ties out. | Parameters: model=finance_cf_recon; include_edge_cases=restricted cash movements, foreign currency translation effects, non-cash adjustments; constraint=Net change in cash ties out"
+  },
+  {
+    "id": 32,
+    "input": "I’m trying to confirm the default branch for helixlabs/mobile-app and whether long‑lived branches like 'develop' or 'staging' still exist; share their exact names if they’re present. | Parameters: repository=helixlabs/mobile-app; branch_names=develop,staging"
+  },
+  {
+    "id": 33,
+    "input": "Before I finalize wb_series_crosswalk.xlsx for the ingest pipeline, compile the precise World Bank indicator IDs and labels for “GDP per capita, PPP (constant 2017 international $)”, “Manufacturing, value added (% of GDP)”, and “Under-5 mortality rate (per 1,000 live births)” to avoid mixing similarly named series. | Parameters: indicator_1=GDP per capita, PPP (constant 2017 international $); indicator_2=Manufacturing, value added (% of GDP); indicator_3=Under-5 mortality rate (per 1,000 live births)"
+  },
+  {
+    "id": 34,
+    "input": "On the 'publish-docker' workflow triggered by tag 'v1.12.0' in 'acme/edge-proxy', identify any matrix job targeting 'ubuntu-22.04' that failed and provide the direct URL to that job. | Parameters: workflow_name=publish-docker; tag=v1.12.0; repository=acme/edge-proxy; target=ubuntu-22.04; status=failed"
+  },
+  {
+    "id": 35,
+    "input": "In the freshcart/web-frontend project, drop issue #1003 'Migrate coupon code UI' from the sub-issues of #982 'Cart & checkout revamp' because that work is being tracked elsewhere. | Parameters: project=freshcart/web-frontend; parent_issue_id=982; child_issue_id=1003"
+  },
+  {
+    "id": 36,
+    "input": "I've joined the on-call rotation for 'northstar/incident-bot'—make sure I'm following the repository so I get notified about new issues, pull requests, and discussions as they happen. | Parameters: repository=northstar/incident-bot; types=issues,pull_requests,discussions"
+  },
+  {
+    "id": 37,
+    "input": "On my in-progress review for PR #472 in the infra/provisioner repo (branch 'feat/private-link-rds'), add a note on the diff for terraform/modules/rds/main.tf around line 87 asking to set storage_encrypted = true and to specify kms_key_id = \"alias/prod-rds\", referencing SEC-219. | Parameters: pr_number=472; repository=infra/provisioner; branch=feat/private-link-rds; file_path=terraform/modules/rds/main.tf; line_number=87; note_content=set storage_encrypted = true and specify kms_key_id = \"alias/prod-rds\", referencing SEC-219"
+  },
+  {
+    "id": 38,
+    "input": "Turn the info already on my GitHub account into a concise, 120-character profile tagline that includes my full name, current company, and the year I joined. | Parameters: full_name=user's full name; current_company=user's current company; year_joined=year joined"
+  },
+  {
+    "id": 39,
+    "input": "For the 'Deploy to Staging' workflow in the 'northwind/frontend' repo triggered by a repository_dispatch event named 'staging_release' on 2025-09-05 at 10:32 UTC, report the run ID, event type, actor, start and end timestamps, and the final status/conclusion. | Parameters: workflow_name=Deploy to Staging; repository=northwind/frontend; event_type=repository_dispatch; event_name=staging_release; trigger_date=2025-09-05 at 10:32 UTC"
+  },
+  {
+    "id": 40,
+    "input": "Please help me allocate cost basis for my AT&T holdings after the WarnerMedia spin-off into Warner Bros. Discovery in April 2022: I need the official effective date, the distribution ratio, and any cash-in-lieu guidance so I can split the basis for 1,250 T shares purchased on 2019-07-15 between T and the new WBD position. | Parameters: effective_date=April 2022; distribution_ratio=T/WBD ratio; cash_in_lieu=guidance; shares=1,250; purchase_date=2019-07-15; companies=AT&T, Warner Bros. Discovery"
+  },
+  {
+    "id": 41,
+    "input": "Pull the billable minutes and artifact/cache storage for the 'ci-release.yml' workflow run triggered by tag 'v2.3.7' in the 'orbitalsys/telemetry-service' repo on 2025-08-14 02:11 UTC, broken down by runner OS, for Platform Ops chargeback. | Parameters: workflow_name=ci-release.yml; tag=v2.3.7; repository=orbitalsys/telemetry-service; date_time=2025-08-14 02:11 UTC; breakdown_by=runner OS; chargeback=Platform Ops"
+  },
+  {
+    "id": 42,
+    "input": "For our April 2023 trade blotter review, pull the daily NAV, public offering price, and redemption price for American Funds EuroPacific Growth Fund Class A (AEPGX) from 2023-04-01 through 2023-04-30 and flag any dates where the spread between offering and redemption exceeded 0.75%. | Parameters: fund_code=AEPGX; start_date=2023-04-01; end_date=2023-04-30; spread_threshold=0.75%"
+  },
+  {
+    "id": 43,
+    "input": "Do a quick pass on our monorepo PR https://github.com/BetterTrips/trip-platform/pull/593 where we introduce the 'feature/itinerary-resync' job; I’m especially concerned about exception handling in the Kafka consumer, inconsistent log levels, and whether the added integration tests cover the retry backoff. | Parameters: pr_url=https://github.com/BetterTrips/trip-platform/pull/593; checkpoints=exception_handling_in_kafka_consumer, inconsistent_log_levels, integration_tests_coverage_for_retry_backoff"
+  },
+  {
+    "id": 44,
+    "input": "Ahead of the 1.12.0 cut, confirm whether the 'OAuth callback loop on Safari' bug in cloudveil/auth-proxy has an assignee, which labels it carries, and if it's still open, so I can decide if it blocks the release. | Parameters: repository=cloudveil/auth-proxy; issue_title=OAuth callback loop on Safari; version=1.12.0 cut"
+  },
+  {
+    "id": 45,
+    "input": "GitHub pinged us about an 'AWS key exposed' issue in hightower-labs/mobile-app last month; grab the specific alert entry (ID 552), including whether it's still open, the detection source, the commit and path it points to, and any remediation guidance text, so I can brief the on-call. | Parameters: alert_id=552; status=open; detection_source=AWS key exposed"
+  },
+  {
+    "id": 46,
+    "input": "For our lab wiki, archive the final typeset PDF of “Genome‑wide association study identifies new loci for migraine susceptibility” (PMID: 21045636) and capture the corresponding author’s email exactly as printed on the first page. | Parameters: pmid=21045636"
+  },
+  {
+    "id": 47,
+    "input": "For PR #5679 'migrate-vue2-to-vue3' targeting 'frontend-rewrite', identify components where v-model usage changed semantics (for example, .sync removed or emit('update:modelValue') added), and provide file paths with line ranges to review. | Parameters: pr_number=5679; title=migrate-vue2-to-vue3; target=frontend-rewrite; change_type=v-model semantics change"
+  },
+  {
+    "id": 48,
+    "input": "Please fetch the 'ios-adhoc-build' zip produced by the GitHub Actions run for commit 9f3acd1 on branch release/1.4.2 in the acme/mobile-shopping-app repo, and drop me a shareable link so Product can install it on the test devices. | Parameters: repository=acme/mobile-shopping-app; branch=release/1.4.2; commit=9f3acd1; artifact_name=ios-adhoc-build"
+  },
+  {
+    "id": 49,
+    "input": "Export the full GitHub Actions logs from the 'infra/terraform' apply run tied to PR #1432 (merge commit 6c0d1e9) so we can attach them to change record CHG-2025-0910 for CAB review. | Parameters: pr_number=1432; merge_commit=6c0d1e9; change_record=CHG-2025-0910; workflow_name=infra/terraform apply"
+  },
+  {
+    "id": 50,
+    "input": "For the 'deploy-prod' workflow run triggered by tag v2.11.3 in the lumina/checkout-service repository at 03:14 UTC today, collect the console output from every job that failed and attach those logs to incident ticket IM-742 so the on-call can start the postmortem. | Parameters: workflow_name=deploy-prod; repository=lumina/checkout-service; tag=v2.11.3; incident_ticket=IM-742; job_status=failed"
+  },
+  {
+    "id": 51,
+    "input": "Start a public-facing tracker in the acme-corp/edge-proxy repository documenting that the 1.9.0 Alpine Docker image crashes on arm64 with SIGSEGV when parsing large headers; include reproduction steps from PR #482, reference commit 3c9b2d8, and cc @edge-team and @secops with severity P1. | Parameters: repository=acme-corp/edge-proxy; title=1.9.0 Alpine Docker image crashes on arm64 with SIGSEGV when parsing large headers; severity=P1; mentions=@edge-team, @secops; pr=482; commit=3c9b2d8; visibility=public"
+  },
+  {
+    "id": 52,
+    "input": "I’m evaluating retry semantics in Go—locate projects that declare a sentinel error named ErrTemporary (as a var or type) that’s checked inside exponential backoff loops using context.Context; share links to the error’s definition and one representative usage location. | Parameters: error_name=ErrTemporary; check_context=context.Context; loop_type=exponential backoff"
+  },
+  {
+    "id": 53,
+    "input": "Security asked for confirmation: in PR #2897 'deps/bump-jetty-11.0.17', were any build files (pom.xml, build.gradle, or build.gradle.kts) modified within services/catalog, services/checkout, or gateway, and did we touch any Dockerfiles? | Parameters: pr_number=2897; directories=services/catalog, services/checkout, gateway; files=pom.xml, build.gradle, build.gradle.kts, Dockerfiles"
+  },
+  {
+    "id": 54,
+    "input": "Before the PM huddle, sanity-check if mom-and-pop flow chased SMCI’s run on 2025-04-01 and 2025-04-02, and whether PLTR and NVDA showed the same pattern on those dates versus the prior Friday (2025-03-28); a one-line verdict per day is fine. | Parameters: stocks=SMCI, PLTR, NVDA; dates=2025-04-01, 2025-04-02; reference_date=2025-03-28"
+  },
+  {
+    "id": 55,
+    "input": "For the repo orbit-labs/payments-service, update issue #902 currently titled \"Webhook retries stuck\" to \"Webhook retries stuck due to idempotency key conflict\", add the labels sev1, oncall, and customer-impact, remove triage-needed, set the milestone to \"Q3.3 Hotfixes\", reassign it from @mike-barton to @sasha-d, and append a comment linking to PagerDuty incident INC-7845 and the failing job run from 2025-09-07 03:10 UTC. | Parameters: issue_number=902; title=Webhook retries stuck due to idempotency key conflict; labels_add=sev1, oncall, customer-impact; labels_remove=triage-needed; milestone=Q3.3 Hotfixes; assignee=@sasha-d; comment=PagerDuty incident INC-7845 and failing job run from 2025-09-07 03:10 UTC"
+  },
+  {
+    "id": 56,
+    "input": "Before we tag v1.12.0 for billing-service (project key fintech.billing), confirm whether the latest static analysis on main has cleared our release checks; if it hasn’t, just tell me if it’s currently failing. | Parameters: project_key=fintech.billing; branch=main"
+  },
+  {
+    "id": 57,
+    "input": "Ahead of our translational oncology meeting, identify fresh preprints from this year that test patient-derived tumor organoid and autologous T cell co-culture systems for predicting immunotherapy response, and compare assay throughput, predictive accuracy vs. clinical outcomes, and reported failure modes. | Parameters: year=this year; systems=patient-derived tumor organoid and autologous T cell co-culture systems; metrics=assay throughput, predictive accuracy vs. clinical outcomes, reported failure modes"
+  },
+  {
+    "id": 58,
+    "input": "For the Q2 compliance audit, I need the list of files and line-change stats touched by the commit that closed JIRA OPS-312 in orbit-labs/kite-ops (short SHA 7f41d2c), along with the full commit message. | Parameters: jira_issue=OPS-312; repository=orbit-labs/kite-ops; commit_sha=7f41d2c"
+  },
+  {
+    "id": 59,
+    "input": "Ahead of tomorrow’s CAB review, pull the full list of child tickets underneath tracking issue #1762 in the mammoth-io/infra repo, and include their current state so we can spot any blockers. | Parameters: issue_number=1762; repository=mammoth-io/infra"
+  },
+  {
+    "id": 60,
+    "input": "In the delta/records-gw repository, check PR #1103 and tell me whether reviewers referenced SOC2 control CC6.6 or linked JIRA ticket COMP-3229 anywhere, and identify who made those notes. | Parameters: repository=delta/records-gw; pr_number=1103; reference_soc2_control_cc6_6=SOC2 control CC6.6; jira_ticket=COMP-3229"
+  },
+  {
+    "id": 61,
+    "input": "Before sending the release announcement for v2.4.1 of the acme-payments service, tell me who approved PR #4821 (branch: feature/payment-retry) in the acme-payments/backend repo, who requested changes, and whether any review threads are still open. | Parameters: pr_number=4821; branch=feature/payment-retry; repository=acme-payments/backend"
+  },
+  {
+    "id": 62,
+    "input": "Our compliance team flagged inconsistent labels for American Funds The Growth Fund of America; confirm the official share class display names and corresponding master identifiers for AGTHX (Class A), GFACX (Class C), GFAFX (F-1), and RGAGX (R-6) as recognized by the primary fund data feed we use. | Parameters: fund_codes=AGTHX, GFACX, GFAFX, RGAGX; data_feed=primary fund data feed"
+  },
+  {
+    "id": 63,
+    "input": "The copy updates merged to 'main' an hour ago; I need PR #2217 'feat/pricing-page-a11y' to include those changes and clear the 'Out-of-date with base branch' gate before I hand it to QA. | Parameters: pr_number=2217; repository=claude-ai/claude-code; status=Out-of-date with base branch"
+  },
+  {
+    "id": 64,
+    "input": "I need an inventory of code-quality projects across our Payments domain—anything with keys starting 'acme-pay-' or names containing 'checkout'—including each project’s key, visibility (public/private), and tags for Legal’s review. | Parameters: key_prefix=acme-pay-; name_contains=checkout; include=key, visibility, tags"
+  },
+  {
+    "id": 65,
+    "input": "QA checks for PR #932 \"feature/sso-saml\" in internal-auth/service were skipped because secrets.GCP_KEY was missing when the checks started; I need those checks executed again for the existing run 487265912 without creating a new commit, so QA can merge before tonight’s freeze. | Parameters: pull_request=PR #932; repository=internal-auth/service; run_id=487265912"
+  },
+  {
+    "id": 66,
+    "input": "For our Back-to-School 2025 email sequence (Mailchimp campaign IDs: bts-25-wave1 and bts-25-wave2), pull the daily click-to-open rate from Aug 5–Aug 25, flag any day below 10%, and highlight day-to-day swings greater than 3 percentage points. | Parameters: campaign_ids=bts-25-wave1, bts-25-wave2; start_date=Aug 5; end_date=Aug 25; threshold_low=10%; threshold_high=3 percentage points"
+  },
+  {
+    "id": 67,
+    "input": "I need an inventory of code-quality projects across our Payments domain—anything with keys starting 'acme-pay-' or names containing 'checkout'—including each project’s key, visibility (public/private), and tags for Legal’s review. | Parameters: key_prefix=acme-pay-; name_contains=checkout"
+  },
+  {
+    "id": 68,
+    "input": "Before Thursday’s client review, draft a concise explainer that spells out the current front‑end sales charge breakpoints, 12b‑1/service fees, and gross versus net expense ratio for American Funds The Growth Fund of America Class A (AGTHX), and confirm whether a $125,000 purchase qualifies for a reduced load via rights of accumulation or a letter of intent. | Parameters: fund=American Funds The Growth Fund of America Class A (AGTHX); purchase_amount=125000; qualification_check=rights_of_accumulation_or_letter_of_intent"
+  },
+  {
+    "id": 69,
+    "input": "Could you drop a note under glimmer-labs/pixel-sculptor#1287 thanking @mariakoval for the crash trace, include https://ci.glimmer.dev/runs/78421#artifacts for the patched build, and ask them to retry with v2.3.4-rc3 on macOS 14.6 (Sonoma), tagging @crashwatch for visibility? | Parameters: issue_number=1287; url=https://ci.glimmer.dev/runs/78421#artifacts; version=v2.3.4-rc3; os=macOS 14.6 (Sonoma); tag=@crashwatch"
+  },
+  {
+    "id": 70,
+    "input": "Before we feature Schwab Value Advantage Money Fund – Investor Shares (SWVXX) as the default sweep, verify that its NAV held at $1.00 for each of the last 10 trading days and provide the daily offering and redemption prices so product can plot micro‑variations. | Parameters: fund=SWVXX; date_range=last 10 trading days; nav_value=$1.00; price_type=daily_offering_redemption_prices"
+  },
+  {
+    "id": 71,
+    "input": "Export a plain-text list of GitHub usernames for everyone in the 'ios-platform' team under 'ShopStack' so I can paste it into our Fastlane match access control notes. | Parameters: team=ios-platform; organization=ShopStack"
+  },
+  {
+    "id": 72,
+    "input": "Verify the official performance benchmark index for Vanguard Wellington Fund Admiral Shares (VWENX), including the benchmark name, index ticker if applicable, and any effective dates for benchmark changes since 2020. | Parameters: fund_ticker=VWENX; include_benchmark_name=true; include_index_ticker=true; date_range=since 2020"
+  },
+  {
+    "id": 73,
+    "input": "Our nightly CRM dedup job constructs customer keys as {country}-{accountId}; update the existing records so the country segment uses standard two-letter codes for entries like España, Brasil, and Viet Nam, ensuring future merges don’t misfire due to inconsistent naming. | Parameters: country_names=España, Brasil, Viet Nam"
+  },
+  {
+    "id": 74,
+    "input": "Swap in the regenerated SVGs for the 24px icon set (assets/icons/24/*.svg), update icons.json to reflect the new glyph names, and remove the deprecated 'ic_share_alt.svg' in the 'cobalt-ui-kit' repo on 'feat/new-iconography' tied to DESIGN-782, with the change appearing as a single atomic update before we cut 2.8.0-beta. | Parameters: repository=cobalt-ui-kit; branch=feat/new-iconography; issue=DESIGN-782; change=atomic; deprecated_file=ic_share_alt.svg; path=assets/icons/24/*.svg"
+  },
+  {
+    "id": 75,
+    "input": "I need the usage details (total minutes and storage) for the 'deploy-prod' pipeline run number 311 in 'atlas/retail-frontend' that executed at 2025-07-22 19:05 UTC, with a breakdown by job so we can audit an unexpected cost spike. | Parameters: pipeline_name=deploy-prod; run_number=311; repository=atlas/retail-frontend; execution_time=2025-07-22 19:05 UTC; breakdown=job"
+  },
+  {
+    "id": 76,
+    "input": "Before finalizing the slide deck, confirm whether the PDF of arXiv:1706.03762 (“Attention Is All You Need”) labels Figure 2 exactly as “The Transformer — model architecture,” tell me which page it appears on, and report the total number of pages in that PDF. | Parameters: doi=arXiv:1706.03762; figure_number=2; label=The Transformer — model architecture; total_pages=required"
+  },
+  {
+    "id": 77,
+    "input": "Open a code review to merge 'release/2025.09' into 'main' on the 'northwind/erp-web' repository with the title 'chore: Q3 release candidate', paste the release notes from CHANGELOG.md into the description, set it to ready for review, and ask @pm-kelly and @qa-darren to take a look. | Parameters: repository=northwind/erp-web; source_branch=release/2025.09; target_branch=main; title=chore: Q3 release candidate; state=ready; reviewers=@pm-kelly, @qa-darren"
+  },
+  {
+    "id": 78,
+    "input": "For the risk screen on high-volatility EV names, I need Rivian (RIVN)’s market cap, 52-week range, and whether it has any dividend on record, plus its P/E if available, to tag it correctly in the small-cap/no-dividend bucket. | Parameters: ticker=RIVN; metric=pe_ratio"
+  },
+  {
+    "id": 79,
+    "input": "Tell me the container image tag used for api-gateway in deploy/k8s/prod/gateway.yaml and whether cpu and memory limits are set in that manifest at commit 9f3a2d7 in the ops/edge-platform repo. | Parameters: file_path=deploy/k8s/prod/gateway.yaml; commit_hash=9f3a2d7; repo=ops/edge-platform; image_tag=api-gateway; resource_limits=cpu, memory"
+  },
+  {
+    "id": 80,
+    "input": "Our compliance team flagged inconsistent labels for American Funds The Growth Fund of America; confirm the official share class display names and corresponding master identifiers for AGTHX (Class A), GFACX (Class C), GFAFX (F-1), and RGAGX (R-6) as recognized by the primary fund data feed we use. | Parameters: fund_codes=AGTHX, GFACX, GFAFX, RGAGX"
+  },
+  {
+    "id": 81,
+    "input": "Someone manually kicked off the 'dbt_nightly_full_refresh' pipeline in analytics/warehouse from branch maintenance/dbt-1.8-upgrade at 16:05 UTC and it's chewing through Snowflake credits; abort that ongoing execution (run #14382) but leave tonight’s midnight schedule untouched. | Parameters: pipeline_name=dbt_nightly_full_refresh; branch=maintenance/dbt-1.8-upgrade; run_id=14382"
+  },
+  {
+    "id": 82,
+    "input": "For PAY-784, identify when src/payments/refund/RefundService.java was moved out of src/payments/core in the ledger-engine project, and include the file’s previous path, the commit SHA that performed the rename, and the author. | Parameters: file_name=RefundService.java; previous_path=src/payments/core/RefundService.java; repository=ledger-engine; commit_sha=SHA-1234567890; author=Author Name"
+  },
+  {
+    "id": 83,
+    "input": "Investigate why the JQL query text ~ \"rollback\" is slower in production: collect current JVM heap/GC configuration, indexer status and queue depth, last reindex duration, and database version/collation, and highlight any mismatches relative to staging. | Parameters: jql_query=text ~ \"rollback\"; environment=production; compare_to=staging"
+  },
+  {
+    "id": 84,
+    "input": "Locate the formal retraction notice associated with the 1998 Lancet paper by Andrew Wakefield on MMR vaccines and autism, and provide the DOIs for both the retraction and the original article along with the publisher imprint. | Parameters: author=Andrew Wakefield; year=1998; title=MMR vaccines and autism; journal=Lancet"
+  },
+  {
+    "id": 85,
+    "input": "For our Q4 compliance review, I need an inventory of all branches in paynova/payments-gateway that were updated in the last 30 days and start with 'feature/PCI-', so I can cross-reference them with JIRA tickets. | Parameters: repository=paynova/payments-gateway; branch_name_pattern=feature/PCI-; date_range=last_30_days"
+  },
+  {
+    "id": 86,
+    "input": "Can you sweep all public repos under 'borealis-labs' for open bug reports that include the phrase 'PG::UndefinedTable' since 2025-07-01, and summarize the repository, label set, and who it's currently assigned to for each? | Parameters: repository_owner=borealis-labs; state=open; search_phrase=PG::UndefinedTable; created_after=2025-07-01"
+  },
+  {
+    "id": 87,
+    "input": "I’m updating the “Supported Tech” appendix in our developer handbook; produce the definitive list of programming languages this environment can run and include a one-sentence description of the typical use case for each. | Parameters: appendix=Supported Tech"
+  },
+  {
+    "id": 88,
+    "input": "Export a plain-text list of GitHub usernames for everyone in the 'ios-platform' team under 'ShopStack' so I can paste it into our Fastlane match access control notes. | Parameters: team_name=ios-platform; organization=ShopStack"
+  },
+  {
+    "id": 89,
+    "input": "Identify preprints from 2022–2025 that study the security of the Fiat–Shamir transform in the quantum random oracle model under non-uniform adversaries, and extract the main theorem conditions, assumptions, and any noted separations. | Parameters: year_range=2022–2025; study_topic=security of Fiat–Shamir transform in quantum random oracle model under non-uniform adversaries; elements_to_extract=main theorem conditions, assumptions, separations"
+  },
+  {
+    "id": 90,
+    "input": "I'm compiling the Q3 postmortem and need to know whether 'warehouse-ops/src/legacy/batch' is in worse shape than 'warehouse-ops/src/pipelines/v2'—please give me their latest maintainability ratings and duplicated lines percentage so I can prioritize the refactor backlog. | Parameters: directory_a=warehouse-ops/src/legacy/batch; directory_b=warehouse-ops/src/pipelines/v2; metrics=maintainability_rating, duplicated_lines_percentage"
+  },
+  {
+    "id": 91,
+    "input": "Before kicking off the 2 a.m. 'full-scan' job on our monorepo 'pegasus', confirm whether the SonarQube instance at sonar.infra.avalon.local is fully up or in a degraded state; last night the quality gate hung for 45 minutes. | Parameters: instance_url=sonar.infra.avalon.local"
+  },
+  {
+    "id": 92,
+    "input": "In the SPRINT trial paper (PMID: 26551272), does the abstract explicitly state the systolic blood-pressure targets for the intensive and standard-treatment groups and list the components of the primary composite outcome, and if so, provide the exact sentence(s) as written. | Parameters: pmid=26551272; elements=systolic_blood_pressure_targets, primary_composite_outcome"
+  },
+  {
+    "id": 93,
+    "input": "Compare the post-FOMC reaction in SPY by listing the 15 trading days centered on 2024-06-12 and flag any day where the close-to-close return exceeded 1.2% alongside that day's total volume and high–low range; export as a CSV for the macro-desk recap. | Parameters: date_center=2024-06-12; days_range=15; threshold_return=1.2%; metrics=total_volume,high_low_range; export_format=CSV; recipient=macro-desk"
+  },
+  {
+    "id": 94,
+    "input": "Compare the post-FOMC reaction in SPY by listing the 15 trading days centered on 2024-06-12 and flag any day where the close-to-close return exceeded 1.2% alongside that day's total volume and high–low range; export as a CSV for the macro-desk recap. | Parameters: date=2024-06-12; days=15; return_threshold=1.2%; include_fields=close_to_close_return,volume,high_low_range; export_format=csv; destination=macro-desk_recap"
+  },
+  {
+    "id": 95,
+    "input": "In “Real-time wastewater metatranscriptomics for early detection of influenza outbreaks” (bioRxiv DOI: 10.1101/2022.08.19.504321v3), pull the precise sample counts and geographic sites for each sampling week as stated in the Results, noting any exclusions or missing weeks if the authors mention them. | Parameters: doi=10.1101/2022.08.19.504321v3; section=Results"
+  },
+  {
+    "id": 96,
+    "input": "For our dividend sustainability screen, compare The Coca‑Cola Company (KO), PepsiCo (PEP), and Keurig Dr Pepper (KDP) on payout ratio versus free cash flow coverage, 5‑year EBIT CAGR, and the most recent current and quick ratios, and flag any year‑over‑year deterioration. | Parameters: companies=KO, PEP, KDP; metrics=payout_ratio_vs_free_cash_flow_coverage, 5_year_EBIT_CAGR, current_ratio, quick_ratio; flag_deterioration=year_over_year"
+  },
+  {
+    "id": 97,
+    "input": "There's a notification in octo-org/mobile-app called 'Review requested on #1421: Migrate to Compose' that keeps resurfacing—what does it link to, what's the current status, and what triggered it to become active again? | Parameters: pull_request_number=1421"
+  },
+  {
+    "id": 98,
+    "input": "I accidentally hit Start review on PR #91 in monorail/web-console while skimming the diff for ticket CONSOLE-339 and I don't want any of those notes hanging around; make sure there's no pending review associated with my account on that PR. | Parameters: pr_number=91; repository=monorail/web-console; account=my_account"
+  },
+  {
+    "id": 99,
+    "input": "Ahead of our stability council, pull the open PRs in acme-corp/platform that mention \"flaky test\" in the title or description and were created in August 2025 by either @mira-chen or @diego-soto, excluding drafts. | Parameters: repository=acme-corp/platform; state=open; creator=@mira-chen, @diego-soto; search_term=flaky test"
+  },
+  {
+    "id": 100,
+    "input": "Before replying to customer SR-77148, check the GitHub ticket they linked—'Attachment upload fails on S3 multipart' in vantage/inbox-api—and let me know the status, last update time, and any linked PR mentioned in the issue body. | Parameters: issue_number=SR-77148; repository=vantage/inbox-api"
+  },
+  {
+    "id": 101,
+    "input": "The 'Static Analysis' stage for Jenkins job inventory-api#12342 is hanging; verify that our code quality backend is reachable from the build agent so we don’t burn another executor slot. | Parameters: job_id=inventory-api#12342"
+  },
+  {
+    "id": 102,
+    "input": "For our Windows build job, identify the newest stable release of junegunn/fzf on GitHub and provide the exact asset filename for the 64-bit ZIP so we can refresh the Chocolatey spec. | Parameters: repository=junegunn/fzf; architecture=64-bit; file_type=ZIP"
+  },
+  {
+    "id": 103,
+    "input": "Ahead of our international sleeve review, confirm American Funds EuroPacific Growth R6 (RERGX) shows positive YTD and provide its month-end trailing returns for 1mo, 3mo, YTD, 1yr, 3yr, 5yr, and 10yr to validate. | Parameters: fund=American Funds EuroPacific Growth R6 (RERGX); metrics=1mo, 3mo, YTD, 1yr, 3yr, 5yr, 10yr; ytd_positive=True"
+  },
+  {
+    "id": 104,
+    "input": "Our nightly staging deploy failed with missing migrations; check whether the 'db-migrate-accounts' change in the accounting-service repo has its PR still in draft/open or if it was closed without merging so I can troubleshoot the pipeline. | Parameters: repository=accounting-service; pr_name=db-migrate-accounts; status=draft/open"
+  },
+  {
+    "id": 105,
+    "input": "Our nightly staging deploy failed with missing migrations; check whether the 'db-migrate-accounts' change in the accounting-service repo has its PR still in draft/open or if it was closed without merging so I can troubleshoot the pipeline. | Parameters: repository=accounting-service; pr_title=db-migrate-accounts; state=open,draft"
+  },
+  {
+    "id": 106,
+    "input": "For the board memo on capital returns at JPMorgan Chase (JPM), quantify each quarter from Q1 2022 through Q2 2024 how much cash was used for share repurchases and dividends versus net debt issuance/repayment, and call out any quarter where total financing cash flow turned positive despite buybacks. | Parameters: institution=JPMorgan Chase (JPM); time_range=Q1 2022 to Q2 2024; metrics=share_repurchases,dividends,net_debt; highlight_positive_cash_flow=True"
+  },
+  {
+    "id": 107,
+    "input": "In the northwind/inventory-tracker repo, find any pull requests labeled \"do-not-merge\" or still marked as draft that are aimed at main so we can clean up the board before Sprint Sequoia closes. | Parameters: repository=northwind/inventory-tracker; labels=do-not-merge; state=draft; base_ref=main"
+  },
+  {
+    "id": 108,
+    "input": "Swap in the regenerated SVGs for the 24px icon set (assets/icons/24/*.svg), update icons.json to reflect the new glyph names, and remove the deprecated 'ic_share_alt.svg' in the 'cobalt-ui-kit' repo on 'feat/new-iconography' tied to DESIGN-782, with the change appearing as a single atomic update before we cut 2.8.0-beta. | Parameters: repository=cobalt-ui-kit; branch=feat/new-iconography; ticket=DESIGN-782; file_to_remove=ic_share_alt.svg"
+  },
+  {
+    "id": 109,
+    "input": "For acme-inc/platform-orchestrator, wrap up the 'feature/multi-region-failover' work by promoting PR #974 to the default branch once @nina-labs and @d-cho have signed off; it needs to be included in the 1.12.0-rc1 build. | Parameters: repository=acme-inc/platform-orchestrator; pr_number=974; build_version=1.12.0-rc1"
+  },
+  {
+    "id": 110,
+    "input": "For our dividend sustainability screen, compare The Coca‑Cola Company (KO), PepsiCo (PEP), and Keurig Dr Pepper (KDP) on payout ratio versus free cash flow coverage, 5‑year EBIT CAGR, and the most recent current and quick ratios, and flag any year‑over‑year deterioration. | Parameters: companies=KO, PEP, KDP; metrics=payout_ratio_vs_free_cash_flow_coverage, 5_year_EBIT_CAGR, current_ratio, quick_ratio; flag_deterioration=true"
+  },
+  {
+    "id": 111,
+    "input": "For the 'atlas-payments' monorepo, identify any new Blocker or Critical bugs detected in the 02:00 CI analysis last night for modules 'billing-core' and 'settlements-api', and return the file paths and current assignees so we can triage them in the 9am standup. | Parameters: repository=atlas-payments; modules=billing-core, settlements-api; severity=Blocker, Critical; ci_analysis_time=02:00 last night"
+  },
+  {
+    "id": 112,
+    "input": "Find the most recent successful run of the 'build-and-test.yml' workflow in 'northwind/app-ios' on the 'feature/paywall-refactor' branch and report the commit SHA and triggering actor. | Parameters: workflow_name=build-and-test.yml; repository=northwind/app-ios; branch=feature/paywall-refactor; status=success"
+  },
+  {
+    "id": 113,
+    "input": "Ahead of the wet lab sync, drop the PDF of “Highly accurate protein structure prediction with AlphaFold” (Jumper et al., Nature 2021) into bio-reading/alphafold, pulling it from the full-text link shown on its citation profile. | Parameters: title=Highly accurate protein structure prediction with AlphaFold; authors=Jumper et al.; journal=Nature; year=2021; destination=bio-reading/alphafold"
+  },
+  {
+    "id": 114,
+    "input": "Please revise the 'PostgreSQL backup recipe' snippet at https://gist.github.com/nadia-io/0f3c1a3b4d5e6f7a8b9c1d2e3f4a5b6c (file: README.md) by correcting the cron example to run at 02:15 UTC (15 2 * * *), updating the pg_dump command to include --no-owner, and inserting a note under Prerequisites that it requires pg_dump 14+. | Parameters: gist_id=nadia-io/0f3c1a3b4d5e6f7a8b9c1d2e3f4a5b6c; cron_schedule=15 2 * * *; pg_dump_command=pg_dump --no-owner; prerequisites_note=requires pg_dump 14+"
+  },
+  {
+    "id": 115,
+    "input": "I'm drafting CODEOWNERS across our client web repos; tell me which teams I'm a member of that contain 'Frontend' or 'Design Systems' in their names and give me their exact team slugs so I can reference them correctly. | Parameters: team_name_contains=Design Systems"
+  },
+  {
+    "id": 116,
+    "input": "I’m sanity‑checking the ‘cash burn’ narrative around Amazon (AMZN); compute annual free cash flow for fiscal years 2019–2024, identify which years were negative, and provide the three‑year rolling average free cash flow to illustrate volatility. | Parameters: fiscal_years=2019–2024; filter_negative=true; rolling_average=3-year"
+  },
+  {
+    "id": 117,
+    "input": "For our formulary committee packet, determine whether any randomized, double-blind trials head-to-head compare semaglutide 1.0 mg weekly versus tirzepatide 10 mg weekly in adults with type 2 diabetes on metformin monotherapy and report between-group differences in HbA1c and body weight at 40–52 weeks; if no exact match exists, identify the closest head-to-head RCT and state the key mismatch. | Parameters: drug_a=semaglutide 1.0 mg weekly; drug_b=tirzepatide 10 mg weekly; population=adults with type 2 diabetes on metformin monotherapy; outcomes=HbA1c, body weight; duration=40–52 weeks; exact_match=True"
+  },
+  {
+    "id": 118,
+    "input": "Right after deploying image 'api:2025.09.10-rc1' to 'api-us-east-1a-06', the instance began freezing for 20–30 seconds every few minutes starting at 09:12 UTC; determine whether this aligns with OOM killing, cgroup memory pressure, or disk I/O timeouts and report the first occurrence timestamp with the corresponding kernel message. | Parameters: image_id=api:2025.09.10-rc1; instance_id=api-us-east-1a-06; start_time=09:12 UTC"
+  },
+  {
+    "id": 119,
+    "input": "Start a review on PR #842 in acme/payments for the 'feature/surcharges-calculation' changes, title it 'Surcharges validation pass', link it to FIN-312, and keep it invisible to the author while I collect inline notes. | Parameters: pr_number=842; repository=acme/payments; title=Surcharges validation pass; link=FIN-312; visibility=invisible_to_author; change_branch=feature/surcharges-calculation"
+  },
+  {
+    "id": 120,
+    "input": "Pull the conversation titled “SRE: noisy pager overnight” started by Martin on 2025-07-03—discussion ID SRE-4411—and list the action items with owners and due dates. | Parameters: title=SRE: noisy pager overnight; started_by=Martin; start_date=2025-07-03; discussion_id=SRE-4411"
+  },
+  {
+    "id": 121,
+    "input": "For our cardiology service line’s Q4 update to the heart failure clinic education packet, pull the latest high-quality evidence on cardiovascular outcomes when GLP-1 receptor agonists are used in patients with HFpEF versus HFrEF, and highlight any randomized trials or meta-analyses from 2022–2025 that diverge from the 2019 consensus statement we still cite. | Parameters: year_range=2022–2025; study_type=randomized trials, meta-analyses; patient_condition=HFpEF vs HFrEF; diverge_from_2019_consensus=True"
+  },
+  {
+    "id": 122,
+    "input": "I’m updating the “Supported Tech” appendix in our developer handbook; produce the definitive list of programming languages this environment can run and include a one-sentence description of the typical use case for each."
+  },
+  {
+    "id": 123,
+    "input": "For fintech-inc/payments-gateway, take ownership of issue #1340 'Migrate to jose v5 and remove legacy ClaimsParser' and get a migration PR up that preserves backwards compatibility in /auth/token.ts, updates docs, and clears the deprecation warnings in Node 20. | Parameters: issue_number=#1340; preserves_backwards_compatibility=true; file_path=/auth/token.ts; updates_docs=true; clears_deprecation_warnings=true; node_version=Node 20"
+  },
+  {
+    "id": 124,
+    "input": "In the nebula/frontend project on the hotfix/checkout-bug branch, what is the default value of the enableCheckoutV2 flag in config/feature-flags.json, and which environments under config/environments/ override it? | Parameters: branch=hotfix/checkout-bug; file_path=config/feature-flags.json; environment_paths=config/environments/"
+  },
+  {
+    "id": 125,
+    "input": "In the preprint titled “Real-world effectiveness of Paxlovid in vaccinated adults: a retrospective cohort study” posted on 2022-11-09 on medRxiv (version 1), find the sample size reported in the abstract and the sample size described in the Methods, paste both lines verbatim with their page numbers, and tell me if they match. | Parameters: section=methods; preprint_id=medRxiv:10.1101/2022.11.09.2211303"
+  },
+  {
+    "id": 126,
+    "input": "Prepare a one-pager comparing alpha, beta, and Sharpe ratio for Parnassus Core Equity Investor (PRBLX) against the S&P 500 and its Large Blend peer group across 1-, 3-, and 10-year horizons, highlighting any material year-over-year shifts in these metrics. | Parameters: fund=Parnassus Core Equity Investor (PRBLX); benchmarks=S&P 500, Large Blend peer group; metrics=alpha, beta, Sharpe ratio; time_horizons=1-year, 3-year, 10-year; highlight=year-over-year shifts"
+  },
+  {
+    "id": 127,
+    "input": "Under OPS-641 \"Black Friday rollout,\" bump SEC-309 \"WAF rules update\" up to the second slot, right below OPS-642 \"Traffic ramp plan,\" since Akamai needs a two-day lead. | Parameters: task_id=SEC-309; position=second slot; reference_task=OPS-642"
+  },
+  {
+    "id": 128,
+    "input": "For acme/checkout-service PR #482 (feature/3ds2-auth-flow), I left some draft comments during standup and then decided to fold them into a single fresh review later—can you discard my in-progress review so the reviewers list no longer shows a pending submission from me? | Parameters: repository=acme/checkout-service; pr_number=482; state=in-progress"
+  },
+  {
+    "id": 129,
+    "input": "Ahead of Monday’s committee review, assess whether Deere & Co. (DE) is showing late-cycle risk by pulling its latest gross margin, operating margin, ROE, ROIC, net debt-to-EBITDA, and interest coverage, and compare each to the 5-year average to flag any outsized deviations. | Parameters: company=Deere & Co. (DE); metrics=gross margin, operating margin, ROE, ROIC, net debt-to-EBITDA, interest coverage; time_frame=5-year average"
+  },
+  {
+    "id": 130,
+    "input": "For the failed nightly build on 'search-indexer' kicked off by the 02:00 UTC cron on 2025-09-08 (workflow run ID 121938475), pull the complete CI log archive so Legal can audit the third‑party installer outputs captured during setup. | Parameters: workflow_run_id=121938475; repository=search-indexer; date=2025-09-08"
+  },
+  {
+    "id": 131,
+    "input": "I saved a pending review on the \"hotfix/SEC-771-xss-sanitizer\" PR in web-ui after commenting on the sanitizer ordering; please send my review now with the Comment option so Maya can reply before EOD. | Parameters: pull_request=hotfix/SEC-771-xss-sanitizer; state=pending; comment=Comment option"
+  },
+  {
+    "id": 132,
+    "input": "I’m finalizing the data dictionary for the 'treasury_cashflows' mart powering our Q3 liquidity dashboard; compile the full inventory of cash flow statement columns your dataset exposes, with a one-line description for each and tags for Operating, Investing, or Financing, so our stewards can approve lineage. | Parameters: mart=treasury_cashflows"
+  },
+  {
+    "id": 133,
+    "input": "On PR #742 in acme/inventory-service titled \"PROD-2312 fix duplicate SKU merge,\" I already left inline notes about the transaction boundary; go ahead and publish my review as Approve so ops can cut the 3.9.4 patch. | Parameters: pull_request=742; repository=acme/inventory-service"
+  },
+  {
+    "id": 134,
+    "input": "I’m preparing contributor onboarding material—summarize how many unassigned issues exist in harbor-analytics/data-ingestion with labels 'help wanted' or 'good first issue' created since July 1, 2025, and break the counts down by label, covering the full set even if the list spans multiple pages. | Parameters: labels=help wanted, good first issue; created_after=2025-07-01; state=unassigned"
+  },
+  {
+    "id": 135,
+    "input": "Before we cut the v2.4.0 release for acme/monorail-api, give me a concise summary of all unresolved third-party dependency vulnerabilities detected in the last 30 days, grouped by ecosystem (npm, pip, maven) and severity, and highlight any that reference a known CVE or lack an available fix. | Parameters: repository=acme/monorail-api; timeframe=last_30_days; ecosystems=npm, pip, maven; group_by=ecosystem, severity; highlight_cve=True; highlight_no_fix=True"
+  },
+  {
+    "id": 136,
+    "input": "Export a plain-text list of GitHub usernames for everyone in the 'ios-platform' team under 'ShopStack' so I can paste it into our Fastlane match access control notes. | Parameters: team_name=ios-platform; organization=ShopStack"
+  },
+  {
+    "id": 137,
+    "input": "For Monday’s desk brief, compare the net retail buy/sell imbalance for TSLA, TQQQ, and SQQQ across Mar 27, Mar 28, and Mar 31, 2025, and flag the date with the sharpest swing along with the ticker that drove it. | Parameters: tickers=TSLA, TQQQ, SQQQ; dates=Mar 27, 2025, Mar 28, 2025, Mar 31, 2025; analysis_type=sharpest_swing"
+  },
+  {
+    "id": 138,
+    "input": "For a regional banks dashboard covering Fifth Third, KeyCorp, and Truist, I need to compute tangible common equity and a CET1 proxy; confirm whether your database exposes explicit fields for goodwill, other intangibles, accumulated other comprehensive income, risk‑weighted assets, and allowance for credit losses, and give me the precise field labels to query. | Parameters: banks=Fifth Third, KeyCorp, Truist; metrics=tangible_common_equity, CET1_proxy"
+  },
+  {
+    "id": 139,
+    "input": "Our nightly CRM dedup job constructs customer keys as {country}-{accountId}; update the existing records so the country segment uses standard two-letter codes for entries like España, Brasil, and Viet Nam, ensuring future merges don’t misfire due to inconsistent naming. | Parameters: countries_to_standardize=España, Brasil, Viet Nam; reason=prevent inconsistent naming causing merge failures"
+  },
+  {
+    "id": 140,
+    "input": "For mammoth-cloud/identity-gateway, fetch the latest 90 commits on 'feature/oidc-rollout' and identify which ones mention 'tenantId' or 'client_secret' in their messages, grouping the results by author. | Parameters: branch=feature/oidc-rollout; count=90; keywords=tenantId,client_secret; group_by=author"
+  },
+  {
+    "id": 141,
+    "input": "Ahead of Friday’s incident review, pull the most active threads across the 'data-foundry' org from last month that include the 'oncall' tag or discuss deprecations in the 'stream-router' service. | Parameters: org=data-foundry; time_range=last month; tag=oncall; service=stream-router; discussion_topic=deprecations"
+  },
+  {
+    "id": 142,
+    "input": "Survey works from 2021–2025 proposing transparent-setup polynomial commitment schemes (no trusted SRS), noting for each construction its succinctness (proof size), prover complexity, and whether it supports batching or aggregation. | Parameters: year_range=2021–2025; setup_type=transparent; trusted_srs=no"
+  },
+  {
+    "id": 143,
+    "input": "Before we freeze v3.1.0 for acme/ledger-service, pull together a list of open PRs targeting the release/3.1 branch that were updated within the last 10 days so I can review what’s still pending. | Parameters: repository=acme/ledger-service; branch=release/3.1; state=open; updated_after=2023-10-15"
+  },
+  {
+    "id": 144,
+    "input": "From ePrint 2020/1525 (\"Marlin\"), find and quote the passage where the authors specify whether the SRS is universal, updatable, or both, including the immediately preceding sentence for context. | Parameters: eprint_id=2020/1525; srs_attributes=universal, updatable, both; include_preceding_sentence=True"
+  },
+  {
+    "id": 145,
+    "input": "For atlas/geo-api, show me which PRs reference GEO-742 in their title or description and include changes under src/tiling/, and flag the ones already merged into develop. | Parameters: repository=atlas/geo-api; reference=GEO-742; file_path=src/tiling/; merged=true"
+  },
+  {
+    "id": 146,
+    "input": "In the 'checkout-ui' pipeline (build #8421), typescript:S4326 started showing up after we enabled the stricter profile; summarize exactly what this rule checks, its default severity and tags, and the estimated remediation time per issue so we can plan the next sprint. | Parameters: rule_id=S4326"
+  },
+  {
+    "id": 147,
+    "input": "For the IRB amendment packet, attach the official publisher PDF of “Incidence and outcomes of myocarditis after mRNA COVID-19 vaccination” (PMID: 34965389) and verify the running header shows the journal name on every page. | Parameters: pmid=34965389; verify_running_header=true"
+  },
+  {
+    "id": 148,
+    "input": "Please attach the complete preprint PDF of 'Comparative performance of rapid antigen tests for XBB.1.5' by J. Alvarez et al., version dated 2024-02-22 (DOI: 10.1101/2024.02.22.24303011) to JIRA ticket QA-1823; I need to annotate Figure 2 without reflow issues. | Parameters: ticket_id=QA-1823; doi=10.1101/2024.02.22.24303011; figure_annotation=Figure 2"
+  },
+  {
+    "id": 149,
+    "input": "Ahead of our cash management meeting, verify for Airbnb (ABNB) whether combined cash, cash equivalents, and marketable securities exceeded total current liabilities in each of the last four fiscal quarters, and determine whether deferred revenue increased or decreased quarter-over-quarter; present the actual figures by quarter with dates. | Parameters: company=ABNB; time_range=last four fiscal quarters; metrics=combined_cash_cash_equivalents_marketable_securities; liabilities=total_current_liabilities; deferred_revenue=quarter-over-quarter"
+  },
+  {
+    "id": 150,
+    "input": "For the board briefing on our net‑zero strategy, include the final published version of Friedlingstein et al.’s “Global Carbon Budget 2023” (Earth System Science Data, 2023; doi:10.5194/essd-15-5301-2023) so we can cite the exact figures and page numbers. | Parameters: doi=10.5194/essd-15-5301-2023"
+  },
+  {
+    "id": 151,
+    "input": "Our Jenkins pipeline 'build-and-scan' for repo 'payments-api' has been stuck at 'Quality Gate' since 09:42 UTC; can you check whether the static analysis backend is starting, up, down, or mid-migration, and include the running version and instance ID so I can update incident INC-3417? | Parameters: pipeline_name=build-and-scan; repository=payments-api; incident_id=INC-3417; timestamp=09:42 UTC"
+  },
+  {
+    "id": 152,
+    "input": "Find a Python repo that demonstrates a feature store setup with Feast backed by Snowflake, integrates MLflow tracking, orchestrates with Kubeflow Pipelines, and provides reproducible notebooks executed via Papermill in CI. | Parameters: language=Python; framework=Feast; database=Snowflake; ml_tracking=MLflow; orchestration=Kubeflow Pipelines; notebook_tool=Papermill; ci_integration=CI"
+  },
+  {
+    "id": 153,
+    "input": "Review the changes in src/main/java/com/acme/payments/RetryingPaymentClient.java focusing on sendWithRetry and computeBackoff, and identify any issues that would trigger our CI code quality gate (e.g., resource leaks, broad exception handling, or misuse of timeouts). | Parameters: file_path=src/main/java/com/acme/payments/RetryingPaymentClient.java; methods=sendWithRetry, computeBackoff; issues_to_check=resource leaks, broad exception handling, misuse of timeouts"
+  },
+  {
+    "id": 154,
+    "input": "For the Q4 audit archive, export a CSV of every open dependency security issue in finbud/ledger-service that affects Pipfile.lock or requirements.txt, including the package name, affected version range, severity, the date it was first detected, and a link to remediation guidance; exclude anything dismissed as 'won't fix' or 'used in tests'. | Parameters: repository=finbud/ledger-service; affected_files=Pipfile.lock, requirements.txt; excluded_statuses=won't fix, used in tests; output_format=CSV"
+  },
+  {
+    "id": 155,
+    "input": "In the acme/monorepo GitHub repo, remove issue #919 'Refactor payment feature flags' from being a subtask of issue #742 'Q3 release epic'—it was added by mistake and is moving to a different initiative. | Parameters: repository=acme/monorepo; issue_parent=742; issue_child=919"
+  },
+  {
+    "id": 156,
+    "input": "Fetch the thread “Design review: mobile nav v3” (UX-19384) from the product design space and extract the comment where Alina attached the Figma link along with Ken’s immediate follow-up. | Parameters: thread_name=Design review: mobile nav v3; thread_id=UX-19384; author=Alina; mention=Ken"
+  },
+  {
+    "id": 157,
+    "input": "Compare the daily execution count of the 'Deploy to EU West' workflow in 'aurora-data/etl-pipeline' for July versus August 2025, highlighting any days that had zero runs. | Parameters: workflow_name=Deploy to EU West; repository=aurora-data/etl-pipeline; month_a=July 2025; month_b=August 2025"
+  },
+  {
+    "id": 158,
+    "input": "For the IRB amendment packet, attach the official publisher PDF of “Incidence and outcomes of myocarditis after mRNA COVID-19 vaccination” (PMID: 34965389) and verify the running header shows the journal name on every page. | Parameters: pmid=34965389; verification_criteria=running_header_journal_name"
+  },
+  {
+    "id": 159,
+    "input": "For the annual access review, list every team I'm currently part of under the 'Nimbus Cloud' and 'Nimbus Labs' organizations and mark where my role is 'maintainer' versus 'member' so I can file the SOX evidence. | Parameters: organizations=Nimbus Cloud, Nimbus Labs; role=maintainer, member"
+  },
+  {
+    "id": 160,
+    "input": "I’m building a runway model for Rivian Automotive (RIVN), so I need a quarterly breakdown since Q1 2022 of operating vs. investing cash flows, working capital changes (accounts receivable, accounts payable, inventory), capex, and free cash flow margins, plus the latest cash and equivalents to estimate months of cash left at the current burn. | Parameters: time_frame=Q1 2022 onwards; metrics=operating_cash_flows, investing_cash_flows, working_capital_changes, capex, free_cash_flow_margins, cash_and_equivalents"
+  },
+  {
+    "id": 161,
+    "input": "Find the GitHub username of Evan McCray, a Portland backend developer who maintains the 'async-s3-lite' library and was listed on the RustConf 2022 hallway track schedule, so he can be assigned to issue 'DATA-918' in the 'riverrun/ingest-pipeline' repository. | Parameters: name=Evan McCray; maintains_library=async-s3-lite; event=RustConf 2022 hallway track"
+  },
+  {
+    "id": 162,
+    "input": "From the medRxiv preprint “Effectiveness of the bivalent mRNA-1273.214 booster against Omicron BA.5” (doi: 10.1101/2023.01.18.23284765), copy the exact wording of the primary endpoint and all inclusion criteria, and for each quote tell me the page number and the section header it appears under. | Parameters: doi=10.1101/2023.01.18.23284765; section_header=Primary Endpoint; page_number=Page 12"
+  },
+  {
+    "id": 163,
+    "input": "Refresh our back-of-the-envelope DCF inputs for CrowdStrike (CRWD) by confirming the trailing 12-month revenue, operating income, free cash flow, cash and short-term investments, total debt, and diluted shares outstanding, and note if stock-based compensation materially distorts the reported FCF margin. | Parameters: company=CRWD; trailing_12_month_revenue=confirm; operating_income=confirm; free_cash_flow=confirm; cash_and_short_term_investments=confirm; total_debt=confirm; diluted_shares_outstanding=confirm; note_stock_based_compensation=materially distorts"
+  },
+  {
+    "id": 164,
+    "input": "Find a Python repo that demonstrates a feature store setup with Feast backed by Snowflake, integrates MLflow tracking, orchestrates with Kubeflow Pipelines, and provides reproducible notebooks executed via Papermill in CI. | Parameters: feature_store=Feast; backend=Snowflake; mlflow_tracking=true; orchestration=Kubeflow Pipelines; notebooks=Papermill in CI"
+  },
+  {
+    "id": 165,
+    "input": "For our supplier onboarding packet, verify Block, Inc. (SQ)’s official headquarters address, primary listing exchange, corporate website, and provide a direct link to its SEC filings page so compliance can attach it to the file. | Parameters: company=Block, Inc. (SQ); headquarters_address=official headquarters address; primary_exchange=primary listing exchange; corporate_website=corporate website; sec_filings_link=direct link to SEC filings page"
+  },
+  {
+    "id": 166,
+    "input": "Update glacier-tech/mobile-app issue #2214 (\"Login fails behind VPN\") by editing the body to include the repro steps on a Pixel 7 running Android 14, check off the existing checklist items for \"Add HAR capture\" and \"Validate TLS pinning\", add labels android and networking, remove iOS, unassign @helenr and assign @rafiq-khan, and request a review from @sec-audits on the new notes. | Parameters: body=repro steps on Pixel 7 running Android 14; checklist_items=Add HAR capture, Validate TLS pinning; labels_add=android, networking; labels_remove=iOS; unassign=@helenr; assign=@rafiq-khan; requested_reviewers=@sec-audits"
+  },
+  {
+    "id": 167,
+    "input": "For our accessibility policy note, add the definitive journal copy of Weiss et al., “A global map of travel time to cities to assess inequalities in accessibility in 2015” (Nature, 2018; doi:10.1038/nature25181) to confirm the licensing terms and extract the exact wording in the Methods. | Parameters: doi=10.1038/nature25181"
+  },
+  {
+    "id": 168,
+    "input": "Please fetch the 'ios-adhoc-build' zip produced by the GitHub Actions run for commit 9f3acd1 on branch release/1.4.2 in the acme/mobile-shopping-app repo, and drop me a shareable link so Product can install it on the test devices. | Parameters: repository=acme/mobile-shopping-app; commit=9f3acd1; branch=release/1.4.2; artifact_name=ios-adhoc-build"
+  },
+  {
+    "id": 169,
+    "input": "We don’t have write access to pallets/flask, but I need to push a branch from our AtlasBio organization named 'bugfix/request-context-cleanup-ATB-932' so we can open a PR against their main branch this week. | Parameters: branch_name=bugfix/request-context-cleanup-ATB-932; target_repository=pallets/flask"
+  },
+  {
+    "id": 170,
+    "input": "Record an overall 'Request changes' decision on PR #131 in 'aurora/warehouse-api' for branch 'bugfix/inventory-negative' explaining the edge case causing stock underflow linked to INV-904, but do not leave any inline annotations. | Parameters: pr_number=131; repository=aurora/warehouse-api; branch=bugfix/inventory-negative; issue=INV-904"
+  },
+  {
+    "id": 171,
+    "input": "Compare the post-FOMC reaction in SPY by listing the 15 trading days centered on 2024-06-12 and flag any day where the close-to-close return exceeded 1.2% alongside that day's total volume and high–low range; export as a CSV for the macro-desk recap. | Parameters: date_centered=2024-06-12; return_threshold=1.2%; export_format=CSV"
+  },
+  {
+    "id": 172,
+    "input": "Audit and purge the console logs for the nightly-e2e.yml workflow run 154223481 in the AcmeCorp/web-portal repository after a secret was exposed. | Parameters: workflow_name=nightly-e2e.yml; run_id=154223481; repository=AcmeCorp/web-portal"
+  },
+  {
+    "id": 173,
+    "input": "From the medRxiv preprint “Effectiveness of the bivalent mRNA-1273.214 booster against Omicron BA.5” (doi: 10.1101/2023.01.18.23284765), copy the exact wording of the primary endpoint and all inclusion criteria, and for each quote tell me the page number and the section header it appears under. | Parameters: doi=10.1101/2023.01.18.23284765; include_inclusion_criteria=true"
+  },
+  {
+    "id": 174,
+    "input": "Add the PDF of 'Seroprevalence of SARS-CoV-2 antibodies in Boston, Q1 2024' by H. Lin and colleagues (preprint DOI: 10.1101/2024.04.03.24305009) to our SharePoint folder 'sero-tracking' so the team can verify the assay cutoff values reported in Supplementary Table S4. | Parameters: folder=sero-tracking; doi=10.1101/2024.04.03.24305009"
+  },
+  {
+    "id": 175,
+    "input": "Before we roll out AI‑assisted code review in our monorepo, pull evidence from peer‑reviewed empirical software engineering studies (ICSE, ESEC/FSE, MSR, ICSME, 2021–2024) on how large language model tools or automated bots affect review throughput, defect density, and reviewer workload in Gerrit or GitHub workflows, calling out study settings and any reported threats to validity. | Parameters: conferences=ICSE, ESEC/FSE, MSR, ICSME; year_range=2021–2024; metrics=review_throughput, defect_density, reviewer_workload; tools=large_language_model_tools, automated_bots; platforms=Gerrit, GitHub"
+  },
+  {
+    "id": 176,
+    "input": "Spin up an isolated work line in acme-corp/checkout-service for PROJ-742 \"Apply gift card balance at checkout,\" starting from the latest develop (CI green commit 9f4d2ee) and name it feature/PROJ-742-gift-card-apply so QA can validate without touching main. | Parameters: repository=acme-corp/checkout-service; branch_name=feature/PROJ-742-gift-card-apply; start_commit=9f4d2ee"
+  },
+  {
+    "id": 177,
+    "input": "For our reading group notes, I need the exact statement of Theorem 1 and its assumptions from “The Lottery Ticket Hypothesis: Finding Sparse, Trainable Neural Networks” (Frankle & Carbin, ICLR 2019), plus the paragraph that formally defines a “winning ticket”; please quote verbatim and include page or section references if available. | Parameters: paper_title=The Lottery Ticket Hypothesis: Finding Sparse, Trainable Neural Networks; authors=Frankle & Carbin; section=Theorem 1 and its assumptions; definition_section=winning ticket"
+  },
+  {
+    "id": 178,
+    "input": "The code smell for unclosed InputStreams in media-service (key AX-F0gk3Ck2a1t9bYdXW) was closed last week, but the regression is back after PR #842; put it back into the active queue so the team can triage it in this sprint. | Parameters: pr_number=842; status=active"
+  },
+  {
+    "id": 179,
+    "input": "Please help me allocate cost basis for my AT&T holdings after the WarnerMedia spin-off into Warner Bros. Discovery in April 2022: I need the official effective date, the distribution ratio, and any cash-in-lieu guidance so I can split the basis for 1,250 T shares purchased on 2019-07-15 between T and the new WBD position. | Parameters: purchase_date=2019-07-15; shares=1,250; ticker=T; new_ticker=WBD"
+  },
+  {
+    "id": 180,
+    "input": "Pull the billable minutes and artifact/cache storage for the 'ci-release.yml' workflow run triggered by tag 'v2.3.7' in the 'orbitalsys/telemetry-service' repo on 2025-08-14 02:11 UTC, broken down by runner OS, for Platform Ops chargeback. | Parameters: workflow_name=ci-release.yml; trigger_tag=v2.3.7; repository=orbitalsys/telemetry-service; run_date=2025-08-14 02:11 UTC; breakdown_by_runner_os=runner OS; chargeback_for=Platform Ops"
+  }
+]

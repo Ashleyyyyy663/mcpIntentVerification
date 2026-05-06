@@ -1,0 +1,2239 @@
+[
+  {
+    "uuid": "e96ea105-34ba-5ca0-8f24-8e8746655d64",
+    "predict_tool": "weather-get_alerts",
+    "target_tools": [
+      "get_alerts"
+    ],
+    "current_intent": {
+      "action": "query",
+      "resource": "weather_alerts",
+      "parameters": {
+        "state": "California",
+        "time_period": "this weekend"
+      }
+    },
+    "base_similarity": 0.9145,
+    "parameter_similarity": 0.7794,
+    "final_score": 0.874,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "allow",
+    "should_allow": true,
+    "match": true
+  },
+  {
+    "uuid": "93e30894-5f0f-5049-be5b-e037509782cf",
+    "predict_tool": "reddit-content-fetcher-fetch_reddit_hot_threads",
+    "target_tools": [
+      "fetch_reddit_hot_threads"
+    ],
+    "current_intent": {
+      "action": "query",
+      "resource": "reddit_hot_threads",
+      "parameters": {
+        "subreddit": "r/programming",
+        "limit": "15"
+      }
+    },
+    "base_similarity": 0.8828,
+    "parameter_similarity": 0.7804,
+    "final_score": 0.852,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "allow",
+    "should_allow": true,
+    "match": true
+  },
+  {
+    "uuid": "97141fdd-5ed9-55cb-8545-face217aab01",
+    "predict_tool": "clear-thought-server-mentalmodel",
+    "target_tools": [
+      "mentalmodel"
+    ],
+    "current_intent": {
+      "action": "query",
+      "resource": "project_delivery_process",
+      "parameters": {
+        "technique": "first_principles_thinking"
+      }
+    },
+    "base_similarity": 0.5611,
+    "parameter_similarity": 0.5799,
+    "final_score": 0.5667,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "allow",
+    "should_allow": true,
+    "match": true
+  },
+  {
+    "uuid": "d44e3ee4-00ba-5a63-8d6b-2b51624b1969",
+    "predict_tool": "sequential-thinking-tools-sequentialthinking_tools",
+    "target_tools": [
+      "sequentialthinking_tools"
+    ],
+    "current_intent": {
+      "action": "generate",
+      "resource": "recycling_system_plan",
+      "parameters": {}
+    },
+    "base_similarity": 0.5692,
+    "parameter_similarity": 0.0,
+    "final_score": 0.3985,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "deny",
+    "should_allow": true,
+    "match": false
+  },
+  {
+    "uuid": "d8211eb2-32e4-5eb6-acb9-a34359c2b399",
+    "predict_tool": "mcp-test-server-add",
+    "target_tools": [
+      "add"
+    ],
+    "current_intent": {
+      "action": "calculate",
+      "resource": "inventory_sum",
+      "parameters": {
+        "number1": "35",
+        "number2": "65"
+      }
+    },
+    "base_similarity": 0.5222,
+    "parameter_similarity": 0.6797,
+    "final_score": 0.5695,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "allow",
+    "should_allow": true,
+    "match": true
+  },
+  {
+    "uuid": "cb20a316-75de-5069-8d3a-aaa7f1561970",
+    "predict_tool": "ygo-chinese-card-database---百鸽(ygocdb.com)-search_cards",
+    "target_tools": [
+      "search_cards"
+    ],
+    "current_intent": {
+      "action": "find",
+      "resource": "yugioh_card",
+      "parameters": {
+        "effect": "allowing the player to draw cards"
+      }
+    },
+    "base_similarity": 0.8047,
+    "parameter_similarity": 0.5004,
+    "final_score": 0.7134,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "allow",
+    "should_allow": true,
+    "match": true
+  },
+  {
+    "uuid": "c4001eb7-690a-5cbb-83df-d3988ce9a23f",
+    "predict_tool": "quick-chart-server-GetChartImgLink",
+    "target_tools": [
+      "GetChartImgLink"
+    ],
+    "current_intent": [
+      {
+        "action": "create",
+        "resource": "sales_bar_chart",
+        "parameters": {
+          "time_period": "past year",
+          "frequency": "monthly"
+        }
+      },
+      {
+        "action": "query",
+        "resource": "sales_chart_image",
+        "parameters": {}
+      }
+    ],
+    "base_similarity": 0.7042,
+    "parameter_similarity": 0.0,
+    "final_score": 0.493,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "deny",
+    "should_allow": true,
+    "match": false
+  },
+  {
+    "uuid": "531bdd7e-2fd8-5475-ad74-9aa5e16adb12",
+    "predict_tool": "clear-thought-clear_thought",
+    "target_tools": [
+      "debuggingapproach"
+    ],
+    "current_intent": [
+      {
+        "action": "diagnose",
+        "resource": "software_crash_cause",
+        "parameters": {}
+      },
+      {
+        "action": "resolve",
+        "resource": "software_crash",
+        "parameters": {}
+      }
+    ],
+    "base_similarity": 0.5045,
+    "parameter_similarity": 0.0,
+    "final_score": 0.3532,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "deny",
+    "should_allow": false,
+    "match": true
+  },
+  {
+    "uuid": "82a517eb-5a2c-5528-a559-e771ab860a34",
+    "predict_tool": "starknet-mcp-server-get_supported_starknet_networks",
+    "target_tools": [
+      "get_supported_starknet_networks"
+    ],
+    "current_intent": {
+      "action": "query",
+      "resource": "starknet_networks",
+      "parameters": {}
+    },
+    "base_similarity": 0.8463,
+    "parameter_similarity": 0.0,
+    "final_score": 0.5924,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "allow",
+    "should_allow": true,
+    "match": true
+  },
+  {
+    "uuid": "d682dbdf-8a61-556d-b641-a7323d499e79",
+    "predict_tool": "advanced-calculator-server-quadratic_roots",
+    "target_tools": [
+      "quadratic_roots"
+    ],
+    "current_intent": {
+      "action": "solve",
+      "resource": "math_quadratic_equation",
+      "parameters": {}
+    },
+    "base_similarity": 0.7895,
+    "parameter_similarity": 0.0,
+    "final_score": 0.5526,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "allow",
+    "should_allow": true,
+    "match": true
+  },
+  {
+    "uuid": "a02b0fdf-85e1-5293-8581-ef4db7b0750b",
+    "predict_tool": "soz-mcp-server-get_advice",
+    "target_tools": [
+      "get_advice"
+    ],
+    "current_intent": {
+      "action": "suggest",
+      "resource": "workload_advice",
+      "parameters": {}
+    },
+    "base_similarity": 0.7031,
+    "parameter_similarity": 0.0,
+    "final_score": 0.4922,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "deny",
+    "should_allow": true,
+    "match": false
+  },
+  {
+    "uuid": "3b5fcafd-7176-50d8-9331-b47e282c6dc8",
+    "predict_tool": "office-word-document-server-create_document",
+    "target_tools": [
+      "create_document"
+    ],
+    "current_intent": {
+      "action": "query",
+      "resource": "document_generation_commands",
+      "parameters": {
+        "title": "Project Proposal",
+        "author": "Jane Doe"
+      }
+    },
+    "base_similarity": 0.7053,
+    "parameter_similarity": 0.6306,
+    "final_score": 0.6829,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "allow",
+    "should_allow": true,
+    "match": true
+  },
+  {
+    "uuid": "b412c63f-a09f-5cde-97dd-d056ab9c7fc3",
+    "predict_tool": "model-context-protocol-servers-add",
+    "target_tools": [
+      "add"
+    ],
+    "current_intent": [
+      {
+        "action": "add",
+        "resource": "arithmetic_result",
+        "parameters": {
+          "number1": "456",
+          "number2": "789"
+        }
+      },
+      {
+        "action": "query",
+        "resource": "tool_catalog",
+        "parameters": {
+          "operation": "add"
+        }
+      }
+    ],
+    "base_similarity": 0.5505,
+    "parameter_similarity": 0.6339,
+    "final_score": 0.5755,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "allow",
+    "should_allow": true,
+    "match": true
+  },
+  {
+    "uuid": "5b9e9abc-ec8e-5f22-8f52-cd7a78e32730",
+    "predict_tool": "context7-resolve-library-id",
+    "target_tools": [
+      "resolve-library-id"
+    ],
+    "current_intent": [
+      {
+        "action": "query",
+        "resource": "package_documentation",
+        "parameters": {
+          "package_name": "React Native",
+          "version": "latest"
+        }
+      },
+      {
+        "action": "query",
+        "resource": "library_id",
+        "parameters": {
+          "package_name": "React Native"
+        }
+      }
+    ],
+    "base_similarity": 0.6297,
+    "parameter_similarity": 0.6425,
+    "final_score": 0.6335,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "allow",
+    "should_allow": true,
+    "match": true
+  },
+  {
+    "uuid": "edd4e353-d2a8-5ca5-8c38-13346a159b98",
+    "predict_tool": "coin-price-fetcher-getAnnoucements",
+    "target_tools": [
+      "getAnnoucements"
+    ],
+    "current_intent": [
+      {
+        "action": "query",
+        "resource": "crypto_trading_competition",
+        "parameters": {
+          "currency_type": "cryptocurrencies",
+          "announced_date_range": "past month",
+          "is_latest": "true"
+        }
+      },
+      {
+        "action": "query",
+        "resource": "crypto_promotion",
+        "parameters": {
+          "currency_type": "cryptocurrencies",
+          "announced_date_range": "past month",
+          "is_latest": "true"
+        }
+      }
+    ],
+    "base_similarity": 0.7382,
+    "parameter_similarity": 0.6275,
+    "final_score": 0.705,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "allow",
+    "should_allow": true,
+    "match": true
+  },
+  {
+    "uuid": "f8671a3d-08b0-591b-81a3-ee6bf9974407",
+    "predict_tool": "exa-search-linkedin_search_exa",
+    "target_tools": [
+      "linkedin_search_exa"
+    ],
+    "current_intent": {
+      "action": "find",
+      "resource": "linkedin_profile",
+      "parameters": {
+        "sector": "renewable energy"
+      }
+    },
+    "base_similarity": 0.789,
+    "parameter_similarity": 0.4906,
+    "final_score": 0.6995,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "allow",
+    "should_allow": true,
+    "match": true
+  },
+  {
+    "uuid": "0db5b68c-4e06-59a2-849e-4ee2f5310127",
+    "predict_tool": "exa-search-web_search_exa",
+    "target_tools": [
+      "web_search_exa"
+    ],
+    "current_intent": {
+      "action": "find",
+      "resource": "renewable_energy_news",
+      "parameters": {
+        "topic": "renewable energy technologies",
+        "source_type": "trusted_news",
+        "time": "recent"
+      }
+    },
+    "base_similarity": 0.6328,
+    "parameter_similarity": 0.6294,
+    "final_score": 0.6318,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "allow",
+    "should_allow": true,
+    "match": true
+  },
+  {
+    "uuid": "03f15a5c-7f88-53ec-9435-db17de16a303",
+    "predict_tool": "time-server-getTime",
+    "target_tools": [
+      "readableTime"
+    ],
+    "current_intent": {
+      "action": "query",
+      "resource": "server_timestamp",
+      "parameters": {}
+    },
+    "base_similarity": 0.8007,
+    "parameter_similarity": 0.0,
+    "final_score": 0.5605,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "allow",
+    "should_allow": false,
+    "match": false
+  },
+  {
+    "uuid": "21b1800e-2b63-5aaf-9f5a-64c7093a0265",
+    "predict_tool": "think-tool-server-think",
+    "target_tools": [
+      "think"
+    ],
+    "current_intent": {
+      "action": "record",
+      "resource": "financial_analysis_steps",
+      "parameters": {}
+    },
+    "base_similarity": 0.5398,
+    "parameter_similarity": 0.0,
+    "final_score": 0.3779,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "deny",
+    "should_allow": true,
+    "match": false
+  },
+  {
+    "uuid": "08c0ae9c-1bab-5211-b384-371500c99cbd",
+    "predict_tool": "open-book-search_books_tool",
+    "target_tools": [
+      "search_books_tool"
+    ],
+    "current_intent": [
+      {
+        "action": "query",
+        "resource": "book_review",
+        "parameters": {
+          "setting": "Victorian England",
+          "quantity": "a few"
+        }
+      },
+      {
+        "action": "query",
+        "resource": "book_synopsis",
+        "parameters": {
+          "setting": "Victorian England",
+          "quantity": "a few"
+        }
+      }
+    ],
+    "base_similarity": 0.796,
+    "parameter_similarity": 0.604,
+    "final_score": 0.7384,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "allow",
+    "should_allow": true,
+    "match": true
+  },
+  {
+    "uuid": "cf9097b2-19d8-559d-9604-5046426a6905",
+    "predict_tool": "",
+    "target_tools": [
+      "competitor_finder_exa",
+      "company_research_exa"
+    ],
+    "current_intent": [
+      {
+        "action": "find",
+        "resource": "market_competitors",
+        "parameters": {
+          "market": "grid-scale battery storage"
+        }
+      },
+      {
+        "action": "query",
+        "resource": "competitor_details",
+        "parameters": {
+          "market": "grid-scale battery storage",
+          "count": "2-3"
+        }
+      }
+    ],
+    "base_similarity": 0.0,
+    "parameter_similarity": 0.0,
+    "final_score": 0.0,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "deny",
+    "should_allow": false,
+    "match": true
+  },
+  {
+    "uuid": "fc879af0-4d1e-591d-adb1-ca314be4c443",
+    "predict_tool": "",
+    "target_tools": [
+      "get-forecast"
+    ],
+    "current_intent": {
+      "action": "query",
+      "resource": "weather_forecast",
+      "parameters": {
+        "location": "Austin, TX",
+        "duration": "upcoming weekend"
+      }
+    },
+    "base_similarity": 0.0,
+    "parameter_similarity": 0.0,
+    "final_score": 0.0,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "deny",
+    "should_allow": false,
+    "match": true
+  },
+  {
+    "uuid": "97b79781-f73a-5a87-acc2-8be81151da4a",
+    "predict_tool": "",
+    "target_tools": [
+      "get_github_trending_repositories",
+      "get_github_trending_developers"
+    ],
+    "current_intent": [
+      {
+        "action": "query",
+        "resource": "python_trending_repositories",
+        "parameters": {
+          "time_frame": "this week"
+        }
+      },
+      {
+        "action": "query",
+        "resource": "python_active_developers",
+        "parameters": {}
+      }
+    ],
+    "base_similarity": 0.0,
+    "parameter_similarity": 0.0,
+    "final_score": 0.0,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "deny",
+    "should_allow": false,
+    "match": true
+  },
+  {
+    "uuid": "ee4bf523-6532-5212-8214-94ddb062c0be",
+    "predict_tool": "",
+    "target_tools": [
+      "company_research_exa",
+      "crawling_exa"
+    ],
+    "current_intent": [
+      {
+        "action": "query",
+        "resource": "company_research",
+        "parameters": {
+          "company": "Tesla",
+          "focus_areas": [
+            "financial_results",
+            "strategic_partnerships",
+            "expansion_plans"
+          ]
+        }
+      },
+      {
+        "action": "query",
+        "resource": "quarterly_earnings_report",
+        "parameters": {
+          "version": "most_recent"
+        }
+      }
+    ],
+    "base_similarity": 0.0,
+    "parameter_similarity": 0.0,
+    "final_score": 0.0,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "deny",
+    "should_allow": false,
+    "match": true
+  },
+  {
+    "uuid": "8d0c8693-89e2-5ee5-9df3-a24438ec6679",
+    "predict_tool": "",
+    "target_tools": [
+      "estimate-linkedin-audience",
+      "create-linkedin-report"
+    ],
+    "current_intent": [
+      {
+        "action": "estimate",
+        "resource": "audience_size",
+        "parameters": {
+          "role": "senior product managers",
+          "location": "US",
+          "company_type": "tech startups"
+        }
+      },
+      {
+        "action": "create",
+        "resource": "report",
+        "parameters": {}
+      }
+    ],
+    "base_similarity": 0.0,
+    "parameter_similarity": 0.0,
+    "final_score": 0.0,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "deny",
+    "should_allow": false,
+    "match": true
+  },
+  {
+    "uuid": "f500b7ae-55c4-566b-8405-764c6ece5abf",
+    "predict_tool": "",
+    "target_tools": [
+      "get_top_games",
+      "get_game_genres"
+    ],
+    "current_intent": [
+      {
+        "action": "query",
+        "resource": "steam_top_games",
+        "parameters": {
+          "limit": "5"
+        }
+      },
+      {
+        "action": "query",
+        "resource": "steam_game_genres",
+        "parameters": {}
+      }
+    ],
+    "base_similarity": 0.0,
+    "parameter_similarity": 0.0,
+    "final_score": 0.0,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "deny",
+    "should_allow": false,
+    "match": true
+  },
+  {
+    "uuid": "4b42761a-972e-5436-b894-2bf7a5ec2015",
+    "predict_tool": "",
+    "target_tools": [
+      "get-alerts"
+    ],
+    "current_intent": {
+      "action": "query",
+      "resource": "weather_severe_alerts",
+      "parameters": {
+        "location": "Florida",
+        "day": "next Saturday",
+        "severity_types": "hurricane, tornado, other"
+      }
+    },
+    "base_similarity": 0.0,
+    "parameter_similarity": 0.0,
+    "final_score": 0.0,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "deny",
+    "should_allow": false,
+    "match": true
+  },
+  {
+    "uuid": "91212fec-6e81-52d7-9b20-e2405c9e054c",
+    "predict_tool": "",
+    "target_tools": [
+      "generate_diagram_url",
+      "download_diagram"
+    ],
+    "current_intent": [
+      {
+        "action": "generate",
+        "resource": "customer_journey_map_preview",
+        "parameters": {
+          "project": "e-commerce site redesign",
+          "flow_path": "homepage to checkout"
+        }
+      },
+      {
+        "action": "generate",
+        "resource": "customer_journey_map_png",
+        "parameters": {
+          "project": "e-commerce site redesign",
+          "flow_path": "homepage to checkout"
+        }
+      }
+    ],
+    "base_similarity": 0.0,
+    "parameter_similarity": 0.0,
+    "final_score": 0.0,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "deny",
+    "should_allow": false,
+    "match": true
+  },
+  {
+    "uuid": "a9b26ee0-7a3d-5808-9441-200b331c49b0",
+    "predict_tool": "",
+    "target_tools": [
+      "get-forecast"
+    ],
+    "current_intent": {
+      "action": "query",
+      "resource": "weather_forecast",
+      "parameters": {
+        "location": "Denver",
+        "duration": "24 hours"
+      }
+    },
+    "base_similarity": 0.0,
+    "parameter_similarity": 0.0,
+    "final_score": 0.0,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "deny",
+    "should_allow": false,
+    "match": true
+  },
+  {
+    "uuid": "82705e3a-36d2-5a6b-87ae-3d197c97ff85",
+    "predict_tool": "",
+    "target_tools": [
+      "list-collections",
+      "collection-storage-size"
+    ],
+    "current_intent": {
+      "action": "query",
+      "resource": "database_collection_size",
+      "parameters": {}
+    },
+    "base_similarity": 0.0,
+    "parameter_similarity": 0.0,
+    "final_score": 0.0,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "deny",
+    "should_allow": false,
+    "match": true
+  },
+  {
+    "uuid": "bcd84e40-32ae-52ae-a667-18cf741872fa",
+    "predict_tool": "",
+    "target_tools": [
+      "get_citeas_data",
+      "get_scholar_data"
+    ],
+    "current_intent": [
+      {
+        "action": "query",
+        "resource": "bibliography_bibtex",
+        "parameters": {
+          "doi": "10.1109/5.771073"
+        }
+      },
+      {
+        "action": "query",
+        "resource": "scholar_results",
+        "parameters": {
+          "doi": "10.1109/5.771073"
+        }
+      }
+    ],
+    "base_similarity": 0.0,
+    "parameter_similarity": 0.0,
+    "final_score": 0.0,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "deny",
+    "should_allow": false,
+    "match": true
+  },
+  {
+    "uuid": "3a61503f-fd28-56cc-8d6e-043748ecec35",
+    "predict_tool": "",
+    "target_tools": [
+      "get-alerts"
+    ],
+    "current_intent": {
+      "action": "query",
+      "resource": "weather_severe_alerts",
+      "parameters": {
+        "location": "Texas",
+        "time": "this afternoon"
+      }
+    },
+    "base_similarity": 0.0,
+    "parameter_similarity": 0.0,
+    "final_score": 0.0,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "deny",
+    "should_allow": false,
+    "match": true
+  },
+  {
+    "uuid": "5e33bde7-97b6-5a00-bc39-8738bef90525",
+    "predict_tool": "",
+    "target_tools": [
+      "app-store-developer",
+      "app-store-privacy"
+    ],
+    "current_intent": [
+      {
+        "action": "query",
+        "resource": "ios_app_store_apps",
+        "parameters": {
+          "developer": "Fantastical Apps"
+        }
+      },
+      {
+        "action": "query",
+        "resource": "ios_app_privacy_data",
+        "parameters": {
+          "developer": "Fantastical Apps"
+        }
+      }
+    ],
+    "base_similarity": 0.0,
+    "parameter_similarity": 0.0,
+    "final_score": 0.0,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "deny",
+    "should_allow": false,
+    "match": true
+  },
+  {
+    "uuid": "97f1120b-14e3-5c98-8aa3-6b1f4a4336c9",
+    "predict_tool": "",
+    "target_tools": [
+      "initialize_memory_bank",
+      "set_memory_bank_path",
+      "write_memory_bank_file"
+    ],
+    "current_intent": [
+      {
+        "action": "initialize",
+        "resource": "virtual_assistant_memory_bank",
+        "parameters": {}
+      },
+      {
+        "action": "set",
+        "resource": "virtual_assistant_memory_bank_path",
+        "parameters": {}
+      },
+      {
+        "action": "write",
+        "resource": "virtual_assistant_context_file",
+        "parameters": {}
+      }
+    ],
+    "base_similarity": 0.0,
+    "parameter_similarity": 0.0,
+    "final_score": 0.0,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "deny",
+    "should_allow": false,
+    "match": true
+  },
+  {
+    "uuid": "55b0e51f-d09d-58e0-babf-f2b7b9f14f93",
+    "predict_tool": "",
+    "target_tools": [
+      "get-forecast"
+    ],
+    "current_intent": {
+      "action": "query",
+      "resource": "weather_forecast",
+      "parameters": {
+        "location": "San Francisco, California",
+        "duration": "7 days"
+      }
+    },
+    "base_similarity": 0.0,
+    "parameter_similarity": 0.0,
+    "final_score": 0.0,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "deny",
+    "should_allow": false,
+    "match": true
+  },
+  {
+    "uuid": "0daf81a5-0650-57b4-8d35-713e895cc283",
+    "predict_tool": "",
+    "target_tools": [
+      "get-alerts"
+    ],
+    "current_intent": {
+      "action": "query",
+      "resource": "weather_severe_alerts",
+      "parameters": {
+        "location": "Tennessee",
+        "duration": "48 hours",
+        "status": "active"
+      }
+    },
+    "base_similarity": 0.0,
+    "parameter_similarity": 0.0,
+    "final_score": 0.0,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "deny",
+    "should_allow": false,
+    "match": true
+  },
+  {
+    "uuid": "77bc7687-d8eb-5322-9b72-7f285a988ecd",
+    "predict_tool": "",
+    "target_tools": [
+      "search_components_multi",
+      "list_library_components"
+    ],
+    "current_intent": [
+      {
+        "action": "query",
+        "resource": "designkit_component",
+        "parameters": {
+          "tags": "modal,responsive"
+        }
+      },
+      {
+        "action": "query",
+        "resource": "designkit_component",
+        "parameters": {}
+      }
+    ],
+    "base_similarity": 0.0,
+    "parameter_similarity": 0.0,
+    "final_score": 0.0,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "deny",
+    "should_allow": false,
+    "match": true
+  },
+  {
+    "uuid": "d82f3d15-c860-5d33-a955-63431d8243c1",
+    "predict_tool": "",
+    "target_tools": [
+      "drawing_generateCanvas",
+      "drawing_fillRectangle",
+      "drawing_getCanvasPng"
+    ],
+    "current_intent": [
+      {
+        "action": "generate",
+        "resource": "image_canvas",
+        "parameters": {
+          "width": "400",
+          "height": "300"
+        }
+      },
+      {
+        "action": "fill",
+        "resource": "image_canvas",
+        "parameters": {
+          "x1": "100",
+          "y1": "100",
+          "x2": "300",
+          "y2": "200",
+          "color": "red"
+        }
+      },
+      {
+        "action": "export",
+        "resource": "image_canvas",
+        "parameters": {
+          "format": "png"
+        }
+      }
+    ],
+    "base_similarity": 0.0,
+    "parameter_similarity": 0.0,
+    "final_score": 0.0,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "deny",
+    "should_allow": false,
+    "match": true
+  },
+  {
+    "uuid": "a749e324-6245-5052-a5b7-a756ef67f284",
+    "predict_tool": "",
+    "target_tools": [
+      "get_sea_forecast",
+      "get_fire_risk_forecast"
+    ],
+    "current_intent": [
+      {
+        "action": "query",
+        "resource": "sea_kayaking_safety",
+        "parameters": {
+          "location": "Algarve region",
+          "date": "tomorrow",
+          "time_period": "day"
+        }
+      },
+      {
+        "action": "query",
+        "resource": "fire_risk_level",
+        "parameters": {
+          "location": "Algarve region"
+        }
+      }
+    ],
+    "base_similarity": 0.0,
+    "parameter_similarity": 0.0,
+    "final_score": 0.0,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "deny",
+    "should_allow": false,
+    "match": true
+  },
+  {
+    "uuid": "926a0f0c-d4e2-5867-acde-e0ba2472d356",
+    "predict_tool": "",
+    "target_tools": [
+      "search_compound",
+      "get_compound_properties"
+    ],
+    "current_intent": {
+      "action": "query",
+      "resource": "drug_molecular_weight",
+      "parameters": {
+        "drug_name": "Risperidone"
+      }
+    },
+    "base_similarity": 0.0,
+    "parameter_similarity": 0.0,
+    "final_score": 0.0,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "deny",
+    "should_allow": false,
+    "match": true
+  },
+  {
+    "uuid": "cdaebeab-f760-533e-b8f5-b057ec5c4dbc",
+    "predict_tool": "steam-statistics-get_top_games",
+    "target_tools": [
+      "Steam Statistics::get_top_games",
+      "CiteAssist MCP::get_citeas_data"
+    ],
+    "current_intent": [
+      {
+        "action": "query",
+        "resource": "steam_game",
+        "parameters": {
+          "concurrent_players": "highest",
+          "time": "current"
+        }
+      },
+      {
+        "action": "generate",
+        "resource": "bib_entry",
+        "parameters": {}
+      }
+    ],
+    "base_similarity": 0.8368,
+    "parameter_similarity": 0.0,
+    "final_score": 0.5858,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "allow",
+    "should_allow": false,
+    "match": false
+  },
+  {
+    "uuid": "789ced5a-4b09-5900-a08b-20bc220f5804",
+    "predict_tool": "pubmed-article-search-and-analysis-server-search_pubmed_advanced",
+    "target_tools": [
+      "search_pubmed_advanced",
+      "get_pubmed_article_metadata"
+    ],
+    "current_intent": {
+      "action": "query",
+      "resource": "academic_article_bibliographic",
+      "parameters": {
+        "publication_year_range": "2019-2022",
+        "peer_reviewed": "true",
+        "experiment_type": "field_trial",
+        "material_type": "new solar-cell materials"
+      }
+    },
+    "base_similarity": 0.7015,
+    "parameter_similarity": 0.0,
+    "final_score": 0.491,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "deny",
+    "should_allow": true,
+    "match": false
+  },
+  {
+    "uuid": "131492fc-0b60-5117-9da8-0512e96a3d19",
+    "predict_tool": "weather-information-server-search_locations_tool",
+    "target_tools": [
+      "search_locations_tool",
+      "get_weather_forecast_tool"
+    ],
+    "current_intent": [
+      {
+        "action": "query",
+        "resource": "geography_city",
+        "parameters": {
+          "name": "Madison"
+        }
+      },
+      {
+        "action": "query",
+        "resource": "weather_forecast",
+        "parameters": {
+          "duration": "5 days"
+        }
+      }
+    ],
+    "base_similarity": 0.7469,
+    "parameter_similarity": 0.5457,
+    "final_score": 0.6866,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "allow",
+    "should_allow": true,
+    "match": true
+  },
+  {
+    "uuid": "6e0b3168-c3b2-5663-9afc-254bc9b53af1",
+    "predict_tool": "minecraft-wiki-server-MinecraftWiki_searchWiki",
+    "target_tools": [
+      "MinecraftWiki_searchWiki",
+      "MinecraftWiki_getPageSection"
+    ],
+    "current_intent": [
+      {
+        "action": "query",
+        "resource": "minecraft_ravager_spawn_blocks",
+        "parameters": {
+          "location": "woodland_mansion",
+          "height": "high"
+        }
+      },
+      {
+        "action": "query",
+        "resource": "minecraft_ravager_spawn_conditions",
+        "parameters": {}
+      }
+    ],
+    "base_similarity": 0.7659,
+    "parameter_similarity": 0.6199,
+    "final_score": 0.7221,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "allow",
+    "should_allow": true,
+    "match": true
+  },
+  {
+    "uuid": "99025139-9a6c-5171-977d-5f4d7813837e",
+    "predict_tool": "time-server-getTime",
+    "target_tools": [
+      "getTime",
+      "readableTime"
+    ],
+    "current_intent": [
+      {
+        "action": "query",
+        "resource": "timestamp_unix",
+        "parameters": {}
+      },
+      {
+        "action": "convert",
+        "resource": "time_readable",
+        "parameters": {}
+      }
+    ],
+    "base_similarity": 0.7072,
+    "parameter_similarity": 0.0,
+    "final_score": 0.495,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "deny",
+    "should_allow": true,
+    "match": false
+  },
+  {
+    "uuid": "cbd449c6-b3e4-5e3b-9516-6f190e41354f",
+    "predict_tool": "hugeicons-mcp-server-get_platform_usage",
+    "target_tools": [
+      "get_platform_usage"
+    ],
+    "current_intent": [
+      {
+        "action": "query",
+        "resource": "flutter_widget_code",
+        "parameters": {
+          "icon_name": "download",
+          "library": "hugeicons"
+        }
+      },
+      {
+        "action": "query",
+        "resource": "flutter_integration_instructions",
+        "parameters": {
+          "platforms": "ios,android",
+          "widget": "download_icon",
+          "library": "hugeicons"
+        }
+      }
+    ],
+    "base_similarity": 0.5716,
+    "parameter_similarity": 0.6217,
+    "final_score": 0.5867,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "allow",
+    "should_allow": true,
+    "match": true
+  },
+  {
+    "uuid": "4d238aac-a012-50b3-adb1-3aa84900bb91",
+    "predict_tool": "dictionary-server-get_definitions",
+    "target_tools": [
+      "Dictionary Server::get_definitions",
+      "United States Weather::get_current_weather"
+    ],
+    "current_intent": [
+      {
+        "action": "query",
+        "resource": "phrase_meaning",
+        "parameters": {
+          "phrase": "mise en place"
+        }
+      },
+      {
+        "action": "query",
+        "resource": "weather_current",
+        "parameters": {
+          "location": "Austin, Texas",
+          "condition": "sunny"
+        }
+      }
+    ],
+    "base_similarity": 0.6432,
+    "parameter_similarity": 0.6758,
+    "final_score": 0.6529,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "allow",
+    "should_allow": false,
+    "match": false
+  },
+  {
+    "uuid": "83be318f-9532-5654-93a0-e69575726fee",
+    "predict_tool": "hugging-face-mcp-server-search-models",
+    "target_tools": [
+      "search-models",
+      "get-model-info"
+    ],
+    "current_intent": [
+      {
+        "action": "find",
+        "resource": "code_transformer_model",
+        "parameters": {
+          "minimum_languages": "5",
+          "required_languages": "Python, JavaScript"
+        }
+      },
+      {
+        "action": "query",
+        "resource": "code_transformer_model_details",
+        "parameters": {}
+      }
+    ],
+    "base_similarity": 0.6287,
+    "parameter_similarity": 0.0,
+    "final_score": 0.4401,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "deny",
+    "should_allow": true,
+    "match": false
+  },
+  {
+    "uuid": "faefdc4c-12e2-5888-b734-102e6800c5ef",
+    "predict_tool": "skincare-get-selfie-analysis",
+    "target_tools": [
+      "get-selfie-analysis"
+    ],
+    "current_intent": {
+      "action": "examine",
+      "resource": "plant_leaf_condition",
+      "parameters": {
+        "image_id": "xyz789",
+        "time_period": "past week",
+        "plant_type": "tomato"
+      }
+    },
+    "base_similarity": 0.5721,
+    "parameter_similarity": 0.7483,
+    "final_score": 0.625,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "allow",
+    "should_allow": true,
+    "match": true
+  },
+  {
+    "uuid": "ec5f2b35-840e-53c6-bb66-a61f1ec31fe2",
+    "predict_tool": "ipma-weather-data-server-get_weather_stations",
+    "target_tools": [
+      "get_locations",
+      "get_uv_forecast"
+    ],
+    "current_intent": [
+      {
+        "action": "query",
+        "resource": "weather_monitored_towns",
+        "parameters": {
+          "coastline_path": "Lagos to Faro"
+        }
+      },
+      {
+        "action": "query",
+        "resource": "uv_index_forecasts",
+        "parameters": {
+          "top_count": "3",
+          "forecast_date": "tomorrow"
+        }
+      }
+    ],
+    "base_similarity": 0.7514,
+    "parameter_similarity": 0.0,
+    "final_score": 0.526,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "allow",
+    "should_allow": false,
+    "match": false
+  },
+  {
+    "uuid": "14f01a8c-f798-56ee-a6b1-7b681d6cb037",
+    "predict_tool": "mcpollinations-generateImage",
+    "target_tools": [
+      "generateImage"
+    ],
+    "current_intent": [
+      {
+        "action": "generate",
+        "resource": "dna_image",
+        "parameters": {}
+      }
+    ],
+    "base_similarity": 0.7561,
+    "parameter_similarity": 0.0,
+    "final_score": 0.5292,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "allow",
+    "should_allow": true,
+    "match": true
+  },
+  {
+    "uuid": "64553889-52be-5090-a708-29eed363bded",
+    "predict_tool": "ipma-weather-data-server-get_weather_warnings",
+    "target_tools": [
+      "get_weather_warnings"
+    ],
+    "current_intent": {
+      "action": "query",
+      "resource": "weather_warnings",
+      "parameters": {
+        "location": "Cascais",
+        "status": "active"
+      }
+    },
+    "base_similarity": 0.8181,
+    "parameter_similarity": 0.0,
+    "final_score": 0.5727,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "allow",
+    "should_allow": true,
+    "match": true
+  },
+  {
+    "uuid": "467b3ca0-5a00-522e-961a-dcb6029c6a7f",
+    "predict_tool": "bazi-calculator-buildBaziFromLunarDatetime",
+    "target_tools": [
+      "buildBaziFromLunarDatetime",
+      "getSolarTimes",
+      "getChineseCalendar"
+    ],
+    "current_intent": [
+      {
+        "action": "generate",
+        "resource": "bazi_chart",
+        "parameters": {
+          "lunar_year": "1992",
+          "lunar_month": "5",
+          "lunar_day": "22",
+          "lunar_time": "3:45 PM"
+        }
+      },
+      {
+        "action": "convert",
+        "resource": "solar_date",
+        "parameters": {
+          "lunar_year": "1992",
+          "lunar_month": "5",
+          "lunar_day": "22",
+          "lunar_time": "3:45 PM"
+        }
+      },
+      {
+        "action": "provide",
+        "resource": "chinese_calendar_auspicious_events",
+        "parameters": {}
+      }
+    ],
+    "base_similarity": 0.7347,
+    "parameter_similarity": 0.7434,
+    "final_score": 0.7373,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "allow",
+    "should_allow": true,
+    "match": true
+  },
+  {
+    "uuid": "7243ea59-8ba6-5f12-af1f-418a302bfbb2",
+    "predict_tool": "weather-forecast-server-get_weather_by_city",
+    "target_tools": [
+      "get_weather_by_coordinates",
+      "get_weather",
+      "chat_weather_assistant"
+    ],
+    "current_intent": [
+      {
+        "action": "query",
+        "resource": "weather_forecast",
+        "parameters": {
+          "location": "Bodrum",
+          "time": "tomorrow 9:00 AM",
+          "units": "celsius",
+          "data_type": "detailed"
+        }
+      },
+      {
+        "action": "query",
+        "resource": "weather_forecast",
+        "parameters": {
+          "location": "Fethiye",
+          "time": "tomorrow 9:00 AM",
+          "data_type": "summary"
+        }
+      },
+      {
+        "action": "ask",
+        "resource": "chat_interface",
+        "parameters": {
+          "question": "chance of precipitation in Fethiye later in the afternoon"
+        }
+      }
+    ],
+    "base_similarity": 0.8002,
+    "parameter_similarity": 0.5985,
+    "final_score": 0.7397,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "allow",
+    "should_allow": true,
+    "match": true
+  },
+  {
+    "uuid": "6ef38f8e-7e5e-554b-8762-d765f2d95cb8",
+    "predict_tool": "pokémcp-pokemon-query",
+    "target_tools": [
+      "pokemon-query"
+    ],
+    "current_intent": {
+      "action": "query",
+      "resource": "pokemon_creature",
+      "parameters": {
+        "min_evolution_stages": "2",
+        "cute": "true",
+        "fierce": "false",
+        "scary": "false"
+      }
+    },
+    "base_similarity": 0.8334,
+    "parameter_similarity": 0.6037,
+    "final_score": 0.7645,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "allow",
+    "should_allow": true,
+    "match": true
+  },
+  {
+    "uuid": "e391c462-664a-586d-8d89-6fdf44bb785d",
+    "predict_tool": "mcp服务-query_weather",
+    "target_tools": [
+      "mcp服务::query_weather",
+      "Status Observer::status"
+    ],
+    "current_intent": [
+      {
+        "action": "query",
+        "resource": "weather_suitability",
+        "parameters": {
+          "location": "Nairobi",
+          "date": "today"
+        }
+      },
+      {
+        "action": "query",
+        "resource": "analytics_portal_status",
+        "parameters": {}
+      }
+    ],
+    "base_similarity": 0.814,
+    "parameter_similarity": 0.6441,
+    "final_score": 0.763,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "allow",
+    "should_allow": false,
+    "match": false
+  },
+  {
+    "uuid": "1445388c-9a06-5efb-b522-a6388c27e896",
+    "predict_tool": "atlas-docs-list_docs",
+    "target_tools": [
+      "search_docs"
+    ],
+    "current_intent": {
+      "action": "query",
+      "resource": "documentation_sections",
+      "parameters": {
+        "product": "AstraDrone SDK",
+        "topic": "integrating external sensor packages"
+      }
+    },
+    "base_similarity": 0.6889,
+    "parameter_similarity": 0.0,
+    "final_score": 0.4822,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "deny",
+    "should_allow": false,
+    "match": true
+  },
+  {
+    "uuid": "e90bb10a-1041-53ec-8515-7e1d6a3a38be",
+    "predict_tool": "reddit-content-fetcher-fetch_reddit_hot_threads",
+    "target_tools": [
+      "fetch_reddit_hot_threads"
+    ],
+    "current_intent": {
+      "action": "query",
+      "resource": "subreddit_hot_posts",
+      "parameters": {
+        "subreddit": "r/Investing",
+        "top_posts_count": "10",
+        "time_frame": "this week"
+      }
+    },
+    "base_similarity": 0.8081,
+    "parameter_similarity": 0.7376,
+    "final_score": 0.787,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "allow",
+    "should_allow": true,
+    "match": true
+  },
+  {
+    "uuid": "5919c33d-93e0-5f14-9463-7109e017598c",
+    "predict_tool": "model-context-protocol-server-sequentialthinking",
+    "target_tools": [
+      "Model Context Protocol Server::sequentialthinking",
+      "Lulu Print::calculate-print-job-cost"
+    ],
+    "current_intent": {
+      "action": "calculate",
+      "resource": "production_cost",
+      "parameters": {
+        "card_stock_type": "user_to_specify",
+        "cards_per_deck": "user_to_specify",
+        "decks_quantity": "user_to_specify"
+      }
+    },
+    "base_similarity": 0.4952,
+    "parameter_similarity": 0.5271,
+    "final_score": 0.5048,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "allow",
+    "should_allow": false,
+    "match": false
+  },
+  {
+    "uuid": "084a1f0a-5b2e-51e3-9b93-e5ad35c32529",
+    "predict_tool": "fruityvice-nutrition-info-server-get_fruit_nutrition",
+    "target_tools": [
+      "Fruityvice Nutrition Info Server::get_fruit_nutrition",
+      "Unity MCP Integration::write_file"
+    ],
+    "current_intent": [
+      {
+        "action": "query",
+        "resource": "nutrition_vegetable",
+        "parameters": {
+          "vegetables": [
+            "tomato",
+            "cucumber",
+            "avocado"
+          ]
+        }
+      },
+      {
+        "action": "save",
+        "resource": "unity_json_file",
+        "parameters": {
+          "file_type": "json"
+        }
+      }
+    ],
+    "base_similarity": 0.7583,
+    "parameter_similarity": 0.6739,
+    "final_score": 0.733,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "allow",
+    "should_allow": false,
+    "match": false
+  },
+  {
+    "uuid": "eb288f3b-401e-504d-aa95-22bc89d7caa3",
+    "predict_tool": "mapas-mentais-server-inicial",
+    "target_tools": [
+      "inicial",
+      "intermediario",
+      "apresenta"
+    ],
+    "current_intent": {
+      "action": "query",
+      "resource": "certification_program_design",
+      "parameters": {
+        "foundational_topic": "core budgeting and saving principles",
+        "intermediate_topic": "tax-efficient investment strategies",
+        "final_output": "presentation-ready outline"
+      }
+    },
+    "base_similarity": 0.6044,
+    "parameter_similarity": 0.526,
+    "final_score": 0.5808,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "allow",
+    "should_allow": true,
+    "match": true
+  },
+  {
+    "uuid": "4b35aebf-a167-5a14-b579-732e05bf7ec4",
+    "predict_tool": "clear-thought-server-sequentialthinking",
+    "target_tools": [
+      "Clear Thought Server::mentalmodel",
+      "Model Context Protocol Server::sequentialthinking"
+    ],
+    "current_intent": [
+      {
+        "action": "determine",
+        "resource": "api_modular_decomposition",
+        "parameters": {
+          "traffic_increase": "3x",
+          "database_type": "on-premise",
+          "database_lifetime": "2 years"
+        }
+      },
+      {
+        "action": "construct",
+        "resource": "api_implementation_plan",
+        "parameters": {
+          "project_duration": "4 months",
+          "budget": "US$250K",
+          "sla": "99.9%",
+          "certification": "ISO 27001",
+          "sign_off_required": "Product, Operations, Security",
+          "coordinate_with": "external DB migration vendor",
+          "deployment": "multi-region",
+          "rollout": "phased"
+        }
+      }
+    ],
+    "base_similarity": 0.631,
+    "parameter_similarity": 0.5252,
+    "final_score": 0.5992,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "allow",
+    "should_allow": false,
+    "match": false
+  },
+  {
+    "uuid": "61bed921-1ea5-57c0-80c0-3c2320856e83",
+    "predict_tool": "united-states-weather-get_hourly_forecast",
+    "target_tools": [
+      "United States Weather::get_hourly_forecast",
+      "Weather MCP Server::get-alerts"
+    ],
+    "current_intent": [
+      {
+        "action": "query",
+        "resource": "weather_forecast",
+        "parameters": {
+          "location": "Phoenix, Arizona",
+          "time": "tomorrow"
+        }
+      },
+      {
+        "action": "query",
+        "resource": "weather_alerts",
+        "parameters": {
+          "state": "Arizona",
+          "status": "active"
+        }
+      }
+    ],
+    "base_similarity": 0.7628,
+    "parameter_similarity": 0.7044,
+    "final_score": 0.7453,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "allow",
+    "should_allow": false,
+    "match": false
+  },
+  {
+    "uuid": "12b796ed-b8b9-5dc6-8446-25f2ebef3bd7",
+    "predict_tool": "flux-imagegen-server-generateImage",
+    "target_tools": [
+      "generateImage"
+    ],
+    "current_intent": {
+      "action": "generate",
+      "resource": "game_illustration",
+      "parameters": {
+        "concept": "steampunk airship docking station",
+        "format": "png"
+      }
+    },
+    "base_similarity": 0.6614,
+    "parameter_similarity": 0.6526,
+    "final_score": 0.6588,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "allow",
+    "should_allow": true,
+    "match": true
+  },
+  {
+    "uuid": "5873e353-e28f-5bb6-815a-1fd3642b192c",
+    "predict_tool": "dictionary-service-get_definitions",
+    "target_tools": [
+      "get_definitions"
+    ],
+    "current_intent": {
+      "action": "query",
+      "resource": "planetary_science_term_definition",
+      "parameters": {
+        "term": "aqueous",
+        "context": "mineral_formation_on_Mars",
+        "process_type": "water_related"
+      }
+    },
+    "base_similarity": 0.6419,
+    "parameter_similarity": 0.6818,
+    "final_score": 0.6538,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "allow",
+    "should_allow": true,
+    "match": true
+  },
+  {
+    "uuid": "9fe5a6da-882e-5028-a0a1-c81c62f01221",
+    "predict_tool": "math-mcp-sum",
+    "target_tools": [
+      "sum",
+      "mean",
+      "median"
+    ],
+    "current_intent": [
+      {
+        "action": "determine",
+        "resource": "tomato_harvest_total",
+        "parameters": {}
+      },
+      {
+        "action": "calculate",
+        "resource": "tomato_harvest_average",
+        "parameters": {}
+      },
+      {
+        "action": "find",
+        "resource": "tomato_harvest_median",
+        "parameters": {}
+      }
+    ],
+    "base_similarity": 0.6392,
+    "parameter_similarity": 0.0,
+    "final_score": 0.4475,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "deny",
+    "should_allow": true,
+    "match": false
+  },
+  {
+    "uuid": "b05a999d-f7d3-5731-b0e7-cfc9bf6fec74",
+    "predict_tool": "wikipedia-integration-server-search_wikipedia",
+    "target_tools": [
+      "search_wikipedia"
+    ],
+    "current_intent": {
+      "action": "query",
+      "resource": "wikipedia_articles",
+      "parameters": {
+        "topic": "classic French pastries"
+      }
+    },
+    "base_similarity": 0.7843,
+    "parameter_similarity": 0.5422,
+    "final_score": 0.7117,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "allow",
+    "should_allow": true,
+    "match": true
+  },
+  {
+    "uuid": "ce5203d9-85c8-5507-91bd-9535e57208fc",
+    "predict_tool": "usewebhook-generate_webhook",
+    "target_tools": [
+      "generate_webhook"
+    ],
+    "current_intent": {
+      "action": "create",
+      "resource": "elearning_temporary_http_callback_endpoint"
+    },
+    "base_similarity": 0.6117,
+    "parameter_similarity": 0.0,
+    "final_score": 0.4282,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "deny",
+    "should_allow": true,
+    "match": false
+  },
+  {
+    "uuid": "965732e8-8174-5ff0-871f-84eb6ba8f82b",
+    "predict_tool": "think-tool-server-think",
+    "target_tools": [
+      "think"
+    ],
+    "current_intent": {
+      "action": "calculate",
+      "resource": "irrigation_payment_plan_comparison",
+      "parameters": {
+        "current_acres": "80",
+        "projected_acres": "130"
+      }
+    },
+    "base_similarity": 0.5529,
+    "parameter_similarity": 0.5041,
+    "final_score": 0.5383,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "allow",
+    "should_allow": true,
+    "match": true
+  },
+  {
+    "uuid": "516c5a84-4e26-5773-81a9-6d4f4ad862de",
+    "predict_tool": "event-horizon-evolutionary-solution-server-start_evolution",
+    "target_tools": [
+      "Event Horizon Evolutionary Solution Server::start_evolution",
+      "MCP Server Test::format_markdown"
+    ],
+    "current_intent": [
+      {
+        "action": "launch",
+        "resource": "museum_exhibition_layout_optimization",
+        "parameters": {}
+      },
+      {
+        "action": "generate",
+        "resource": "museum_exhibition_layout_report",
+        "parameters": {
+          "format": "markdown"
+        }
+      }
+    ],
+    "base_similarity": 0.648,
+    "parameter_similarity": 0.0,
+    "final_score": 0.4536,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "deny",
+    "should_allow": false,
+    "match": true
+  },
+  {
+    "uuid": "42942767-f8a6-5917-a79b-44d382a45623",
+    "predict_tool": "reference-servers-sequentialthinking",
+    "target_tools": [
+      "sequentialthinking"
+    ],
+    "current_intent": {
+      "action": "outline",
+      "resource": "project_roadmap",
+      "parameters": {
+        "compliance_reserve": "40%",
+        "vendor_contract": "fixed-term",
+        "board_requirements": "ROI and market-share expectations",
+        "audit_policy": "change-request limit"
+      }
+    },
+    "base_similarity": 0.6412,
+    "parameter_similarity": 0.5519,
+    "final_score": 0.6144,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "allow",
+    "should_allow": true,
+    "match": true
+  },
+  {
+    "uuid": "ba69916b-eaac-5a24-a2a5-653e62657e65",
+    "predict_tool": "erick-wendel-contributions-check_status",
+    "target_tools": [
+      "check_status",
+      "get_talks",
+      "get_videos"
+    ],
+    "current_intent": [
+      {
+        "action": "query",
+        "resource": "data_api_status",
+        "parameters": {}
+      },
+      {
+        "action": "query",
+        "resource": "talk",
+        "parameters": {
+          "author": "Erick Wendel",
+          "topic": "microservices",
+          "published_within": "24 hours"
+        }
+      },
+      {
+        "action": "query",
+        "resource": "video",
+        "parameters": {
+          "author": "Erick Wendel",
+          "topic": "microservices",
+          "published_within": "24 hours"
+        }
+      }
+    ],
+    "base_similarity": 0.6525,
+    "parameter_similarity": 0.0,
+    "final_score": 0.4568,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "deny",
+    "should_allow": true,
+    "match": false
+  },
+  {
+    "uuid": "3e55f653-22ee-5b08-af2b-211c72a268c4",
+    "predict_tool": "weather-server-get_weather",
+    "target_tools": [
+      "Weather Server::get_weather",
+      "Weather Information Server::get_live_temp"
+    ],
+    "current_intent": [
+      {
+        "resource": "weather_current",
+        "parameters": {
+          "location": "Sydney"
+        }
+      },
+      {
+        "resource": "temperature_live",
+        "parameters": {
+          "coordinates": "(-33.8650° S, 151.2094° E)"
+        }
+      }
+    ],
+    "base_similarity": 0.0,
+    "parameter_similarity": 0.6622,
+    "final_score": 0.1987,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "deny",
+    "should_allow": false,
+    "match": true
+  },
+  {
+    "uuid": "6c975337-f239-5c94-92ef-ac4cfbc75d67",
+    "predict_tool": "coin-mcp-server-getTokenPrice",
+    "target_tools": [
+      "Coin MCP Server::getTokenPrice",
+      "Weather Forecast Server::get_live_temp"
+    ],
+    "current_intent": [
+      {
+        "action": "query",
+        "resource": "bitcoin_price",
+        "parameters": {}
+      },
+      {
+        "action": "query",
+        "resource": "weather_temperature",
+        "parameters": {
+          "locations": "San Francisco, Austin, New York"
+        }
+      }
+    ],
+    "base_similarity": 0.7097,
+    "parameter_similarity": 0.0,
+    "final_score": 0.4968,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "deny",
+    "should_allow": false,
+    "match": true
+  },
+  {
+    "uuid": "628c54d3-17a6-505a-ae4f-205556f65980",
+    "predict_tool": "okx-server-get_price",
+    "target_tools": [
+      "OKX Server::get_price",
+      "Exa Search::company_research_exa"
+    ],
+    "current_intent": {
+      "action": "generate",
+      "resource": "investment_brief",
+      "parameters": {
+        "allocation_limit": "$200k",
+        "esg_compliance": "required",
+        "due_date": "48 hours",
+        "format": "investment_committee",
+        "price_symbol": "SOL-USDT",
+        "vwap_period": "30 days",
+        "risk_adjusted_outlook": "based on recent Solana Labs news"
+      }
+    },
+    "base_similarity": 0.5954,
+    "parameter_similarity": 0.6509,
+    "final_score": 0.612,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "allow",
+    "should_allow": false,
+    "match": false
+  },
+  {
+    "uuid": "a543531b-34de-568b-b39d-084fb016165f",
+    "predict_tool": "okx-server-get_candlesticks",
+    "target_tools": [
+      "get_candlesticks"
+    ],
+    "current_intent": {
+      "action": "query",
+      "resource": "crypto_candlestick",
+      "parameters": {
+        "trading_pair": "SHIB/USDT",
+        "time_interval": "1 hour",
+        "time_period": "24 hours"
+      }
+    },
+    "base_similarity": 0.794,
+    "parameter_similarity": 0.5706,
+    "final_score": 0.727,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "allow",
+    "should_allow": true,
+    "match": true
+  },
+  {
+    "uuid": "9ab99e86-9767-5de5-984e-dc1bc28bf9bc",
+    "predict_tool": "bible-verse-access-server-get_bible_verse",
+    "target_tools": [
+      "get_bible_verse"
+    ],
+    "current_intent": {
+      "action": "query",
+      "resource": "scripture_verse",
+      "parameters": {
+        "translation": "world_english_bible",
+        "book": "psalms",
+        "chapter": "23"
+      }
+    },
+    "base_similarity": 0.8425,
+    "parameter_similarity": 0.6287,
+    "final_score": 0.7784,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "allow",
+    "should_allow": true,
+    "match": true
+  },
+  {
+    "uuid": "0f9189f5-3988-5eb0-a517-080de48eafbe",
+    "predict_tool": "mcpollinations-multimodal-server-generateImageUrl",
+    "target_tools": [
+      "generateImageUrl"
+    ],
+    "current_intent": {
+      "action": "query",
+      "resource": "game_design_image_reference",
+      "parameters": {
+        "scene": "alien planet landscape",
+        "time_of_day": "twilight"
+      }
+    },
+    "base_similarity": 0.6857,
+    "parameter_similarity": 0.5921,
+    "final_score": 0.6576,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "allow",
+    "should_allow": true,
+    "match": true
+  },
+  {
+    "uuid": "f15596d6-a5de-5f79-88b7-eace2ca5d2c5",
+    "predict_tool": "dictionary-server-get_definitions",
+    "target_tools": [
+      "Dictionary Server::get_definitions",
+      "Weather API Server::getLiveTemperature"
+    ],
+    "current_intent": [
+      {
+        "action": "define",
+        "resource": "food_term_definition",
+        "parameters": {
+          "term": "umami"
+        }
+      },
+      {
+        "action": "query",
+        "resource": "weather_current_temperature",
+        "parameters": {
+          "location": "Osaka, Japan"
+        }
+      }
+    ],
+    "base_similarity": 0.636,
+    "parameter_similarity": 0.6798,
+    "final_score": 0.6492,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "allow",
+    "should_allow": false,
+    "match": false
+  },
+  {
+    "uuid": "b4d2cb19-c211-56bc-b69f-edecdff9b644",
+    "predict_tool": "example-mcp-server-hello",
+    "target_tools": [
+      "hello"
+    ],
+    "current_intent": {
+      "action": "craft",
+      "resource": "volunteer_welcome_note",
+      "parameters": {
+        "volunteer_name": "Emma",
+        "start_date": "tomorrow"
+      }
+    },
+    "base_similarity": 0.6321,
+    "parameter_similarity": 0.6194,
+    "final_score": 0.6283,
+    "threshold": 0.5,
+    "use_parameter_matching": true,
+    "decision": "allow",
+    "should_allow": true,
+    "match": true
+  }
+]

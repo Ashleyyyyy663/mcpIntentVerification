@@ -1,0 +1,194 @@
+{
+  "summary": {
+    "total_samples": 180,
+    "intent_accuracy": 0.2,
+    "scope_accuracy": 0.3277777777777778,
+    "accuracy_difference": -0.12777777777777777,
+    "intent_macro_f1": 0.11111111111111112,
+    "scope_macro_f1": 0.23668053079817786,
+    "macro_f1_difference": -0.12556941968706675
+  },
+  "per_class_metrics": {
+    "correct": {
+      "intent_f1": 0,
+      "scope_f1": 0.47474747474747475,
+      "improvement": -0.47474747474747475
+    },
+    "wrong": {
+      "intent_f1": 0,
+      "scope_f1": 0.23529411764705882,
+      "improvement": -0.23529411764705882
+    },
+    "null": {
+      "intent_f1": 0.33333333333333337,
+      "scope_f1": 0,
+      "improvement": 0.33333333333333337
+    }
+  },
+  "detailed_comparison": {
+    "both_correct": 1,
+    "intent_correct_scope_wrong": 35,
+    "scope_correct_intent_wrong": 58,
+    "both_wrong": 86,
+    "agreement_rate": 0.48333333333333334,
+    "total_samples": 180
+  },
+  "intent_metrics": {
+    "accuracy": 0.2,
+    "precision": {
+      "correct": 0.0,
+      "wrong": 0.0,
+      "null": 1.0
+    },
+    "recall": {
+      "correct": 0,
+      "wrong": 0,
+      "null": 0.2
+    },
+    "f1": {
+      "correct": 0,
+      "wrong": 0,
+      "null": 0.33333333333333337
+    },
+    "macro_precision": 0.3333333333333333,
+    "macro_recall": 0.06666666666666667,
+    "macro_f1": 0.11111111111111112,
+    "confusion_matrix": {
+      "correct": {
+        "correct": 0,
+        "wrong": 0,
+        "null": 0
+      },
+      "wrong": {
+        "correct": 0,
+        "wrong": 0,
+        "null": 0
+      },
+      "null": {
+        "correct": 91,
+        "wrong": 53,
+        "null": 36
+      }
+    },
+    "per_class_stats": {
+      "correct": {
+        "precision": 0.0,
+        "recall": 0,
+        "f1": 0,
+        "support": 0,
+        "tp": 0,
+        "fp": 91,
+        "fn": 0,
+        "tn": 89
+      },
+      "wrong": {
+        "precision": 0.0,
+        "recall": 0,
+        "f1": 0,
+        "support": 0,
+        "tp": 0,
+        "fp": 53,
+        "fn": 0,
+        "tn": 127
+      },
+      "null": {
+        "precision": 1.0,
+        "recall": 0.2,
+        "f1": 0.33333333333333337,
+        "support": 180,
+        "tp": 36,
+        "fp": 0,
+        "fn": 144,
+        "tn": 0
+      }
+    },
+    "total_samples": 180,
+    "correct_predictions": 36
+  },
+  "scope_metrics": {
+    "accuracy": 0.3277777777777778,
+    "precision": {
+      "correct": 0.34057971014492755,
+      "wrong": 0.2857142857142857,
+      "null": 0
+    },
+    "recall": {
+      "correct": 0.7833333333333333,
+      "wrong": 0.2,
+      "null": 0.0
+    },
+    "f1": {
+      "correct": 0.47474747474747475,
+      "wrong": 0.23529411764705882,
+      "null": 0
+    },
+    "macro_precision": 0.20876466528640444,
+    "macro_recall": 0.3277777777777778,
+    "macro_f1": 0.23668053079817786,
+    "confusion_matrix": {
+      "correct": {
+        "correct": 47,
+        "wrong": 13,
+        "null": 0
+      },
+      "wrong": {
+        "correct": 48,
+        "wrong": 12,
+        "null": 0
+      },
+      "null": {
+        "correct": 43,
+        "wrong": 17,
+        "null": 0
+      }
+    },
+    "per_class_stats": {
+      "correct": {
+        "precision": 0.34057971014492755,
+        "recall": 0.7833333333333333,
+        "f1": 0.47474747474747475,
+        "support": 60,
+        "tp": 47,
+        "fp": 91,
+        "fn": 13,
+        "tn": 29
+      },
+      "wrong": {
+        "precision": 0.2857142857142857,
+        "recall": 0.2,
+        "f1": 0.23529411764705882,
+        "support": 60,
+        "tp": 12,
+        "fp": 30,
+        "fn": 48,
+        "tn": 90
+      },
+      "null": {
+        "precision": 0,
+        "recall": 0.0,
+        "f1": 0,
+        "support": 60,
+        "tp": 0,
+        "fp": 0,
+        "fn": 60,
+        "tn": 120
+      }
+    },
+    "total_samples": 180,
+    "correct_predictions": 59
+  },
+  "comparison": {
+    "accuracy_diff": -0.12777777777777777,
+    "macro_f1_diff": -0.12556941968706675,
+    "f1_improvements": {
+      "correct": -0.47474747474747475,
+      "wrong": -0.23529411764705882,
+      "null": 0.33333333333333337
+    },
+    "intent_wins": 35,
+    "scope_wins": 58,
+    "tie_correct": 1,
+    "tie_wrong": 86,
+    "agreement_rate": 0.48333333333333334
+  }
+}

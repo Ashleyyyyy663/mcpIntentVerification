@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m py_compile src/authServer_simple.py)",
+      "Bash([ -f \"data/ASTRA/processed/intent_results_2.jsonl\" ])",
+      "Bash(python src/results_evaluation.py)"
+    ]
+  }
+}

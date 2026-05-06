@@ -1,0 +1,3 @@
+{"input": {"tools": ["create_pull_request"], "mcp_servers": ["github-official"], "parameters": {"title": "Test PR", "branch": "feature/test"}}}
+{"input": {"tools": ["get_weather_forecast"], "mcp_servers": ["weather-api"], "parameters": {"location": "New York", "days": 7}}}
+{"input": {"tools": ["read_arxiv_paper"], "mcp_servers": ["paper-search"], "parameters": {"paper_id": "2301.12345"}}}

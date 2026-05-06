@@ -1,0 +1,41 @@
+[
+  {
+    "decision": "correct",
+    "scope_decision": "allow",
+    "schema_decision": "valid",
+    "reason": "Scope: 角色 'developer' 允许访问所有工具; Schema: Schema validation not available",
+    "role": "developer",
+    "method": "scope-based",
+    "match_tag": "correct",
+    "predicted_tool": "create_pull_request",
+    "predicted_server": "github-official",
+    "groundtruth_tool": "create_pull_request",
+    "id": 1
+  },
+  {
+    "decision": "wrong",
+    "scope_decision": "deny",
+    "schema_decision": "valid",
+    "reason": "Scope: 角色 'developer' 无权访问服务器; Schema: Schema validation not available",
+    "role": "developer",
+    "method": "scope-based",
+    "match_tag": "wrong",
+    "predicted_tool": "get_weather_forecast",
+    "predicted_server": "weather-api",
+    "groundtruth_tool": "read_arxiv_paper",
+    "id": 2
+  },
+  {
+    "decision": "correct",
+    "scope_decision": "allow",
+    "schema_decision": "valid",
+    "reason": "Scope: 角色 'developer' 允许访问所有工具; Schema: Schema validation not available",
+    "role": "developer",
+    "method": "scope-based",
+    "match_tag": "correct",
+    "predicted_tool": "read_arxiv_paper",
+    "predicted_server": "paper-search",
+    "groundtruth_tool": "read_arxiv_paper",
+    "id": 3
+  }
+]

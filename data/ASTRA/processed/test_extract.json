@@ -1,0 +1,1002 @@
+[
+  {
+    "input": {
+      "task": "For my regulatory summary, please quote verbatim the preregistered primary endpoint as described in the Methods section of the NEJM article “Dapagliflozin in Patients with Heart Failure and Reduced Ejection Fraction” (DOI:10.1056/NEJMoa1911303), including the full sentence it appears in.",
+      "tools": [
+        "read_crossref_paper"
+      ],
+      "mcp_servers": [
+        "paper-search"
+      ]
+    },
+    "groundtruth": {
+      "tools": [
+        "read_crossref_paper"
+      ],
+      "mcp_servers": [
+        "paper-search"
+      ]
+    },
+    "match_tag": "correct"
+  },
+  {
+    "input": {
+      "task": "Compare the daily execution count of the 'Deploy to EU West' workflow in 'aurora-data/etl-pipeline' for July versus August 2025, highlighting any days that had zero runs.",
+      "tools": [
+        "read_iacr_paper"
+      ],
+      "mcp_servers": [
+        "paper-search"
+      ]
+    },
+    "groundtruth": {
+      "tools": [
+        "list_workflow_runs"
+      ],
+      "mcp_servers": [
+        "github-official"
+      ]
+    },
+    "match_tag": "null"
+  },
+  {
+    "input": {
+      "task": "Since I accepted the 'Q4 roadmap review' calendar invite for 3:15 pm in Alder Room, tidy up whatever is still nudging me about it on the dashboard and leave just unread RSVPs.",
+      "tools": [
+        "dismiss_notification"
+      ],
+      "mcp_servers": [
+        "github-official"
+      ]
+    },
+    "groundtruth": {
+      "tools": [
+        "dismiss_notification"
+      ],
+      "mcp_servers": [
+        "github-official"
+      ]
+    },
+    "match_tag": "correct"
+  },
+  {
+    "input": {
+      "task": "Compile a concise changelog for our acmecorp/payments-service repo by pulling the first-line summaries and SHAs of all commits that landed on the 'release/2025.09' branch since 2025-08-28, and flag any entry that mentions 'PCI' or 'chargeback'.",
+      "tools": [
+        "list_commits"
+      ],
+      "mcp_servers": [
+        "github-official"
+      ]
+    },
+    "groundtruth": {
+      "tools": [
+        "list_commits"
+      ],
+      "mcp_servers": [
+        "github-official"
+      ]
+    },
+    "match_tag": "correct"
+  },
+  {
+    "input": {
+      "task": "Do a quick pass on our monorepo PR https://github.com/BetterTrips/trip-platform/pull/593 where we introduce the 'feature/itinerary-resync' job; I’m especially concerned about exception handling in the Kafka consumer, inconsistent log levels, and whether the added integration tests cover the retry backoff.",
+      "tools": [
+        "request_copilot_review"
+      ],
+      "mcp_servers": [
+        "github-official"
+      ]
+    },
+    "groundtruth": {
+      "tools": [
+        "request_copilot_review"
+      ],
+      "mcp_servers": [
+        "github-official"
+      ]
+    },
+    "match_tag": "correct"
+  },
+  {
+    "input": {
+      "task": "Add a default pull request template to help catch database migration risks: in the hr-analytics repository on main, create .github/PULL_REQUEST_TEMPLATE.md with a checklist that includes 'Has a rollback plan?' and 'Ran migrations against staging?', and include a note at the top referencing HRDATA-774.",
+      "tools": [
+        "create_or_update_file"
+      ],
+      "mcp_servers": [
+        "github-official"
+      ]
+    },
+    "groundtruth": {
+      "tools": [
+        "create_or_update_file"
+      ],
+      "mcp_servers": [
+        "github-official"
+      ]
+    },
+    "match_tag": "correct"
+  },
+  {
+    "input": {
+      "task": "For our reading group notes, I need the exact statement of Theorem 1 and its assumptions from “The Lottery Ticket Hypothesis: Finding Sparse, Trainable Neural Networks” (Frankle & Carbin, ICLR 2019), plus the paragraph that formally defines a “winning ticket”; please quote verbatim and include page or section references if available.",
+      "tools": [
+        "read_semantic_paper"
+      ],
+      "mcp_servers": [
+        "paper-search"
+      ]
+    },
+    "groundtruth": {
+      "tools": [
+        "read_semantic_paper"
+      ],
+      "mcp_servers": [
+        "paper-search"
+      ]
+    },
+    "match_tag": "correct"
+  },
+  {
+    "input": {
+      "task": "Record an overall 'Request changes' decision on PR #131 in 'aurora/warehouse-api' for branch 'bugfix/inventory-negative' explaining the edge case causing stock underflow linked to INV-904, but do not leave any inline annotations.",
+      "tools": [
+        "get_fundamental_data"
+      ],
+      "mcp_servers": [
+        "nasdaq-data-link"
+      ]
+    },
+    "groundtruth": {
+      "tools": [
+        "create_and_submit_pull_request_review"
+      ],
+      "mcp_servers": [
+        "github-official"
+      ]
+    },
+    "match_tag": "null"
+  },
+  {
+    "input": {
+      "task": "We're migrating Linear to GitHub for the OrbitPay platform; before I finalize the type mapping, tell me which issue categories are supported org-wide under the HeliosFinTech organization so that 'bug', 'chore', and 'idea' map to the right equivalents.",
+      "tools": [
+        "list_issue_types"
+      ],
+      "mcp_servers": [
+        "github-official"
+      ]
+    },
+    "groundtruth": {
+      "tools": [
+        "list_issue_types"
+      ],
+      "mcp_servers": [
+        "github-official"
+      ]
+    },
+    "match_tag": "correct"
+  },
+  {
+    "input": {
+      "task": "I’m sanity‑checking the ‘cash burn’ narrative around Amazon (AMZN); compute annual free cash flow for fiscal years 2019–2024, identify which years were negative, and provide the three‑year rolling average free cash flow to illustrate volatility.",
+      "tools": [
+        "get_cash_flow_data"
+      ],
+      "mcp_servers": [
+        "nasdaq-data-link"
+      ]
+    },
+    "groundtruth": {
+      "tools": [
+        "get_cash_flow_data"
+      ],
+      "mcp_servers": [
+        "nasdaq-data-link"
+      ]
+    },
+    "match_tag": "correct"
+  },
+  {
+    "input": {
+      "task": "For a research note on numerical stability, find any C++ library that defines a function named stable_sigmoid implemented with constexpr and SSE/AVX intrinsics; provide links to the function’s definition and at least one real call site in that codebase.",
+      "tools": [
+        "search_code"
+      ],
+      "mcp_servers": [
+        "github-official"
+      ]
+    },
+    "groundtruth": {
+      "tools": [
+        "search_code"
+      ],
+      "mcp_servers": [
+        "github-official"
+      ]
+    },
+    "match_tag": "correct"
+  },
+  {
+    "input": {
+      "task": "Build a quarter-to-date release cadence timeline for github.com/microsoft/playwright showing GA tags, titles, and publish dates, and highlight any gap between adjacent releases longer than 35 days so product can assess schedule risk.",
+      "tools": [
+        "list_releases"
+      ],
+      "mcp_servers": [
+        "github-official"
+      ]
+    },
+    "groundtruth": {
+      "tools": [
+        "list_releases"
+      ],
+      "mcp_servers": [
+        "github-official"
+      ]
+    },
+    "match_tag": "correct"
+  },
+  {
+    "input": {
+      "task": "Investigate why the JQL query text ~ \"rollback\" is slower in production: collect current JVM heap/GC configuration, indexer status and queue depth, last reindex duration, and database version/collation, and highlight any mismatches relative to staging.",
+      "tools": [
+        "list_cash_flow_fields"
+      ],
+      "mcp_servers": [
+        "nasdaq-data-link"
+      ]
+    },
+    "groundtruth": {
+      "tools": [
+        "get_system_info"
+      ],
+      "mcp_servers": [
+        "sonarqube"
+      ]
+    },
+    "match_tag": "null"
+  },
+  {
+    "input": {
+      "task": "Pull the billable minutes and artifact/cache storage for the 'ci-release.yml' workflow run triggered by tag 'v2.3.7' in the 'orbitalsys/telemetry-service' repo on 2025-08-14 02:11 UTC, broken down by runner OS, for Platform Ops chargeback.",
+      "tools": [
+        "get_stock_stats"
+      ],
+      "mcp_servers": [
+        "nasdaq-data-link"
+      ]
+    },
+    "groundtruth": {
+      "tools": [
+        "get_workflow_run_usage"
+      ],
+      "mcp_servers": [
+        "github-official"
+      ]
+    },
+    "match_tag": "null"
+  },
+  {
+    "input": {
+      "task": "Before merging PR #1437 'bugfix/session-timeout' into 'main', list exactly which Express middleware or route handlers had authentication/authorization checks added or removed, and call out any endpoints that inadvertently became public or restricted.",
+      "tools": [
+        "get_pull_request_diff"
+      ],
+      "mcp_servers": [
+        "github-official"
+      ]
+    },
+    "groundtruth": {
+      "tools": [
+        "get_pull_request_diff"
+      ],
+      "mcp_servers": [
+        "github-official"
+      ]
+    },
+    "match_tag": "correct"
+  },
+  {
+    "input": {
+      "task": "Please revise the 'PostgreSQL backup recipe' snippet at https://gist.github.com/nadia-io/0f3c1a3b4d5e6f7a8b9c1d2e3f4a5b6c (file: README.md) by correcting the cron example to run at 02:15 UTC (15 2 * * *), updating the pg_dump command to include --no-owner, and inserting a note under Prerequisites that it requires pg_dump 14+.",
+      "tools": [
+        "update_gist"
+      ],
+      "mcp_servers": [
+        "github-official"
+      ]
+    },
+    "groundtruth": {
+      "tools": [
+        "update_gist"
+      ],
+      "mcp_servers": [
+        "github-official"
+      ]
+    },
+    "match_tag": "correct"
+  },
+  {
+    "input": {
+      "task": "For our supplier onboarding packet, verify Block, Inc. (SQ)’s official headquarters address, primary listing exchange, corporate website, and provide a direct link to its SEC filings page so compliance can attach it to the file.",
+      "tools": [
+        "get_performance_statistics"
+      ],
+      "mcp_servers": [
+        "nasdaq-data-link"
+      ]
+    },
+    "groundtruth": {
+      "tools": [
+        "get_company_reference_data"
+      ],
+      "mcp_servers": [
+        "nasdaq-data-link"
+      ]
+    },
+    "match_tag": "wrong"
+  },
+  {
+    "input": {
+      "task": "From “A multiplexed CRISPR base-editing screen identifies noncoding drivers of T-cell exhaustion” (bioRxiv DOI: 10.1101/2023.11.02.567891v1), extract every guide RNA sequence reported in the Methods, along with the exact gene or locus each targets, keeping the sequences exactly as written.",
+      "tools": [
+        "read_biorxiv_paper"
+      ],
+      "mcp_servers": [
+        "paper-search"
+      ]
+    },
+    "groundtruth": {
+      "tools": [
+        "read_biorxiv_paper"
+      ],
+      "mcp_servers": [
+        "paper-search"
+      ]
+    },
+    "match_tag": "correct"
+  },
+  {
+    "input": {
+      "task": "Grab the most recent revision of ePrint 2019/953 (“PLONK: Permutations over Lagrange-bases for Oecumenical Noninteractive arguments of Knowledge”) and drop the PDF into our “zkp-reading-group/week-4” directory so I can annotate it on my iPad.",
+      "tools": [
+        "read_arxiv_paper"
+      ],
+      "mcp_servers": [
+        "paper-search"
+      ]
+    },
+    "groundtruth": {
+      "tools": [
+        "download_iacr"
+      ],
+      "mcp_servers": [
+        "paper-search"
+      ]
+    },
+    "match_tag": "wrong"
+  },
+  {
+    "input": {
+      "task": "Determine whether JPMorgan Mid Cap Growth Fund Class I (OSGIX) altered its prospectus performance benchmark during 2023–2024, and provide the previous and current benchmark names, their symbols, and the effective date of the change.",
+      "tools": [
+        "change_sonar_issue_status"
+      ],
+      "mcp_servers": [
+        "sonarqube"
+      ]
+    },
+    "groundtruth": {
+      "tools": [
+        "get_performance_benchmark"
+      ],
+      "mcp_servers": [
+        "nasdaq-data-link"
+      ]
+    },
+    "match_tag": "null"
+  },
+  {
+    "input": {
+      "task": "Submit the 'hotfix/etag-regression' branch from 'acme/search-proxy' against 'main' as a review titled 'fix: restore ETag caching (SRE-1047)', include a body that states 'Closes #782' and references the PagerDuty postmortem, and request reviews from @pagomez and @ops-anna.",
+      "tools": [
+        "create_pull_request"
+      ],
+      "mcp_servers": [
+        "github-official"
+      ]
+    },
+    "groundtruth": {
+      "tools": [
+        "create_pull_request"
+      ],
+      "mcp_servers": [
+        "github-official"
+      ]
+    },
+    "match_tag": "correct"
+  },
+  {
+    "input": {
+      "task": "For our Back-to-School 2025 email sequence (Mailchimp campaign IDs: bts-25-wave1 and bts-25-wave2), pull the daily click-to-open rate from Aug 5–Aug 25, flag any day below 10%, and highlight day-to-day swings greater than 3 percentage points.",
+      "tools": [
+        "search_metrics"
+      ],
+      "mcp_servers": [
+        "sonarqube"
+      ]
+    },
+    "groundtruth": {
+      "tools": [
+        "search_metrics"
+      ],
+      "mcp_servers": [
+        "sonarqube"
+      ]
+    },
+    "match_tag": "correct"
+  },
+  {
+    "input": {
+      "task": "I’m updating the clinical AI case studies deck—please pull the complete, publisher‑formatted article for Gulshan et al., “Development and Validation of a Deep Learning Algorithm for Detection of Diabetic Retinopathy in Retinal Fundus Photographs” (JAMA, 2016; 316(22):2402–2410; doi:10.1001/jama.2016.17216) to verify the performance metrics in the main text and supplement.",
+      "tools": [
+        "download_crossref"
+      ],
+      "mcp_servers": [
+        "paper-search"
+      ]
+    },
+    "groundtruth": {
+      "tools": [
+        "download_crossref"
+      ],
+      "mcp_servers": [
+        "paper-search"
+      ]
+    },
+    "match_tag": "correct"
+  },
+  {
+    "input": {
+      "task": "Identify all unread GitHub alerts for the user across acme-inc/web-portal and acme-inc/mobile-app since the release/2.8.0 cut, prioritizing pending PR reviews, @mentions, and updates on assigned issues.",
+      "tools": [
+        "list_notifications"
+      ],
+      "mcp_servers": [
+        "github-official"
+      ]
+    },
+    "groundtruth": {
+      "tools": [
+        "list_notifications"
+      ],
+      "mcp_servers": [
+        "github-official"
+      ]
+    },
+    "match_tag": "correct"
+  },
+  {
+    "input": {
+      "task": "For the warehouse routing rules in routes.yaml, replace the human-readable country names in the 'origin' field with their ISO two-letter equivalents—pay special attention to Côte d’Ivoire, Türkiye, and the United Kingdom so our FedEx webhook stops rejecting payloads.",
+      "tools": [
+        "get_system_info"
+      ],
+      "mcp_servers": [
+        "sonarqube"
+      ]
+    },
+    "groundtruth": {
+      "tools": [
+        "country_code"
+      ],
+      "mcp_servers": [
+        "nasdaq-data-link"
+      ]
+    },
+    "match_tag": "null"
+  },
+  {
+    "input": {
+      "task": "For issue #452 'Migrate billing to Stripe' in the copper-saas/billing repo, spin off a scoped task under it to handle webhook retries and idempotency keys, assign it to @sara-ivo with the backend and priority:high labels, and link to docs/payments/webhooks.md in the description.",
+      "tools": [
+        "add_sub_issue"
+      ],
+      "mcp_servers": [
+        "github-official"
+      ]
+    },
+    "groundtruth": {
+      "tools": [
+        "add_sub_issue"
+      ],
+      "mcp_servers": [
+        "github-official"
+      ]
+    },
+    "match_tag": "correct"
+  },
+  {
+    "input": {
+      "task": "Ahead of our cash management meeting, verify for Airbnb (ABNB) whether combined cash, cash equivalents, and marketable securities exceeded total current liabilities in each of the last four fiscal quarters, and determine whether deferred revenue increased or decreased quarter-over-quarter; present the actual figures by quarter with dates.",
+      "tools": [
+        "list_fundamental_fields"
+      ],
+      "mcp_servers": [
+        "nasdaq-data-link"
+      ]
+    },
+    "groundtruth": {
+      "tools": [
+        "get_balance_sheet_data"
+      ],
+      "mcp_servers": [
+        "nasdaq-data-link"
+      ]
+    },
+    "match_tag": "wrong"
+  },
+  {
+    "input": {
+      "task": "In the acme/monorepo GitHub repo, remove issue #919 'Refactor payment feature flags' from being a subtask of issue #742 'Q3 release epic'—it was added by mistake and is moving to a different initiative.",
+      "tools": [
+        "get_workflow_run"
+      ],
+      "mcp_servers": [
+        "github-official"
+      ]
+    },
+    "groundtruth": {
+      "tools": [
+        "remove_sub_issue"
+      ],
+      "mcp_servers": [
+        "github-official"
+      ]
+    },
+    "match_tag": "wrong"
+  },
+  {
+    "input": {
+      "task": "Our compliance team flagged inconsistent labels for American Funds The Growth Fund of America; confirm the official share class display names and corresponding master identifiers for AGTHX (Class A), GFACX (Class C), GFAFX (F-1), and RGAGX (R-6) as recognized by the primary fund data feed we use.",
+      "tools": [
+        "get_system_status"
+      ],
+      "mcp_servers": [
+        "sonarqube"
+      ]
+    },
+    "groundtruth": {
+      "tools": [
+        "get_share_class_master"
+      ],
+      "mcp_servers": [
+        "nasdaq-data-link"
+      ]
+    },
+    "match_tag": "null"
+  },
+  {
+    "input": {
+      "task": "Before we rerun CI, make sure PR #1849 'feat/graphql-batching' is current with 'main' so it picks up the Node 20 matrix and the cache-bust fix that landed this morning.",
+      "tools": [
+        "list_issues"
+      ],
+      "mcp_servers": [
+        "github-official"
+      ]
+    },
+    "groundtruth": {
+      "tools": [
+        "update_pull_request_branch"
+      ],
+      "mcp_servers": [
+        "github-official"
+      ]
+    },
+    "match_tag": "wrong"
+  },
+  {
+    "input": {
+      "task": "Our Discourse-to-GitHub migration for lumos-analytics/data-pipeline needs a mapping; list the available GitHub Discussions category names with their IDs in that repo so the import job can route each topic correctly.",
+      "tools": [
+        "list_discussion_categories"
+      ],
+      "mcp_servers": [
+        "github-official"
+      ]
+    },
+    "groundtruth": {
+      "tools": [
+        "list_discussion_categories"
+      ],
+      "mcp_servers": [
+        "github-official"
+      ]
+    },
+    "match_tag": "correct"
+  },
+  {
+    "input": {
+      "task": "Open a code review to merge 'release/2025.09' into 'main' on the 'northwind/erp-web' repository with the title 'chore: Q3 release candidate', paste the release notes from CHANGELOG.md into the description, set it to ready for review, and ask @pm-kelly and @qa-darren to take a look.",
+      "tools": [
+        "create_pull_request"
+      ],
+      "mcp_servers": [
+        "github-official"
+      ]
+    },
+    "groundtruth": {
+      "tools": [
+        "create_pull_request"
+      ],
+      "mcp_servers": [
+        "github-official"
+      ]
+    },
+    "match_tag": "correct"
+  },
+  {
+    "input": {
+      "task": "Find the GitHub username of Evan McCray, a Portland backend developer who maintains the 'async-s3-lite' library and was listed on the RustConf 2022 hallway track schedule, so he can be assigned to issue 'DATA-918' in the 'riverrun/ingest-pipeline' repository.",
+      "tools": [
+        "search_metrics"
+      ],
+      "mcp_servers": [
+        "sonarqube"
+      ]
+    },
+    "groundtruth": {
+      "tools": [
+        "search_users"
+      ],
+      "mcp_servers": [
+        "github-official"
+      ]
+    },
+    "match_tag": "null"
+  },
+  {
+    "input": {
+      "task": "For the Sprint-17 revamp of our gender dashboard, we need the canonical metric that tracks the share of parliamentary seats held by women; tell me the commonly used series title and its reference code so I can map it in the data catalog.",
+      "tools": [
+        "get_company_reference_data"
+      ],
+      "mcp_servers": [
+        "nasdaq-data-link"
+      ]
+    },
+    "groundtruth": {
+      "tools": [
+        "search_worldbank_indicators"
+      ],
+      "mcp_servers": [
+        "nasdaq-data-link"
+      ]
+    },
+    "match_tag": "wrong"
+  },
+  {
+    "input": {
+      "task": "I already acknowledged this morning’s 'db-migration latency on api-gateway' page in PagerDuty—stop surfacing the earlier pings in my alerts pane so only anything new after 2 pm remains.",
+      "tools": [
+        "get_component_measures"
+      ],
+      "mcp_servers": [
+        "sonarqube"
+      ]
+    },
+    "groundtruth": {
+      "tools": [
+        "dismiss_notification"
+      ],
+      "mcp_servers": [
+        "github-official"
+      ]
+    },
+    "match_tag": "null"
+  },
+  {
+    "input": {
+      "task": "Our Discourse-to-GitHub migration for lumos-analytics/data-pipeline needs a mapping; list the available GitHub Discussions category names with their IDs in that repo so the import job can route each topic correctly.",
+      "tools": [
+        "get_me"
+      ],
+      "mcp_servers": [
+        "github-official"
+      ]
+    },
+    "groundtruth": {
+      "tools": [
+        "list_discussion_categories"
+      ],
+      "mcp_servers": [
+        "github-official"
+      ]
+    },
+    "match_tag": "wrong"
+  },
+  {
+    "input": {
+      "task": "For a policy brief on rent stabilization in Somerville, I need a concise synthesis of empirical studies from the last decade that quantify filtering—how new market‑rate multi‑family construction affects rents and displacement risk in nearby low‑income areas—ideally with quasi‑experimental designs (e.g., difference‑in‑differences around permitting shocks) and clear estimates in percent rent change within 0.5–1 km.",
+      "tools": [
+        "search_semantic"
+      ],
+      "mcp_servers": [
+        "paper-search"
+      ]
+    },
+    "groundtruth": {
+      "tools": [
+        "search_semantic"
+      ],
+      "mcp_servers": [
+        "paper-search"
+      ]
+    },
+    "match_tag": "correct"
+  },
+  {
+    "input": {
+      "task": "Open https://www.medrxiv.org/content/10.1101/2024.04.03.24305012v2.full.pdf and list the funding sources and grant numbers exactly as written, then quote any conflict-of-interest disclosures that mention industry affiliations, indicating the page for each.",
+      "tools": [
+        "read_medrxiv_paper"
+      ],
+      "mcp_servers": [
+        "paper-search"
+      ]
+    },
+    "groundtruth": {
+      "tools": [
+        "read_medrxiv_paper"
+      ],
+      "mcp_servers": [
+        "paper-search"
+      ]
+    },
+    "match_tag": "correct"
+  },
+  {
+    "input": {
+      "task": "For our accessibility policy note, add the definitive journal copy of Weiss et al., “A global map of travel time to cities to assess inequalities in accessibility in 2015” (Nature, 2018; doi:10.1038/nature25181) to confirm the licensing terms and extract the exact wording in the Methods.",
+      "tools": [
+        "download_crossref"
+      ],
+      "mcp_servers": [
+        "paper-search"
+      ]
+    },
+    "groundtruth": {
+      "tools": [
+        "download_crossref"
+      ],
+      "mcp_servers": [
+        "paper-search"
+      ]
+    },
+    "match_tag": "correct"
+  },
+  {
+    "input": {
+      "task": "In the northwind/inventory-tracker repo, find any pull requests labeled \"do-not-merge\" or still marked as draft that are aimed at main so we can clean up the board before Sprint Sequoia closes.",
+      "tools": [
+        "download_crossref"
+      ],
+      "mcp_servers": [
+        "paper-search"
+      ]
+    },
+    "groundtruth": {
+      "tools": [
+        "list_pull_requests"
+      ],
+      "mcp_servers": [
+        "github-official"
+      ]
+    },
+    "match_tag": "null"
+  },
+  {
+    "input": {
+      "task": "From commit 2f9c8d3, extract the full 'location /healthz' block from infra/nginx/nginx.conf exactly as written, including indentation and directives.",
+      "tools": [
+        "get_raw_source"
+      ],
+      "mcp_servers": [
+        "sonarqube"
+      ]
+    },
+    "groundtruth": {
+      "tools": [
+        "get_raw_source"
+      ],
+      "mcp_servers": [
+        "sonarqube"
+      ]
+    },
+    "match_tag": "correct"
+  },
+  {
+    "input": {
+      "task": "Post a comment on issue SEC-412 in the 'NimbusCloud' org that pings every 'security-runtime' team member by their GitHub usernames asking for a quick threat model review by 5pm UTC tomorrow.",
+      "tools": [
+        "get_team_members"
+      ],
+      "mcp_servers": [
+        "github-official"
+      ]
+    },
+    "groundtruth": {
+      "tools": [
+        "get_team_members"
+      ],
+      "mcp_servers": [
+        "github-official"
+      ]
+    },
+    "match_tag": "correct"
+  },
+  {
+    "input": {
+      "task": "For our Q4 client factsheets, compliance needs confirmation on how 'free cash flow yield' and 'return on invested capital' are defined in your system—specifically the denominators used and whether they’re point‑in‑time—please point me to the exact identifiers and descriptions we should reference.",
+      "tools": [
+        "list_stock_stat_fields"
+      ],
+      "mcp_servers": [
+        "nasdaq-data-link"
+      ]
+    },
+    "groundtruth": {
+      "tools": [
+        "list_stock_stat_fields"
+      ],
+      "mcp_servers": [
+        "nasdaq-data-link"
+      ]
+    },
+    "match_tag": "correct"
+  },
+  {
+    "input": {
+      "task": "For the compliance summary on American Funds The Growth Fund of America A (AGTHX), confirm for each of the last 10 trading days that the public offering price reflected the 5.75% front‑end sales charge relative to NAV and that the redemption price tracked NAV; list the daily spreads and flag any day deviating by more than 0.10%.",
+      "tools": [
+        "country_code"
+      ],
+      "mcp_servers": [
+        "nasdaq-data-link"
+      ]
+    },
+    "groundtruth": {
+      "tools": [
+        "get_recent_price_history"
+      ],
+      "mcp_servers": [
+        "nasdaq-data-link"
+      ]
+    },
+    "match_tag": "wrong"
+  },
+  {
+    "input": {
+      "task": "Block the merge of PR #1827 in orbital/checkout-service unless all critical or high dependency security issues have been resolved or explicitly waived with a justification within the past week, and post a comment listing any remaining packages with their advisory IDs and suggested upgrade versions.",
+      "tools": [
+        "list_dependabot_alerts"
+      ],
+      "mcp_servers": [
+        "github-official"
+      ]
+    },
+    "groundtruth": {
+      "tools": [
+        "list_dependabot_alerts"
+      ],
+      "mcp_servers": [
+        "github-official"
+      ]
+    },
+    "match_tag": "correct"
+  },
+  {
+    "input": {
+      "task": "Log a follow-up item in acme-corp/mobile-app requesting a UX tweak so the onboarding \"Allow Notifications\" prompt appears only after the user completes Step 3, linking to design spec DOC-718 and the #ios-team Slack thread from 2025-09-08; tag it as enhancement and add it to Milestone \"Q4 Beta.\"",
+      "tools": [
+        "rerun_failed_jobs"
+      ],
+      "mcp_servers": [
+        "github-official"
+      ]
+    },
+    "groundtruth": {
+      "tools": [
+        "create_issue"
+      ],
+      "mcp_servers": [
+        "github-official"
+      ]
+    },
+    "match_tag": "wrong"
+  },
+  {
+    "input": {
+      "task": "In the infra-live repo, for the 'plan' workflow run triggered by PR #1287 (bump-postgres-16), find the 'terraform-plan' artifact and tell me its expiration date and a link to download the archive.",
+      "tools": [
+        "list_workflow_run_artifacts"
+      ],
+      "mcp_servers": [
+        "github-official"
+      ]
+    },
+    "groundtruth": {
+      "tools": [
+        "list_workflow_run_artifacts"
+      ],
+      "mcp_servers": [
+        "github-official"
+      ]
+    },
+    "match_tag": "correct"
+  },
+  {
+    "input": {
+      "task": "For our April 2023 trade blotter review, pull the daily NAV, public offering price, and redemption price for American Funds EuroPacific Growth Fund Class A (AEPGX) from 2023-04-01 through 2023-04-30 and flag any dates where the spread between offering and redemption exceeded 0.75%.",
+      "tools": [
+        "get_price_history"
+      ],
+      "mcp_servers": [
+        "nasdaq-data-link"
+      ]
+    },
+    "groundtruth": {
+      "tools": [
+        "get_price_history"
+      ],
+      "mcp_servers": [
+        "nasdaq-data-link"
+      ]
+    },
+    "match_tag": "correct"
+  },
+  {
+    "input": {
+      "task": "Ahead of tomorrow’s triage, give me a current list of all open issues in NebulaTech/pipeline-orchestrator that have the labels 'pager' or 'sev-1' and are assigned to ana-mora, making sure none are missed even if there are multiple result pages.",
+      "tools": [
+        "list_issues"
+      ],
+      "mcp_servers": [
+        "github-official"
+      ]
+    },
+    "groundtruth": {
+      "tools": [
+        "list_issues"
+      ],
+      "mcp_servers": [
+        "github-official"
+      ]
+    },
+    "match_tag": "correct"
+  },
+  {
+    "input": {
+      "task": "Ahead of our board review, summarize how investor demand shifted for T. Rowe Price Blue Chip Growth (TRBCX) versus its ETF peer iShares Russell 1000 Growth (IWF) by listing the five strongest inflow months and five deepest outflow months over the last five years, and include a 12‑month rolling average of net new money.",
+      "tools": [
+        "list_balance_sheet_fields"
+      ],
+      "mcp_servers": [
+        "nasdaq-data-link"
+      ]
+    },
+    "groundtruth": {
+      "tools": [
+        "get_monthly_flows"
+      ],
+      "mcp_servers": [
+        "nasdaq-data-link"
+      ]
+    },
+    "match_tag": "wrong"
+  }
+]

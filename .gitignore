@@ -28,10 +28,12 @@ mcp/
 .conda/
 conda-logs/
 
-# --- 数据与大文件 ---
-data/        
+# --- 大数据、旧文件 ---   
+data/toucan/Qwen3   
+data/toucan/SFT
 *.log
-.env                  
+.env  
+ignore_old_method/                
 # 存放私密 API Key 的文件，严禁上传
 
 # --- IDE 相关 ---

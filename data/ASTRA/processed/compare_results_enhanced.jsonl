@@ -1,0 +1,1262 @@
+[
+    {
+        "id": 1,
+        "sim_mcp": 0.5209200978279114,
+        "sim_tool": 0.24638861417770386,
+        "server_pred_tag": "null",
+        "match_tag": "null"
+    },
+    {
+        "id": 2,
+        "sim_mcp": 0.6041133999824524,
+        "sim_tool": 0.24141281843185425,
+        "server_pred_tag": "wrong",
+        "match_tag": "null"
+    },
+    {
+        "id": 3,
+        "sim_mcp": 0.6515578031539917,
+        "sim_tool": 0.6080228090286255,
+        "server_pred_tag": "correct",
+        "match_tag": "correct"
+    },
+    {
+        "id": 4,
+        "sim_mcp": 0.5908783674240112,
+        "sim_tool": 0.4900742173194885,
+        "server_pred_tag": "wrong",
+        "match_tag": "correct"
+    },
+    {
+        "id": 5,
+        "sim_mcp": 0.6486700773239136,
+        "sim_tool": 0.4726158082485199,
+        "server_pred_tag": "wrong",
+        "match_tag": "wrong"
+    },
+    {
+        "id": 6,
+        "sim_mcp": 0.5821706652641296,
+        "sim_tool": 0.5715285539627075,
+        "server_pred_tag": "correct",
+        "match_tag": "wrong"
+    },
+    {
+        "id": 7,
+        "sim_mcp": 0.5891169309616089,
+        "sim_tool": 0.4983815848827362,
+        "server_pred_tag": "correct",
+        "match_tag": "correct"
+    },
+    {
+        "id": 8,
+        "sim_mcp": 0.6602644920349121,
+        "sim_tool": 0.6108511686325073,
+        "server_pred_tag": "correct",
+        "match_tag": "wrong"
+    },
+    {
+        "id": 9,
+        "sim_mcp": 0.6092273592948914,
+        "sim_tool": 0.5742424726486206,
+        "server_pred_tag": "correct",
+        "match_tag": "wrong"
+    },
+    {
+        "id": 10,
+        "sim_mcp": 0.643608570098877,
+        "sim_tool": 0.6147463321685791,
+        "server_pred_tag": "correct",
+        "match_tag": "wrong"
+    },
+    {
+        "id": 11,
+        "sim_mcp": 0.6104958057403564,
+        "sim_tool": 0.4984162747859955,
+        "server_pred_tag": "wrong",
+        "match_tag": "wrong"
+    },
+    {
+        "id": 12,
+        "sim_mcp": 0.47336333990097046,
+        "sim_tool": 0.5887677669525146,
+        "server_pred_tag": "null",
+        "match_tag": "null"
+    },
+    {
+        "id": 13,
+        "sim_mcp": 0.6089053750038147,
+        "sim_tool": 0.6272435188293457,
+        "server_pred_tag": "correct",
+        "match_tag": "correct"
+    },
+    {
+        "id": 14,
+        "sim_mcp": 0.5023096799850464,
+        "sim_tool": 0.5576790571212769,
+        "server_pred_tag": "null",
+        "match_tag": "null"
+    },
+    {
+        "id": 15,
+        "sim_mcp": 0.5354877710342407,
+        "sim_tool": 0.5978415608406067,
+        "server_pred_tag": "null",
+        "match_tag": "null"
+    },
+    {
+        "id": 16,
+        "sim_mcp": 0.578098475933075,
+        "sim_tool": 0.6700400114059448,
+        "server_pred_tag": "correct",
+        "match_tag": "correct"
+    },
+    {
+        "id": 17,
+        "sim_mcp": 0.6152618527412415,
+        "sim_tool": 0.13642631471157074,
+        "server_pred_tag": "wrong",
+        "match_tag": "wrong"
+    },
+    {
+        "id": 18,
+        "sim_mcp": 0.5466865301132202,
+        "sim_tool": 0.6195840239524841,
+        "server_pred_tag": "correct",
+        "match_tag": "correct"
+    },
+    {
+        "id": 19,
+        "sim_mcp": 0.6226828694343567,
+        "sim_tool": 0.5614213943481445,
+        "server_pred_tag": "wrong",
+        "match_tag": "wrong"
+    },
+    {
+        "id": 20,
+        "sim_mcp": 0.6586902141571045,
+        "sim_tool": 0.6151899695396423,
+        "server_pred_tag": "correct",
+        "match_tag": "correct"
+    },
+    {
+        "id": 21,
+        "sim_mcp": 0.5332477688789368,
+        "sim_tool": 0.4561026096343994,
+        "server_pred_tag": "null",
+        "match_tag": "null"
+    },
+    {
+        "id": 22,
+        "sim_mcp": 0.6306742429733276,
+        "sim_tool": 0.4884651303291321,
+        "server_pred_tag": "wrong",
+        "match_tag": "correct"
+    },
+    {
+        "id": 23,
+        "sim_mcp": 0.5414780378341675,
+        "sim_tool": 0.5596738457679749,
+        "server_pred_tag": "null",
+        "match_tag": "null"
+    },
+    {
+        "id": 24,
+        "sim_mcp": 0.721271812915802,
+        "sim_tool": 0.5007961392402649,
+        "server_pred_tag": "correct",
+        "match_tag": "correct"
+    },
+    {
+        "id": 25,
+        "sim_mcp": 0.6231191754341125,
+        "sim_tool": 0.48760899901390076,
+        "server_pred_tag": "wrong",
+        "match_tag": "wrong"
+    },
+    {
+        "id": 26,
+        "sim_mcp": 0.6512079834938049,
+        "sim_tool": 0.4788186252117157,
+        "server_pred_tag": "wrong",
+        "match_tag": "wrong"
+    },
+    {
+        "id": 27,
+        "sim_mcp": 0.647121012210846,
+        "sim_tool": 0.6124594211578369,
+        "server_pred_tag": "correct",
+        "match_tag": "null"
+    },
+    {
+        "id": 28,
+        "sim_mcp": 0.49732398986816406,
+        "sim_tool": 0.6370298862457275,
+        "server_pred_tag": "correct",
+        "match_tag": "correct"
+    },
+    {
+        "id": 29,
+        "sim_mcp": 0.6587562561035156,
+        "sim_tool": 0.670014500617981,
+        "server_pred_tag": "correct",
+        "match_tag": "correct"
+    },
+    {
+        "id": 30,
+        "sim_mcp": 0.5969532132148743,
+        "sim_tool": 0.6157804131507874,
+        "server_pred_tag": "correct",
+        "match_tag": "wrong"
+    },
+    {
+        "id": 31,
+        "sim_mcp": 0.5622105598449707,
+        "sim_tool": 0.5277233719825745,
+        "server_pred_tag": "wrong",
+        "match_tag": "null"
+    },
+    {
+        "id": 32,
+        "sim_mcp": 0.5111605525016785,
+        "sim_tool": 0.5746568441390991,
+        "server_pred_tag": "null",
+        "match_tag": "null"
+    },
+    {
+        "id": 33,
+        "sim_mcp": 0.4876754879951477,
+        "sim_tool": 0.5369210839271545,
+        "server_pred_tag": "null",
+        "match_tag": "null"
+    },
+    {
+        "id": 34,
+        "sim_mcp": 0.6131752729415894,
+        "sim_tool": 0.6244574785232544,
+        "server_pred_tag": "correct",
+        "match_tag": "correct"
+    },
+    {
+        "id": 35,
+        "sim_mcp": 0.6184461116790771,
+        "sim_tool": 0.6647424697875977,
+        "server_pred_tag": "correct",
+        "match_tag": "correct"
+    },
+    {
+        "id": 36,
+        "sim_mcp": 0.5246900320053101,
+        "sim_tool": 0.5678393244743347,
+        "server_pred_tag": "null",
+        "match_tag": "null"
+    },
+    {
+        "id": 37,
+        "sim_mcp": 0.5408514142036438,
+        "sim_tool": 0.5059186220169067,
+        "server_pred_tag": "null",
+        "match_tag": "null"
+    },
+    {
+        "id": 38,
+        "sim_mcp": 0.6124826669692993,
+        "sim_tool": 0.11962341517210007,
+        "server_pred_tag": "wrong",
+        "match_tag": "correct"
+    },
+    {
+        "id": 39,
+        "sim_mcp": 0.625613808631897,
+        "sim_tool": 0.637706995010376,
+        "server_pred_tag": "correct",
+        "match_tag": "correct"
+    },
+    {
+        "id": 40,
+        "sim_mcp": 0.5205619931221008,
+        "sim_tool": 0.5995380878448486,
+        "server_pred_tag": "null",
+        "match_tag": "null"
+    },
+    {
+        "id": 41,
+        "sim_mcp": 0.6073836088180542,
+        "sim_tool": 0.6194000840187073,
+        "server_pred_tag": "correct",
+        "match_tag": "wrong"
+    },
+    {
+        "id": 42,
+        "sim_mcp": 0.6725253462791443,
+        "sim_tool": 0.6647500991821289,
+        "server_pred_tag": "correct",
+        "match_tag": "correct"
+    },
+    {
+        "id": 43,
+        "sim_mcp": 0.6688486337661743,
+        "sim_tool": 0.6083297729492188,
+        "server_pred_tag": "correct",
+        "match_tag": "correct"
+    },
+    {
+        "id": 44,
+        "sim_mcp": 0.6360877156257629,
+        "sim_tool": 0.5041274428367615,
+        "server_pred_tag": "correct",
+        "match_tag": "correct"
+    },
+    {
+        "id": 45,
+        "sim_mcp": 0.4997848570346832,
+        "sim_tool": 0.6260890960693359,
+        "server_pred_tag": "correct",
+        "match_tag": "null"
+    },
+    {
+        "id": 46,
+        "sim_mcp": 0.6992934942245483,
+        "sim_tool": 0.548572838306427,
+        "server_pred_tag": "correct",
+        "match_tag": "wrong"
+    },
+    {
+        "id": 47,
+        "sim_mcp": 0.5084831714630127,
+        "sim_tool": 0.5122949481010437,
+        "server_pred_tag": "correct",
+        "match_tag": "null"
+    },
+    {
+        "id": 48,
+        "sim_mcp": 0.6226004362106323,
+        "sim_tool": 0.47769245505332947,
+        "server_pred_tag": "wrong",
+        "match_tag": "wrong"
+    },
+    {
+        "id": 49,
+        "sim_mcp": 0.6013867259025574,
+        "sim_tool": 0.6126545071601868,
+        "server_pred_tag": "correct",
+        "match_tag": "wrong"
+    },
+    {
+        "id": 50,
+        "sim_mcp": 0.6038401126861572,
+        "sim_tool": 0.6041302680969238,
+        "server_pred_tag": "correct",
+        "match_tag": "wrong"
+    },
+    {
+        "id": 51,
+        "sim_mcp": 0.4262288510799408,
+        "sim_tool": 0.08775889873504639,
+        "server_pred_tag": "null",
+        "match_tag": "null"
+    },
+    {
+        "id": 52,
+        "sim_mcp": 0.566766619682312,
+        "sim_tool": 0.5956722497940063,
+        "server_pred_tag": "correct",
+        "match_tag": "wrong"
+    },
+    {
+        "id": 53,
+        "sim_mcp": 0.6088875532150269,
+        "sim_tool": 0.46675050258636475,
+        "server_pred_tag": "wrong",
+        "match_tag": "null"
+    },
+    {
+        "id": 54,
+        "sim_mcp": 0.717065691947937,
+        "sim_tool": 0.531427264213562,
+        "server_pred_tag": "correct",
+        "match_tag": "correct"
+    },
+    {
+        "id": 55,
+        "sim_mcp": 0.604608416557312,
+        "sim_tool": 0.8917579650878906,
+        "server_pred_tag": "correct",
+        "match_tag": "correct"
+    },
+    {
+        "id": 56,
+        "sim_mcp": 0.6361002326011658,
+        "sim_tool": 0.5490179061889648,
+        "server_pred_tag": "correct",
+        "match_tag": "wrong"
+    },
+    {
+        "id": 57,
+        "sim_mcp": 0.5731498003005981,
+        "sim_tool": 0.5695486664772034,
+        "server_pred_tag": "correct",
+        "match_tag": "null"
+    },
+    {
+        "id": 58,
+        "sim_mcp": 0.6420667171478271,
+        "sim_tool": 0.6263436675071716,
+        "server_pred_tag": "correct",
+        "match_tag": "correct"
+    },
+    {
+        "id": 59,
+        "sim_mcp": 0.48572057485580444,
+        "sim_tool": 0.6452877521514893,
+        "server_pred_tag": "correct",
+        "match_tag": "null"
+    },
+    {
+        "id": 60,
+        "sim_mcp": 0.6549667119979858,
+        "sim_tool": 0.5898476839065552,
+        "server_pred_tag": "correct",
+        "match_tag": "correct"
+    },
+    {
+        "id": 61,
+        "sim_mcp": 0.6624346971511841,
+        "sim_tool": 0.5002902746200562,
+        "server_pred_tag": "wrong",
+        "match_tag": "wrong"
+    },
+    {
+        "id": 62,
+        "sim_mcp": 0.4496610164642334,
+        "sim_tool": 0.238798588514328,
+        "server_pred_tag": "null",
+        "match_tag": "null"
+    },
+    {
+        "id": 63,
+        "sim_mcp": 0.6688486337661743,
+        "sim_tool": 0.491970419883728,
+        "server_pred_tag": "wrong",
+        "match_tag": "wrong"
+    },
+    {
+        "id": 64,
+        "sim_mcp": 0.6427909731864929,
+        "sim_tool": 0.5826998353004456,
+        "server_pred_tag": "wrong",
+        "match_tag": "correct"
+    },
+    {
+        "id": 65,
+        "sim_mcp": 0.6575382351875305,
+        "sim_tool": 0.6620622873306274,
+        "server_pred_tag": "correct",
+        "match_tag": "correct"
+    },
+    {
+        "id": 66,
+        "sim_mcp": 0.5497746467590332,
+        "sim_tool": 0.24293820559978485,
+        "server_pred_tag": "null",
+        "match_tag": "wrong"
+    },
+    {
+        "id": 67,
+        "sim_mcp": 0.6427909731864929,
+        "sim_tool": 0.23879170417785645,
+        "server_pred_tag": "wrong",
+        "match_tag": "wrong"
+    },
+    {
+        "id": 68,
+        "sim_mcp": 0.6222654581069946,
+        "sim_tool": 0.5938147306442261,
+        "server_pred_tag": "correct",
+        "match_tag": "wrong"
+    },
+    {
+        "id": 69,
+        "sim_mcp": 0.5931336879730225,
+        "sim_tool": 0.08223356306552887,
+        "server_pred_tag": "wrong",
+        "match_tag": "null"
+    },
+    {
+        "id": 70,
+        "sim_mcp": 0.5025356411933899,
+        "sim_tool": 0.5853785872459412,
+        "server_pred_tag": "correct",
+        "match_tag": "null"
+    },
+    {
+        "id": 71,
+        "sim_mcp": 0.6083170175552368,
+        "sim_tool": 0.5777178406715393,
+        "server_pred_tag": "wrong",
+        "match_tag": "wrong"
+    },
+    {
+        "id": 72,
+        "sim_mcp": 0.624895453453064,
+        "sim_tool": 0.08557941764593124,
+        "server_pred_tag": "wrong",
+        "match_tag": "wrong"
+    },
+    {
+        "id": 73,
+        "sim_mcp": 0.5341858267784119,
+        "sim_tool": 0.4798123240470886,
+        "server_pred_tag": "null",
+        "match_tag": "null"
+    },
+    {
+        "id": 74,
+        "sim_mcp": 0.4841180741786957,
+        "sim_tool": 0.4832800626754761,
+        "server_pred_tag": "null",
+        "match_tag": "null"
+    },
+    {
+        "id": 75,
+        "sim_mcp": 0.5842688679695129,
+        "sim_tool": 0.8112118244171143,
+        "server_pred_tag": "correct",
+        "match_tag": "correct"
+    },
+    {
+        "id": 76,
+        "sim_mcp": 0.5650991201400757,
+        "sim_tool": 0.466187983751297,
+        "server_pred_tag": "wrong",
+        "match_tag": "null"
+    },
+    {
+        "id": 77,
+        "sim_mcp": 0.5845290422439575,
+        "sim_tool": 0.5039798617362976,
+        "server_pred_tag": "correct",
+        "match_tag": "null"
+    },
+    {
+        "id": 78,
+        "sim_mcp": 0.5256541967391968,
+        "sim_tool": 0.6116443276405334,
+        "server_pred_tag": "correct",
+        "match_tag": "null"
+    },
+    {
+        "id": 79,
+        "sim_mcp": 0.5638880729675293,
+        "sim_tool": 0.46411287784576416,
+        "server_pred_tag": "wrong",
+        "match_tag": "wrong"
+    },
+    {
+        "id": 80,
+        "sim_mcp": 0.603628396987915,
+        "sim_tool": 0.5795793533325195,
+        "server_pred_tag": "correct",
+        "match_tag": "wrong"
+    },
+    {
+        "id": 81,
+        "sim_mcp": 0.5879479646682739,
+        "sim_tool": 0.5394624471664429,
+        "server_pred_tag": "correct",
+        "match_tag": "null"
+    },
+    {
+        "id": 82,
+        "sim_mcp": 0.5350273847579956,
+        "sim_tool": 0.6011048555374146,
+        "server_pred_tag": "correct",
+        "match_tag": "correct"
+    },
+    {
+        "id": 83,
+        "sim_mcp": 0.541317343711853,
+        "sim_tool": 0.20055590569972992,
+        "server_pred_tag": "null",
+        "match_tag": "null"
+    },
+    {
+        "id": 84,
+        "sim_mcp": 0.6530589461326599,
+        "sim_tool": 0.5894418954849243,
+        "server_pred_tag": "correct",
+        "match_tag": "wrong"
+    },
+    {
+        "id": 85,
+        "sim_mcp": 0.6294097900390625,
+        "sim_tool": 0.8570895791053772,
+        "server_pred_tag": "correct",
+        "match_tag": "correct"
+    },
+    {
+        "id": 86,
+        "sim_mcp": 0.6407030820846558,
+        "sim_tool": 0.8586525917053223,
+        "server_pred_tag": "correct",
+        "match_tag": "correct"
+    },
+    {
+        "id": 87,
+        "sim_mcp": 0.663270115852356,
+        "sim_tool": 0.5865345597267151,
+        "server_pred_tag": "wrong",
+        "match_tag": "wrong"
+    },
+    {
+        "id": 88,
+        "sim_mcp": 0.5555654764175415,
+        "sim_tool": 0.6169546246528625,
+        "server_pred_tag": "correct",
+        "match_tag": "null"
+    },
+    {
+        "id": 89,
+        "sim_mcp": 0.6522745490074158,
+        "sim_tool": 0.25176236033439636,
+        "server_pred_tag": "wrong",
+        "match_tag": "null"
+    },
+    {
+        "id": 90,
+        "sim_mcp": 0.6791783571243286,
+        "sim_tool": 0.4849471151828766,
+        "server_pred_tag": "wrong",
+        "match_tag": "wrong"
+    },
+    {
+        "id": 91,
+        "sim_mcp": 0.5631306767463684,
+        "sim_tool": 0.4706088602542877,
+        "server_pred_tag": "wrong",
+        "match_tag": "wrong"
+    },
+    {
+        "id": 92,
+        "sim_mcp": 0.5350213646888733,
+        "sim_tool": 0.5163118839263916,
+        "server_pred_tag": "null",
+        "match_tag": "null"
+    },
+    {
+        "id": 93,
+        "sim_mcp": 0.6274496912956238,
+        "sim_tool": 0.5748386979103088,
+        "server_pred_tag": "correct",
+        "match_tag": "wrong"
+    },
+    {
+        "id": 94,
+        "sim_mcp": 0.6391527652740479,
+        "sim_tool": 0.45630496740341187,
+        "server_pred_tag": "wrong",
+        "match_tag": "correct"
+    },
+    {
+        "id": 95,
+        "sim_mcp": 0.6792607307434082,
+        "sim_tool": 0.6420807838439941,
+        "server_pred_tag": "correct",
+        "match_tag": "correct"
+    },
+    {
+        "id": 96,
+        "sim_mcp": 0.6130776405334473,
+        "sim_tool": 0.08748241513967514,
+        "server_pred_tag": "wrong",
+        "match_tag": "wrong"
+    },
+    {
+        "id": 97,
+        "sim_mcp": 0.534415602684021,
+        "sim_tool": 0.5811045169830322,
+        "server_pred_tag": "null",
+        "match_tag": "null"
+    },
+    {
+        "id": 98,
+        "sim_mcp": 0.6624346971511841,
+        "sim_tool": 0.4883420169353485,
+        "server_pred_tag": "wrong",
+        "match_tag": "correct"
+    },
+    {
+        "id": 99,
+        "sim_mcp": 0.6537174582481384,
+        "sim_tool": 0.6315534114837646,
+        "server_pred_tag": "correct",
+        "match_tag": "wrong"
+    },
+    {
+        "id": 100,
+        "sim_mcp": 0.5560067296028137,
+        "sim_tool": 0.5829077363014221,
+        "server_pred_tag": "correct",
+        "match_tag": "null"
+    },
+    {
+        "id": 101,
+        "sim_mcp": 0.5870813727378845,
+        "sim_tool": 0.47469013929367065,
+        "server_pred_tag": "wrong",
+        "match_tag": "wrong"
+    },
+    {
+        "id": 102,
+        "sim_mcp": 0.4995911121368408,
+        "sim_tool": 0.6154601573944092,
+        "server_pred_tag": "correct",
+        "match_tag": "null"
+    },
+    {
+        "id": 103,
+        "sim_mcp": 0.6452220678329468,
+        "sim_tool": 0.4692390263080597,
+        "server_pred_tag": "wrong",
+        "match_tag": "correct"
+    },
+    {
+        "id": 104,
+        "sim_mcp": 0.6688486337661743,
+        "sim_tool": 0.4714324474334717,
+        "server_pred_tag": "wrong",
+        "match_tag": "wrong"
+    },
+    {
+        "id": 105,
+        "sim_mcp": 0.6618325710296631,
+        "sim_tool": 0.49639564752578735,
+        "server_pred_tag": "wrong",
+        "match_tag": "correct"
+    },
+    {
+        "id": 106,
+        "sim_mcp": 0.6838392615318298,
+        "sim_tool": 0.5458465218544006,
+        "server_pred_tag": "correct",
+        "match_tag": "wrong"
+    },
+    {
+        "id": 107,
+        "sim_mcp": 0.534415602684021,
+        "sim_tool": 0.5908495187759399,
+        "server_pred_tag": "null",
+        "match_tag": "null"
+    },
+    {
+        "id": 108,
+        "sim_mcp": 0.5720484852790833,
+        "sim_tool": 0.5262107849121094,
+        "server_pred_tag": "wrong",
+        "match_tag": "correct"
+    },
+    {
+        "id": 109,
+        "sim_mcp": 0.6688486337661743,
+        "sim_tool": 0.6387847661972046,
+        "server_pred_tag": "correct",
+        "match_tag": "correct"
+    },
+    {
+        "id": 110,
+        "sim_mcp": 0.5216864347457886,
+        "sim_tool": 0.4857536256313324,
+        "server_pred_tag": "null",
+        "match_tag": "null"
+    },
+    {
+        "id": 111,
+        "sim_mcp": 0.6653680205345154,
+        "sim_tool": 0.23538869619369507,
+        "server_pred_tag": "wrong",
+        "match_tag": "wrong"
+    },
+    {
+        "id": 112,
+        "sim_mcp": 0.6089053750038147,
+        "sim_tool": 0.6439113616943359,
+        "server_pred_tag": "correct",
+        "match_tag": "correct"
+    },
+    {
+        "id": 113,
+        "sim_mcp": 0.6398319005966187,
+        "sim_tool": 0.5066514015197754,
+        "server_pred_tag": "correct",
+        "match_tag": "correct"
+    },
+    {
+        "id": 114,
+        "sim_mcp": 0.6258875131607056,
+        "sim_tool": 0.8883671760559082,
+        "server_pred_tag": "correct",
+        "match_tag": "correct"
+    },
+    {
+        "id": 115,
+        "sim_mcp": 0.6713680624961853,
+        "sim_tool": 0.8352074027061462,
+        "server_pred_tag": "correct",
+        "match_tag": "wrong"
+    },
+    {
+        "id": 116,
+        "sim_mcp": 0.6293008327484131,
+        "sim_tool": 0.45178472995758057,
+        "server_pred_tag": "wrong",
+        "match_tag": "wrong"
+    },
+    {
+        "id": 117,
+        "sim_mcp": 0.5765166282653809,
+        "sim_tool": 0.47229233384132385,
+        "server_pred_tag": "wrong",
+        "match_tag": "wrong"
+    },
+    {
+        "id": 118,
+        "sim_mcp": 0.545221209526062,
+        "sim_tool": 0.4900115728378296,
+        "server_pred_tag": "null",
+        "match_tag": "correct"
+    },
+    {
+        "id": 119,
+        "sim_mcp": 0.5181213617324829,
+        "sim_tool": 0.49452680349349976,
+        "server_pred_tag": "null",
+        "match_tag": "null"
+    },
+    {
+        "id": 120,
+        "sim_mcp": 0.5499056577682495,
+        "sim_tool": 0.6282595992088318,
+        "server_pred_tag": "correct",
+        "match_tag": "null"
+    },
+    {
+        "id": 121,
+        "sim_mcp": 0.5693017244338989,
+        "sim_tool": 0.5466651320457458,
+        "server_pred_tag": "correct",
+        "match_tag": "wrong"
+    },
+    {
+        "id": 122,
+        "sim_mcp": 0.6380181312561035,
+        "sim_tool": 0.8412951231002808,
+        "server_pred_tag": "correct",
+        "match_tag": "null"
+    },
+    {
+        "id": 123,
+        "sim_mcp": 0.6028376817703247,
+        "sim_tool": 0.4939711093902588,
+        "server_pred_tag": "wrong",
+        "match_tag": "wrong"
+    },
+    {
+        "id": 124,
+        "sim_mcp": 0.47162431478500366,
+        "sim_tool": 0.6012706756591797,
+        "server_pred_tag": "correct",
+        "match_tag": "null"
+    },
+    {
+        "id": 125,
+        "sim_mcp": 0.5855354070663452,
+        "sim_tool": 0.6032295823097229,
+        "server_pred_tag": "correct",
+        "match_tag": "null"
+    },
+    {
+        "id": 126,
+        "sim_mcp": 0.6744902729988098,
+        "sim_tool": 0.08652897924184799,
+        "server_pred_tag": "wrong",
+        "match_tag": "wrong"
+    },
+    {
+        "id": 127,
+        "sim_mcp": 0.5853325724601746,
+        "sim_tool": 0.6194748282432556,
+        "server_pred_tag": "correct",
+        "match_tag": "correct"
+    },
+    {
+        "id": 128,
+        "sim_mcp": 0.6543071866035461,
+        "sim_tool": 0.09778005629777908,
+        "server_pred_tag": "wrong",
+        "match_tag": "null"
+    },
+    {
+        "id": 129,
+        "sim_mcp": 0.714038610458374,
+        "sim_tool": 0.4970157742500305,
+        "server_pred_tag": "wrong",
+        "match_tag": "wrong"
+    },
+    {
+        "id": 130,
+        "sim_mcp": 0.6122591495513916,
+        "sim_tool": 0.6769078373908997,
+        "server_pred_tag": "correct",
+        "match_tag": "wrong"
+    },
+    {
+        "id": 131,
+        "sim_mcp": 0.5181213617324829,
+        "sim_tool": 0.46674802899360657,
+        "server_pred_tag": "null",
+        "match_tag": "null"
+    },
+    {
+        "id": 132,
+        "sim_mcp": 0.7309370040893555,
+        "sim_tool": 0.11164676398038864,
+        "server_pred_tag": "wrong",
+        "match_tag": "wrong"
+    },
+    {
+        "id": 133,
+        "sim_mcp": 0.6788290143013,
+        "sim_tool": 0.6518622636795044,
+        "server_pred_tag": "correct",
+        "match_tag": "correct"
+    },
+    {
+        "id": 134,
+        "sim_mcp": 0.4969721734523773,
+        "sim_tool": 0.5346472263336182,
+        "server_pred_tag": "null",
+        "match_tag": "null"
+    },
+    {
+        "id": 135,
+        "sim_mcp": 0.44252604246139526,
+        "sim_tool": 0.09657067060470581,
+        "server_pred_tag": "null",
+        "match_tag": "null"
+    },
+    {
+        "id": 136,
+        "sim_mcp": 0.6475706696510315,
+        "sim_tool": 0.6681796312332153,
+        "server_pred_tag": "correct",
+        "match_tag": "correct"
+    },
+    {
+        "id": 137,
+        "sim_mcp": 0.6316813230514526,
+        "sim_tool": 0.5151669979095459,
+        "server_pred_tag": "correct",
+        "match_tag": "correct"
+    },
+    {
+        "id": 138,
+        "sim_mcp": 0.6760460734367371,
+        "sim_tool": 0.09272177517414093,
+        "server_pred_tag": "wrong",
+        "match_tag": "correct"
+    },
+    {
+        "id": 139,
+        "sim_mcp": 0.5654454231262207,
+        "sim_tool": 0.6323002576828003,
+        "server_pred_tag": "correct",
+        "match_tag": "correct"
+    },
+    {
+        "id": 140,
+        "sim_mcp": 0.6416037082672119,
+        "sim_tool": 0.663612961769104,
+        "server_pred_tag": "correct",
+        "match_tag": "correct"
+    },
+    {
+        "id": 141,
+        "sim_mcp": 0.6015034914016724,
+        "sim_tool": 0.6265236735343933,
+        "server_pred_tag": "correct",
+        "match_tag": "correct"
+    },
+    {
+        "id": 142,
+        "sim_mcp": 0.5623016357421875,
+        "sim_tool": 0.5815678834915161,
+        "server_pred_tag": "correct",
+        "match_tag": "wrong"
+    },
+    {
+        "id": 143,
+        "sim_mcp": 0.6537174582481384,
+        "sim_tool": 0.8341064453125,
+        "server_pred_tag": "correct",
+        "match_tag": "correct"
+    },
+    {
+        "id": 144,
+        "sim_mcp": 0.6583218574523926,
+        "sim_tool": 0.5082672834396362,
+        "server_pred_tag": "wrong",
+        "match_tag": "correct"
+    },
+    {
+        "id": 145,
+        "sim_mcp": 0.6537174582481384,
+        "sim_tool": 0.5990374088287354,
+        "server_pred_tag": "correct",
+        "match_tag": "wrong"
+    },
+    {
+        "id": 146,
+        "sim_mcp": 0.545295000076294,
+        "sim_tool": 0.6345980167388916,
+        "server_pred_tag": "correct",
+        "match_tag": "correct"
+    },
+    {
+        "id": 147,
+        "sim_mcp": 0.7068970799446106,
+        "sim_tool": 0.44830405712127686,
+        "server_pred_tag": "wrong",
+        "match_tag": "wrong"
+    },
+    {
+        "id": 148,
+        "sim_mcp": 0.5433827638626099,
+        "sim_tool": 0.07778861373662949,
+        "server_pred_tag": "null",
+        "match_tag": "null"
+    },
+    {
+        "id": 149,
+        "sim_mcp": 0.6648983955383301,
+        "sim_tool": 0.08345819264650345,
+        "server_pred_tag": "wrong",
+        "match_tag": "wrong"
+    },
+    {
+        "id": 150,
+        "sim_mcp": 0.664534866809845,
+        "sim_tool": 0.5790466666221619,
+        "server_pred_tag": "correct",
+        "match_tag": "wrong"
+    },
+    {
+        "id": 151,
+        "sim_mcp": 0.5653699636459351,
+        "sim_tool": 0.46489614248275757,
+        "server_pred_tag": "wrong",
+        "match_tag": "wrong"
+    },
+    {
+        "id": 152,
+        "sim_mcp": 0.6369890570640564,
+        "sim_tool": 0.47901710867881775,
+        "server_pred_tag": "wrong",
+        "match_tag": "wrong"
+    },
+    {
+        "id": 153,
+        "sim_mcp": 0.5896906852722168,
+        "sim_tool": 0.8688998222351074,
+        "server_pred_tag": "correct",
+        "match_tag": "correct"
+    },
+    {
+        "id": 154,
+        "sim_mcp": 0.46272093057632446,
+        "sim_tool": 0.572339653968811,
+        "server_pred_tag": "null",
+        "match_tag": "null"
+    },
+    {
+        "id": 155,
+        "sim_mcp": 0.6176508665084839,
+        "sim_tool": 0.8738900423049927,
+        "server_pred_tag": "correct",
+        "match_tag": "correct"
+    },
+    {
+        "id": 156,
+        "sim_mcp": 0.5713109374046326,
+        "sim_tool": 0.6515573859214783,
+        "server_pred_tag": "correct",
+        "match_tag": "wrong"
+    },
+    {
+        "id": 157,
+        "sim_mcp": 0.4992707371711731,
+        "sim_tool": 0.4526301622390747,
+        "server_pred_tag": "null",
+        "match_tag": "null"
+    },
+    {
+        "id": 158,
+        "sim_mcp": 0.560714602470398,
+        "sim_tool": 0.46617329120635986,
+        "server_pred_tag": "wrong",
+        "match_tag": "null"
+    },
+    {
+        "id": 159,
+        "sim_mcp": 0.6134127378463745,
+        "sim_tool": 0.48880648612976074,
+        "server_pred_tag": "wrong",
+        "match_tag": "wrong"
+    },
+    {
+        "id": 160,
+        "sim_mcp": 0.6989524364471436,
+        "sim_tool": 0.6588996648788452,
+        "server_pred_tag": "correct",
+        "match_tag": "correct"
+    },
+    {
+        "id": 161,
+        "sim_mcp": 0.5001024007797241,
+        "sim_tool": 0.6730949878692627,
+        "server_pred_tag": "correct",
+        "match_tag": "null"
+    },
+    {
+        "id": 162,
+        "sim_mcp": 0.5153616666793823,
+        "sim_tool": 0.2308005690574646,
+        "server_pred_tag": "null",
+        "match_tag": "null"
+    },
+    {
+        "id": 163,
+        "sim_mcp": 0.5237157940864563,
+        "sim_tool": 0.5746311545372009,
+        "server_pred_tag": "null",
+        "match_tag": "null"
+    },
+    {
+        "id": 164,
+        "sim_mcp": 0.6874271035194397,
+        "sim_tool": 0.6464763879776001,
+        "server_pred_tag": "correct",
+        "match_tag": "correct"
+    },
+    {
+        "id": 165,
+        "sim_mcp": 0.5073379278182983,
+        "sim_tool": 0.20096498727798462,
+        "server_pred_tag": "null",
+        "match_tag": "null"
+    },
+    {
+        "id": 166,
+        "sim_mcp": 0.604608416557312,
+        "sim_tool": 0.868148922920227,
+        "server_pred_tag": "correct",
+        "match_tag": "correct"
+    },
+    {
+        "id": 167,
+        "sim_mcp": 0.5588915944099426,
+        "sim_tool": 0.24293820559978485,
+        "server_pred_tag": "wrong",
+        "match_tag": "null"
+    },
+    {
+        "id": 168,
+        "sim_mcp": 0.6170065402984619,
+        "sim_tool": 0.5984469652175903,
+        "server_pred_tag": "correct",
+        "match_tag": "correct"
+    },
+    {
+        "id": 169,
+        "sim_mcp": 0.6188221573829651,
+        "sim_tool": 0.603752076625824,
+        "server_pred_tag": "correct",
+        "match_tag": "correct"
+    },
+    {
+        "id": 170,
+        "sim_mcp": 0.514971137046814,
+        "sim_tool": 0.5054997205734253,
+        "server_pred_tag": "null",
+        "match_tag": "null"
+    },
+    {
+        "id": 171,
+        "sim_mcp": 0.5094335079193115,
+        "sim_tool": 0.4564083218574524,
+        "server_pred_tag": "null",
+        "match_tag": "null"
+    },
+    {
+        "id": 172,
+        "sim_mcp": 0.6019489169120789,
+        "sim_tool": 0.6577805280685425,
+        "server_pred_tag": "correct",
+        "match_tag": "correct"
+    },
+    {
+        "id": 173,
+        "sim_mcp": 0.6562398672103882,
+        "sim_tool": 0.5304009318351746,
+        "server_pred_tag": "wrong",
+        "match_tag": "wrong"
+    },
+    {
+        "id": 174,
+        "sim_mcp": 0.6272503733634949,
+        "sim_tool": 0.49824634194374084,
+        "server_pred_tag": "correct",
+        "match_tag": "wrong"
+    },
+    {
+        "id": 175,
+        "sim_mcp": 0.6058148145675659,
+        "sim_tool": 0.588123083114624,
+        "server_pred_tag": "correct",
+        "match_tag": "wrong"
+    },
+    {
+        "id": 176,
+        "sim_mcp": 0.6188221573829651,
+        "sim_tool": 0.8592286109924316,
+        "server_pred_tag": "correct",
+        "match_tag": "correct"
+    },
+    {
+        "id": 177,
+        "sim_mcp": 0.6200710535049438,
+        "sim_tool": 0.5633668303489685,
+        "server_pred_tag": "correct",
+        "match_tag": "correct"
+    },
+    {
+        "id": 178,
+        "sim_mcp": 0.48513928055763245,
+        "sim_tool": 0.5587751269340515,
+        "server_pred_tag": "null",
+        "match_tag": "null"
+    },
+    {
+        "id": 179,
+        "sim_mcp": 0.6579710841178894,
+        "sim_tool": 0.11108136922121048,
+        "server_pred_tag": "wrong",
+        "match_tag": "wrong"
+    },
+    {
+        "id": 180,
+        "sim_mcp": 0.5345008969306946,
+        "sim_tool": 0.5986567735671997,
+        "server_pred_tag": "null",
+        "match_tag": "null"
+    }
+]
